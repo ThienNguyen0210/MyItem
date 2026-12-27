@@ -1,0 +1,194 @@
+# MyItem • Hành trình Lò Rồng • /mi forge
+# Chỉ bật khi đã có templates/journey.yml, bộ ember, các Tier và cấu hình giám định chỉ số ẩn.
+# enabled: false tắt các lệnh và bảng rơi bổ sung, không xóa trang bị đã nhận.
+enabled: true
+
+# Mỗi phần giáp phải mặc đúng vị trí. Kiếm tính ở tay chính. Một ô chỉ tính một lần.
+# Chỉ món trong danh sách đã giám định, đủ điều kiện dùng mới được tính cho thưởng boss.
+set: ember
+pieces:
+  mainhand: journey/blade
+  head: journey/helm
+  chest: journey/chest
+  legs: journey/legs
+  feet: journey/boots
+
+# Chỉ phân rã những mẫu trong pieces hoặc các di vật trong kho MYSTERY đã mở chỉ số.
+# Phải tháo ngọc trước. Hủy món sẽ mất cả cấp cường hóa và thuộc tính của nó.
+salvage:
+  material: journey/scrap
+  base: 2
+  per-tier: 1
+  storage-types:
+    - MYSTERY
+
+# Mỗi công thức tạo 1 món mới, không tự giám định. Số bên phải là lượng cần nộp.
+recipes:
+  blade:
+    name: 'Kiếm Tro Rồng'
+    output: journey/blade
+    ingredients:
+      journey/scrap: 4
+  helm:
+    name: 'Mũ Tro Rồng'
+    output: journey/helm
+    ingredients:
+      journey/scrap: 4
+  chest:
+    name: 'Áo giáp Tro Rồng'
+    output: journey/chest
+    ingredients:
+      journey/scrap: 6
+  legs:
+    name: 'Quần Tro Rồng'
+    output: journey/legs
+    ingredients:
+      journey/scrap: 5
+  boots:
+    name: 'Ủng Tro Rồng'
+    output: journey/boots
+    ingredients:
+      journey/scrap: 3
+
+  # Dụng cụ dùng ngay với /mi upgrade và /mi socket. Đầu ra là 1 đơn vị.
+  stone:
+    name: 'Đá cường hóa I'
+    output: upgrade/1
+    ingredients:
+      journey/scrap: 1
+  drill:
+    name: 'Khoan lỗ thường'
+    output: drill/DRILL_COMMON
+    ingredients:
+      journey/scrap: 2
+  ruby:
+    name: 'Ruby Ngọn Lửa'
+    output: gem/ruby1
+    ingredients:
+      journey/scrap: 3
+
+# Nâng một bậc chắc chắn. Điều kiện cấp là cấp cường hóa tối thiểu.
+# Giữ chỉ số, ngọc, bộ và cấp; dòng thưởng cũ của Tier được thay theo lore/tiers.yml.
+# Tier cuối danh sách là trần. Có thể điều chỉnh số nguyên liệu hoặc đặt level: 0.
+order:
+  - common
+  - uncommon
+  - rare
+  - epic
+  - mythic
+  - legend
+ascend:
+  uncommon:
+    level: 0
+    ingredients:
+      journey/scrap: 2
+  rare:
+    level: 0
+    ingredients:
+      journey/scrap: 4
+  epic:
+    level: 1
+    ingredients:
+      journey/scrap: 6
+      journey/core: 1
+  mythic:
+    level: 2
+    ingredients:
+      journey/scrap: 8
+      journey/core: 2
+      journey/heart: 1
+  legend:
+    level: 3
+    ingredients:
+      journey/scrap: 12
+      journey/core: 3
+      journey/heart: 2
+
+# Cùng quy tắc như config/combat/mob-drops.yml. Không cần sửa bảng rơi cũ.
+# Cần người hạ quái. Nếu thay MOB, nhớ sửa hướng dẫn tương ứng trong menu.
+# Điều kiện dưới đây chỉ giới hạn thưởng hành trình, không chặn damage hay đồ gốc.
+# Mặc định không thêm đồ rơi. Việc này không tắt /mi craft, /mi compare hoặc /mi forge.
+# Ví dụ: đổi enabled dưới lost_cache thành true và bật settings.enabled trong config/combat/mob-drops.yml.
+hunts:
+  lost_cache:
+    enabled: false
+    guide: 'Di vật ẩn (kiếm hoặc một trong bốn món giáp)'
+    vanilla:
+      - ZOMBIE
+      - SKELETON
+      - HUSK
+    chance: 12
+    looting-bonus: 1
+    guarantee-on: 8
+    rewards:
+      - template: journey/blade
+        weight: 4
+        message: '&6Tìm thấy kiếm lạ! &fCầm kiếm → /mi roll → /mi compare'
+      - template: journey/helm
+        weight: 1
+        message: '&6Nhặt được phòng cụ ẩn! &fCầm món → /mi roll'
+      - template: journey/chest
+        weight: 1
+        message: '&6Nhặt được phòng cụ ẩn! &fCầm món → /mi roll'
+      - template: journey/legs
+        weight: 1
+        message: '&6Nhặt được phòng cụ ẩn! &fCầm món → /mi roll'
+      - template: journey/boots
+        weight: 1
+        message: '&6Nhặt được phòng cụ ẩn! &fCầm món → /mi roll'
+
+  dungeon_core:
+    enabled: false
+    guide: 'Tinh hạch hầm ngục'
+    vanilla:
+      - BLAZE
+      - WITHER_SKELETON
+    chance: 20
+    guarantee-on: 5
+    rewards:
+      - template: journey/core
+        message: '&b+1 Tinh hạch • /mi ascend'
+
+  wither_trial:
+    enabled: false
+    guide: 'Tâm hỏa cổ đại'
+    vanilla:
+      - WITHER
+    chance: 100
+    rewards:
+      - template: journey/heart
+        message: '&d+1 Tâm hỏa cổ đại • /mi ascend'
+
+  dragon_trial:
+    enabled: false
+    guide: 'Huy hiệu Chinh Long'
+    vanilla:
+      - ENDER_DRAGON
+    chance: 100
+    rewards:
+      - template: journey/relic
+        message: '&6Hoàn thành Hành trình Lò Rồng!'
+
+  # Tùy chọn: dùng cho dungeon MythicMobs. Đổi tên quái và world, rồi bật.
+  dungeon_elite:
+    enabled: false
+    guide: 'Di vật và tinh hạch'
+    mythic:
+      - ForgeGuardian
+    worlds:
+      - dungeon
+    chance: 100
+    cooldown-seconds: 60
+    rolls: 2
+    rewards:
+      - template: journey/chest
+      - template: journey/core
+
+# Ví dụ: phải có ít nhất 3 món từ Rare trở lên khi hạ Wither.
+requirements:
+  wither_trial:
+    pieces: 3
+    tier: rare
+  dragon_trial:
+    pieces: 5
+    tier: epic

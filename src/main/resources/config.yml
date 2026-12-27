@@ -1,211 +1,91 @@
-language: en.yml # chỉ áp dụng sendmess với những thứ tác động tới member nhé phía staff ko chỉnh dc vì author lười
+# Danh sách và xác nhận /mi craft     → config/menus/craft.yml
+# Giao diện /mi compare              → config/menus/compare.yml
+# MyItem — Bắt đầu tại đây
+# THẾ GIỚI • Các tác động lên bản đồ mặc định tắt. Không cần bỏ mã ví dụ.
+# config/world-effects.yml: bật từng nhóm như đặt/phá khối, TNT, sét, triệu hồi và script.
+# Ví dụ bật sói: mở config/world-effects.yml và đổi summons: false thành summons: true.
+# config/combat/mob-drops.yml: settings.enabled bật xử lý đồ rơi. Bật thêm từng bảng cần dùng.
+# Text Display vẫn bật độc lập ở config/display/damage-numbers.yml → text-display.enabled.
+#
+# 1. Chọn ngôn ngữ ở dòng language. Có thể giữ nguyên các mục còn lại.
+# 2. Tìm tính năng muốn đổi trong bảng dưới. Mỗi lần chỉ sửa một nhóm.
+# 3. Lưu UTF-8, chạy /mi validate. Khi hết lỗi, dùng /mi reload rồi mở lại menu.
+#
+# Mỗi cấp thụt 2 dấu cách, không dùng Tab. Dòng bắt đầu bằng # là ghi chú.
+# true = bật, false = tắt. Đặt chuỗi chứa mã màu & hoặc # trong dấu nháy.
+
+# Ngôn ngữ tin nhắn: tên tệp trong languages/. Đổi thành vi.yml để dùng tiếng Việt.
+language: en.yml
+
+# Hồi máu tự nhiên. Giá trị 1.0 nghĩa là hồi 1% máu tối đa mỗi giây.
 regeneration:
   enabled: true
-  percent-per-second: 1.0 # Hồi 1% máu mỗi giây
-text-display:
-  enabled: true
+  percent-per-second: 1.0
 
-  # Vị trí hiển thị tổng quát
-  offset:
-    y-base: 0.8                     # Nâng cao hơn một chút để không bị đè vào thanh máu mob
-    side-x: 0.8                     # Độ lệch ngang rõ ràng hơn cho Né/Chặn
-    true-dmg-extra-y: 0.5           # True damage bay cao hơn sát thương thường để phân biệt
-    move-up-distance: 1.2           # Khoảng cách bay lên tổng cộng trong suốt quá trình fade
+# /mi history: số dòng lưu trên mỗi vật phẩm. Đặt 0 để ngừng ghi; tối đa 100.
+history-limit: 20
 
-    # Multi-element sphere (khi hiển thị riêng lẻ - merge: false)
-    element-sphere-radius: 1.2      # Thu nhỏ bán kính để các icon nguyên tố bao quanh victim gọn hơn
-    element-min-y: 1.5              # Bắt đầu từ tầm ngực mob
-    element-max-y: 2.5              # Kết thúc ở trên đầu mob
-    element-forward-bias: 0.8       # Ưu tiên hiển thị về phía người chơi (Attacker) để dễ nhìn
+# HÀNH TRÌNH LÒ RỒNG • cấp quyền myitem.journey cho nhóm chơi RPG.
+# /mi forge mở lò, /mi hunt xem nguồn đồ và tiến độ. Cần Vault + kinh tế nếu có phí.
+# config/items/journey.yml: bảng quái, công thức, giá nâng Tier và điều kiện thưởng boss.
+# config/menus/forge.yml: giao diện. templates/journey.yml: 5 mảnh trang bị và vật liệu.
+#
+# THỬ TRONG GAME (cần quyền lệnh tương ứng)
+#   /mi template sword ember  → nhận kiếm mẫu từ templates/sword.yml
+#   /mi edit                  → cầm kiếm để sửa chỉ số hoặc mô tả
+#   /elements codex           → tra cứu cách phối hợp các hệ
+#
+# KHO VẬT PHẨM • TYPE là tên tệp, ID là khóa trong tệp.
+#   /mi save SWORD EMBER              → lưu món trên tay vào items/SWORD.yml
+#   /mi browse SWORD                  → xem danh sách kiếm
+#   /mi edit SWORD EMBER              → tay trống để nhận bản sao và mở editor
+#   /mi save SWORD EMBER confirm      → ghi đè sau khi sửa
+#   /mi give SWORD EMBER Steve 1      → cấp vật phẩm
+#   /mi storage reload                → nạp lại khi chỉnh YAML
+#
+# Icon các loại trong /mi browse     → config/menus/storage-icons.yml
+# TRA NHANH — Muốn chỉnh gì thì mở tệp đó, không cần đọc hết thư mục.
+#
+# Tạo kiếm, cung, giáp hoặc phụ kiện → templates/ (thử /mi template sword ember)
+# Phẩm chất, dòng thưởng, phí nâng   → lore/tiers.yml (thử /mi tiers add epic)
+# Chỉ số ẩn ?, ??, ???               → config/items/roll.yml (thử /mi stats damage ??)
+# Chỉnh món đang cầm                 → /mi edit ; bố cục: config/menus/editor.yml
+# Chỉ số và cách sắp xếp mô tả      → lore/stats.yml và lore/format.yml
+# Phẩm chất, bộ trang bị             → lore/tiers.yml và config/items/sets.yml
+# Trang sức, tẩy luyện               → config/items/jewelry.yml và config/items/reforge.yml
+# Giá, tỉ lệ nâng, bảo hiểm          → config/upgrades/settings.yml
+# Chuyển cấp giữa hai món            → config/upgrades/transfer.yml
+# Khoan lỗ, khảm và tháo ngọc        → config/gems/ ; giao diện: config/menus/socket.yml
+# Công thức sát thương               → config/combat/formulas.yml
+# Quái rơi đồ, Looting, bảo hiểm     → config/combat/mob-drops.yml (thử bảng zombie_hunt)
+# Số sát thương nổi, hạt, khung đồ   → config/display/
+# Kỹ năng và nội tại                 → config/skills/ và passives/
+# Nguyên tố cơ bản: tăng/giảm sát thương → config/combat/elements.yml và elements/settings.yml
+# Nâng cao: bật enabled ở elements/settings.yml rồi chọn từng tính năng. /elements codex để tra cứu.
+#
+# NẾU CHỈ DÙNG MỘT VÀI TÍNH NĂNG
+#   Ẩn tiến độ nguyên tố: elements/settings.yml → bar → mode: none
+#   Bật khiên: elements/settings.yml → enabled: true và features → shields: true
+#   Bật phản ứng: elements/settings.yml → enabled: true và features → reactions: true
+#   Bật ảnh hưởng thời tiết: enabled: true ở cả elements/settings.yml và elements/environment.yml
+#   Bật cộng hưởng: bật nâng cao rồi đặt resonance.enabled: true trong elements/infusions.yml
+#   Tắt số sát thương nổi: config/display/damage-numbers.yml → text-display → enabled: false
+# Các dòng trên chỉ là đường dẫn. Sửa trong tệp tương ứng, không chép khóa vào đây.
 
-  # Kích thước chữ (scale)
-  scale:
-    normal:     1.1
-    critical:   1.7
-    true-damage: 1.4
-    dodge:      1.2
-    block:      1.1
-    element: 0.8                     # Chữ CHẶN vừa đủ đọc
-    merged-elements: 0.9            # Khi gộp lại thì size vừa phải để không choán màn hình
+# KHOẢNG CHỈ SỐ • /mi stats damage 50-55 → Sát thương: 50->55
+# Chọn lại mỗi đòn, gồm cả hai đầu. 50-55 là số nguyên, 1.5-2.5 dùng bước 0.1.
+# Có thể đổi thành '{min} ~ {max}' hoặc '{min} đến {max}'. Giữ cả hai biến.
+stat-ranges:
+  format: '{min}->{max}'
 
-  # Thời gian animation (20 ticks = 1 giây)
-  animation:
-    appearance-ticks: 3             # Xuất hiện cực nhanh (0.15s) tạo hiệu ứng giật nảy (pop-up)
-    stay-ticks: 10                 # Giữ lại khoảng 1.25s để người chơi kịp đọc số
-    fade-ticks: 12                  # Biến mất dần trong 0.6s tạo độ mượt
+  # Dòng riêng cho damage theo khoảng. Để trống để dùng dòng damage trong lore/stats.yml.
+  # Những chỉ số khác dùng dòng có sẵn trong lore/stats.yml và thay {value} bằng khoảng.
+  # Có {tiers}: 50->55 +9->9.5 với epic (10% và 4 điểm). Bỏ ' &6+{tiers}' để hiện tổng 59->64.5.
+  damage-line: '&fSát thương: &e{value} &6+{tiers}'
 
-  # Định dạng hiển thị cơ bản
-  format:
-    normal: "&#FF6600{value}"
-    critical: "&e&l{value}"
-    true-damage: "§f{value}"
-    dodge: "§aNÉ"
-    block: "§7CHẶN"
-  # Icon mặc định cho nguyên tố
-  elements:
-    # Các nguyên tố bạn đã có
-    FIRE: "§c🔥 §e{value}"
-    STONE: "§8🪨 §7{value}"
-    LOI: "§e⚡ §f{value}"
-    BANG: "§b❄ §f{value}"
-    ICE: "§3🧊 §b{value}"
-    QUANG: "§e☀ §6{value}"
-    AM: "§5🌑 §d{value}"
-    PHONG: "§a🍃 §2{value}"
-    DAT: "§6⛰ §e{value}"
-
-    # Bổ sung các nguyên tố còn thiếu từ list Element.yml
-    LIGHTNING: "§f🌩 §e{value}"
-    WATER: "§9💧 §b{value}"
-    WIND: "§f🌬 §a{value}"
-    EARTH: "§6🌍 §e{value}"
-    POISON: "§2☠ §a{value}"
-    DARK: "§8🔮 §5{value}"
-    HOLY: "§f✨ §e{value}"
-    SHADOW: "§0👤 §8{value}"
-    LAVA: "§6🌋 §4{value}"
-    FROST: "§f🌬 §3{value}"
-    THUNDER: "§3🌩 §b{value}"
-    NATURE: "§2🌿 §a{value}"
-    VOID: "§4🕳 §0{value}"
-    PLASMA: "§d⚗ §f{value}"
-    ARCANE: "§d🔮 §5{value}"
-    BLOOD: "§4🩸 §c{value}"
-    SPIRIT: "§b👻 §f{value}"
-
-  # Cấu hình dành riêng cho multi-element
-  multi-element:
-    enabled: true
-    merge: false                     # Khuyên dùng true để tránh spam quá nhiều text gây lag
-    merge-format: "§7[ {elements} §7] §f-{total}"
-    merge-separator: " "            # Khoảng trắng nhẹ giữa các icon
-    merge-y: 2.3                    # Hiển thị trên cao nhất để không bị chồng lấp
-    merge-center-xz: true           # Giữ cố định ở giữa trục mob cho cân đối
-
-    # Vật lý (ném + rơi) - Tạo hiệu ứng rơi nhẹ nhàng
-    physics:
-      side-spread: 0.0        # không lắc ngang
-      up-velocity-base: 0.08  # bay lên chậm
-      up-velocity-random: 0.02
-      gravity: 0.0            # TẮT rơi
-      air-drag: 1.0           # không giảm tốc
-
-# =============================================================
-#                   CẤU HÌNH TRANG SỨC (Jewelry)
-# =============================================================
-jewelry:
-  enabled: true
-  enable-player-inventory: false
-
-  # Định nghĩa các slot trên người (9-12 là hàng đầu túi đồ)
-  player-slots:
-    9:
-      type: "nhan"
-      name: "&a&lNhẫn"
-      model-data: 10030
-    10:
-      type: "nhan"
-      name: "&a&lNhẫn"
-      model-data: 10030
-    11:
-      type: "vong"
-      name: "&b&lVòng Tay"
-      model-data: 10030
-    12:
-      type: "day"
-      name: "&e&lDây Chuyền"
-      model-data: 10030
-  # Cấu hình GUI khi mở lệnh /rpginv
-  gui:
-    title: "&6&l✦ Trang Sức Của Bạn ✦"
-    size: 54
-    filler-material: BLACK_STAINED_GLASS_PANE
-    filler-name: "&7None"  # Để trống nếu muốn làm nền thuần túy
-    filler-lore: []   # Hoặc thêm dòng mô tả nếu muốn
-    filler-model-id: 1000 # ID cho Resource Pack của bạn
-  # Placeholder cho ô trang sức khi TRỐNG (Nhẫn, Dây chuyền, Bùa...)
-  placeholder:
-    material: BARRIER
-    name: "&7[ Trống - %slot_name% ]"
-    lore:
-      - "&7Click để đặt trang sức"
-      - "&7Yêu cầu type: &e%slot_name%"
-      - "&7Shift-click để tháo"
-    model-id: 1001
-
-  # Vị trí hiển thị trang bị hiện tại của người chơi (Read-only)
-  gui.display-slots:
-    head: 4       # Mũ
-    chest: 13     # Áo
-    legs: 22      # Quần
-    feet: 31      # Giày
-    mainhand: 14  # Tay chính
-    offhand: 12   # Tay phụ (Đã thêm để khớp với render Offhand trong code)
-
-  # Icon gợi ý cho các ô trang bị khi người chơi KHÔNG mặc đồ
-  # Nếu thiếu phần này, các ô display-slots sẽ bị hiện BARRIER mặc định hoặc trống lỏ.
-  gui.display-placeholders:
-    head:
-      material: LEATHER_HELMET
-      name: "&e&lÔ Mũ Trống"
-      model-id: 10
-    chest:
-      material: LEATHER_CHESTPLATE
-      name: "&e&lÔ Áo Trống"
-      model-id: 11
-    legs:
-      material: LEATHER_LEGGINGS
-      name: "&e&lÔ Quần Trống"
-      model-id: 12
-    feet:
-      material: LEATHER_BOOTS
-      name: "&e&lÔ Giày Trống"
-      model-id: 13
-    mainhand:
-      material: IRON_SWORD
-      name: "&6&lTay Chính Trống"
-      model-id: 14
-    offhand:
-      material: SHIELD
-      name: "&6&lTay Phụ Trống"
-      model-id: 15
-
-  # Danh sách các slot trang sức (Sử dụng lệnh /rpginv type <key> để gán)
-  slots:
-    nhan:
-      - name: "&eNhẫn 1"
-        slot: 28
-      - name: "&eNhẫn 2"
-        slot: 10
-    day-chuyen:
-      name: "&bDây Chuyền"
-      slot: 19
-    vong-tay:
-      name: "&aVòng Tay"
-      slot: 16
-    # Cách cấu hình nhiều slot cùng 1 loại (List)
-    amulet:
-      - { name: "&dBùa 1", slot: 47 }
-      - { name: "&dBùa 2", slot: 48 }
-      - { name: "&dBùa 3", slot: 49 }
-      - { name: "&dBùa 4", slot: 50 }
-      - { name: "&dBùa 5", slot: 51 }
-
-  # Thông báo hệ thống
-  messages:
-    equipped: "&aĐã trang bị &f%item_name% &avào &e%slot_name%"
-    unequipped: "&cĐã tháo &f%item_name% &cra khỏi &e%slot_name%"
-    invalid-type: "&cVật phẩm này không phù hợp với slot &e%slot_name%&c! (yêu cầu type: %required_type%)"
-    invalid-level-class: "&cBạn không đủ cấp độ hoặc class để trang bị vật phẩm này!"
-    no-item-held: "&cBạn cần cầm vật phẩm trên tay để gán type!"
-    invalid-id: "&cID slot không tồn tại: &e%id%"
-    type-set-success: "&aĐã gán type '&e%id%&a' cho vật phẩm đang cầm!"
-    wrong-type: "&cÔ này chỉ dành cho: &e%slot_name%"
-
-  restrict-materials:
-    enabled: false
-    allowed:
-      - DIAMOND
-      - EMERALD
-      - NETHERITE_INGOT
-      - GOLD_INGOT
+# KHO MẪU • 160 món trong 19 loại. Thử /mi browse hoặc /mi get SWORD FIRE_DRAGON.
+# Khi khởi động, chỉ chép các loại chưa có. Không gộp vào tệp của bạn.
+# Sau lần cài đầu, items/.samples-v1 ngăn tạo lại mẫu bạn đã xóa.
+# Đặt false trước lần chạy đầu nếu muốn tự quản lý kho. Không xóa món đã cài.
+storage:
+  install-samples: true

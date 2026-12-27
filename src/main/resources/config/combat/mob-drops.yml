@@ -1,0 +1,147 @@
+# MyItem • QUÁI RƠI ĐỒ
+# Mặc định giữ nguyên đồ rơi của Minecraft. Các bảng dưới đây chỉ là ví dụ đã tắt.
+# Cách thử: bật settings.enabled và tables.zombie_hunt.enabled, đổi chance thành 100.
+# Dùng /mi validate rồi /mi reload. Muốn chỉ dùng Lò Rồng, bật settings.enabled và
+# hunts.<id>.enabled trong config/items/journey.yml, không cần bật zombie_hunt.
+# Hạ một Zombie bằng người chơi. Nhớ trả chance về 5 sau khi thử.
+# Muốn thêm quái: sao chép cả bảng zombie_hunt, đổi ID bảng, loại quái và rewards.
+# Mỗi bảng chạy độc lập. Các phần thưởng trong cùng bảng cạnh tranh theo weight.
+
+settings:
+  # false: tắt cả đồ thưởng và tự nhặt của MyItem.
+  enabled: false
+
+  # true: chỉ xét thưởng khi Minecraft ghi nhận người chơi hạ quái.
+  require-player: true
+
+  # true: đưa phần thưởng vào túi người hạ quái. Phần dư rơi tại nơi quái chết.
+  auto-inventory: false
+
+  # true: tự nhặt thêm đồ có sẵn trong sự kiện chết, kể cả quái không có bảng.
+  # Đặt false để đồ gốc vẫn rơi xuống đất. Cần auto-inventory: true.
+  auto-all-drops: false
+
+  # Đồ hỏng hoặc tên bắt đầu bằng các chuỗi sau vẫn nằm trên đất.
+  # Chỉ áp dụng cho đồ gốc. Dùng [] nếu không cần lọc tên.
+  excluded-prefixes:
+    - '[💰 Tiền Vàng]'
+    - '[🎁] Vật phẩm đặc biệt'
+    - ' '
+
+  # Chỉ phát một âm thanh nếu đã đưa được đồ vào túi.
+  pickup-sound: false
+
+  # Xét thêm bảng mythic: ALL sau bảng riêng của boss.
+  apply-global-mythic-drops: false
+
+  # Tổng số đơn vị thưởng mỗi quái (1–256), không tính đồ gốc.
+  # Bảng riêng có ưu tiên trước ALL. Các bảng cùng nhóm theo thứ tự khai báo.
+  max-items-per-kill: 32
+
+# Mỗi ID bảng dùng chữ thường a-z, 0-9, gạch dưới hoặc gạch ngang.
+# Đừng đổi ID nếu muốn giữ tiến độ bảo hiểm và hồi chiêu của người chơi.
+tables:
+  # 1. Mẫu cơ bản: 5% nhận 1–3 thỏi sắt. Không cần tạo vật phẩm trước.
+  zombie_hunt:
+    enabled: false
+    vanilla:
+      - ZOMBIE
+
+    # Xác suất theo %, chấp nhận số lẻ như 0.25. Tối đa 100 sau khi cộng thưởng.
+    chance: 5
+
+    # Mỗi cấp Looting trên món tay chính khi quái chết cộng 1 điểm %.
+    # Ví dụ Looting III: 5 + 3 × 1 = 8%.
+    looting-bonus: 1
+
+    rewards:
+      - material: IRON_INGOT
+        amount:
+          min: 1
+          max: 3
+
+  # 2. Mẫu săn đồ hiếm. Đổi enabled thành true để bật.
+  # Hai loại quái dùng chung bộ đếm vì nằm trong cùng một bảng.
+  undead_relic:
+    enabled: false
+    vanilla:
+      - HUSK
+      - SKELETON
+
+    # Level kinh nghiệm Minecraft, không phải cấp nhân vật MMOCore.
+    min-level: 10
+    chance: 3
+
+    # Sau 29 lần hợp lệ chưa trúng, lần thứ 30 chắc chắn trúng. 0 = tắt.
+    guarantee-on: 30
+
+    # Chờ 60 giây sau khi đã trao thưởng. Trong lúc chờ không tính lượt.
+    cooldown-seconds: 60
+
+    # Số mục khác nhau được chọn nếu bảng trúng. Mặc định 1, tối đa 16.
+    rolls: 1
+    rewards:
+      # template: tên tệp không có .yml / ID trong tệp. Mỗi món được tạo riêng.
+      # Kiếm có dòng ẩn, dùng /mi roll để giám định nếu có quyền.
+      - template: mystery/blade
+        weight: 3
+        amount: 1
+        message: '&6{player} &7nhận kiếm bí ẩn từ &e{mob}&7!'
+
+        # Tùy chọn: bốc phẩm chất theo weight trong lore/tiers.yml.
+        # Nếu template đã có tier, tier-pool ở đây sẽ chọn lại phẩm chất.
+        tier-pool:
+          - rare
+          - epic
+          - mythic
+
+      # Với rolls: 1, kiếm có xác suất 3/4 và nhẫn 1/4 khi bảng trúng.
+      - template: mystery/ring
+        weight: 1
+        message: '&dRơi nhẫn bí ẩn!'
+
+  # 3. Mẫu boss MythicMobs. Dùng ID nội bộ chính xác, không dùng tên màu.
+  # Trước khi bật: cầm vảy rồng và /mi save dragon_scale.
+  dragon_cache:
+    enabled: false
+    mythic:
+      - FireDragon
+
+    # Xóa điều kiện không dùng. Tên thế giới, tag và quyền phải đúng trên server.
+    worlds:
+      - world_the_end
+    tags:
+      - raid_boss
+    permission: myitem.loot.dragon
+    min-health: 100
+
+    # Với 300 máu tối đa: 10 + floor(300 / 50) × 1.5 = 19%.
+    chance: 10
+    health-scaling:
+      per-health: 50
+      bonus-chance: 1.5
+
+    rewards:
+      - id: dragon_scale
+        amount:
+          min: 1
+          max: 5
+        message: '&6{mob} &7rơi &ax{amount} {id}&7.'
+
+  # 4. Bật thêm settings.apply-global-mythic-drops để dùng mythic: ALL.
+  # Đồ chung cho mọi MythicMob. Thay mythic bằng vanilla để xét mọi quái thường.
+  # Tạo items/dungeon.yml có mục crystal trước khi bật ví dụ này.
+  mythic_bonus:
+    enabled: false
+    mythic:
+      - ALL
+    chance: 2
+    rewards:
+      - storage: dungeon/crystal
+        amount: 1
+
+# Mỗi phần thưởng chỉ chọn một nguồn: material, template, id (/mi save) hoặc storage.
+# Với id và storage, bỏ amount sẽ giữ số lượng đã lưu. min và max tính cả hai đầu.
+# Bảng cần quyền, cấp, hồi chiêu hoặc bảo hiểm luôn yêu cầu người chơi.
+# Tệp cũ có Vanilla: và MythicMobs: vẫn dùng được. Nếu giữ cả hai định dạng,
+# từng bảng được xét riêng; tránh khai báo hai lần cùng một phần thưởng.

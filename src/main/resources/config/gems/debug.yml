@@ -1,0 +1,4 @@
+# MyItem • Chẩn đoán khảm ngọc
+# Bật enabled khi thử khoan hoặc gỡ thất bại. Xem cảnh báo ở console rồi tắt lại.
+
+enabled: false

@@ -1,0 +1,31 @@
+# MyItem • Chuyển sát thương vật lý thành nguyên tố
+# Ví dụ: chuyển 40% của 1.000 sát thương được 600 vật lý và 400 nguyên tố trước các hệ số khác.
+# max-conversion giới hạn tổng phần trăm. Nguồn có priority cao được xét trước.
+# Cộng hưởng chỉnh riêng ở resonance và thư mục resonances/.
+
+# Cần bật enabled trong elements/settings.yml trước. Hai công tắc bên dưới độc lập.
+# Đổi enabled ở đây thành true để chuyển một phần sát thương vật lý thành nguyên tố.
+enabled: false
+
+# Tổng phần trăm chuyển từ vật lý sang nguyên tố, giới hạn từ 0 đến 100.
+max-conversion: 100
+
+resonance:
+  attack-weight: 1
+  defense-weight: 1
+  # Điểm ghi riêng trên trang bị cộng thêm vào điểm từ cấp nguyên tố.
+  enabled: false
+
+# duration theo tick, chỉ dùng cho buff tạm. ID skill không phân biệt hoa thường.
+# Tên kỹ năng là khóa. Hiệu ứng áp dụng cho các đòn thường sau khi kích hoạt.
+skills:
+  LightningStrike:
+    element: LIGHTNING
+    conversion: 35
+
+    # 100 tick ≈ 5 giây.
+    duration: 100
+    priority: 20
+
+    # false: nếu nguồn này có ưu tiên cao nhất thì không ghép thêm nguồn khác.
+    stackable: false

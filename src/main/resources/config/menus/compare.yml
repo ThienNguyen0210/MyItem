@@ -1,0 +1,129 @@
+# MyItem • So sánh trang bị • /myitem compare hoặc /mi compare
+# Tay chính là món MỚI. Mốc CŨ: giáp đang mặc cùng loại, nếu không phải giáp thì tay phụ.
+# /mi compare offhand ép dùng tay phụ. /mi compare 2 dùng ô thứ hai của thanh nhanh.
+# Bấm vào biểu tượng ở hàng cuối để chọn mốc khác. Tất cả biểu tượng chỉ là bản xem trước.
+# Sửa file → /mi validate → /mi reload. Ô đếm từ 0, trái sang phải, mỗi hàng 9 ô.
+# Không dùng trùng ô. Ví dụ với 6 hàng: 0–8, 9–17, 18–26, 27–35, 36–44, 45–53.
+rows: 6
+title: '&8So sánh trang bị &7• {page}/{pages}'
+filler:
+  enabled: true
+  material: BLACK_STAINED_GLASS_PANE
+  name: ' '
+
+# Mỗi nút có thể đặt material, name, lore và custom-model-data.
+# Bỏ material để giữ vật liệu thật ở old, new và hotbar. {item} = tên gốc.
+# Đặt {lore} riêng một dòng để giữ mô tả, chỉ số và phẩm chất gốc.
+old:
+  slot: 11
+  name: '&6&lCŨ &8┃ &r{item}'
+  lore:
+    - '&7Mốc so sánh: &e{source}'
+    - ''
+    - '{lore}'
+new:
+  slot: 15
+  name: '&b&lMỚI &8┃ &r{item}'
+  lore:
+    - '&7Trang bị đang cầm ở tay chính'
+    - ''
+    - '{lore}'
+
+# Khi chưa có mốc, người chơi có thể chọn món ở hàng cuối mà không cần đóng GUI.
+missing:
+  material: ITEM_FRAME
+  name: '&eChọn món cũ'
+  lore:
+    - '&7Nhấn một món ở hàng cuối để so sánh.'
+    - '&7Hoặc đặt món cũ vào tay phụ.'
+summary:
+  slot: 13
+  material: BOOK
+  name: '&6&lKẾT QUẢ &8┃ &f{page}/{pages}'
+  lore:
+    - '&7Cũ: &r{old}'
+    - '&7Mới: &r{new}'
+    - ''
+    - '&a▲ Tăng: {up}   &c▼ Giảm: {down}'
+    - '&7◆ Không đổi: {same}'
+    - ''
+    - '&7Đã tính Tier, ngọc và cấp nguyên tố.'
+    - '&7Khoảng lấy trung bình, không tính buff và bộ.'
+    - '{notice}'
+
+# Mỗi ô là một chỉ số. Số ô quyết định số dòng trên một trang.
+# {stat}: dòng chỉ số từ lore/stats.yml với giá trị mới; {id}: mã chỉ số.
+# {before}, {after}: số cũ và mới; {delta}: chênh lệch đã có dấu + hoặc -.
+# Có thể đổi tên riêng trong labels và dùng {label} thay {stat}.
+stats:
+  slots: [19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34]
+  changes-only: false
+  labels:
+    damage: 'Sát thương'
+    health: 'Máu tối đa'
+    armor: 'Giáp'
+  up:
+    material: LIME_DYE
+    name: '&a▲ &r{stat}'
+    lore:
+      - '&7Cũ: &f{before} &8→ &7Mới: &a{after}'
+      - '&aTăng {delta}'
+  down:
+    material: RED_DYE
+    name: '&c▼ &r{stat}'
+    lore:
+      - '&7Cũ: &f{before} &8→ &7Mới: &c{after}'
+      - '&cGiảm {delta}'
+  same:
+    material: GRAY_DYE
+    name: '&7◆ &r{stat}'
+    lore:
+      - '&7Không đổi: &f{before} &8→ &f{after}'
+
+# Chín vị trí bên dưới ứng với các ô 1–9. Dùng [] nếu không cần hàng chọn nhanh.
+hotbar:
+  slots: [45, 46, 47, 48, 49, 50, 51, 52, 53]
+  name: '&eÔ {slot} &8┃ &r{item}'
+  lore:
+    - '&eNhấn để chọn làm món cũ'
+    - ''
+    - '{lore}'
+buttons:
+  previous:
+    slot: 36
+    material: ARROW
+    name: '&e← Trang trước'
+  auto:
+    slot: 37
+    material: IRON_CHESTPLATE
+    name: '&6Chọn tự động'
+    lore:
+      - '&7Giáp cùng loại đang mặc hoặc tay phụ.'
+  offhand:
+    slot: 38
+    material: SHIELD
+    name: '&6So với tay phụ'
+  filter:
+    slot: 40
+    material: HOPPER
+    name: '&bBộ lọc: &f{filter}'
+    lore:
+      - '&7Nhấn để đổi giữa tất cả và chỉ số thay đổi.'
+  close:
+    slot: 42
+    material: BARRIER
+    name: '&cĐóng'
+  next:
+    slot: 44
+    material: ARROW
+    name: '&eTrang sau →'
+
+text:
+  auto: 'Tự động'
+  offhand: 'Tay phụ'
+  hotbar: 'Ô {slot}'
+  all: 'Tất cả'
+  changes: 'Chỉ thay đổi'
+  missing: '&eChọn món cũ ở hàng cuối.'
+  empty: '&7Hai món không có chỉ số MyItem.'
+  equal: '&7Không có chỉ số nào thay đổi.'

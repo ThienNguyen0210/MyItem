@@ -1,0 +1,153 @@
+# MyItem • Dụng cụ • khai thác và thu hoạch • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse TOOL | /mi get TOOL QUARRY
+# enchants dùng ID Minecraft viết thường; cấp bùa là số nguyên.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give TOOL QUARRY Steve 1 để cấp.
+
+QUARRY:
+  material: STONE_PICKAXE
+  name: '&7&lCuốc Thợ &f&lĐá'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'DỤNG CỤ'
+    subtitle: 'CUỐC THỢ ĐÁ'
+    seal: 'Cuốc Thợ Đá'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oDụng cụ của mỏ đá ven làng.'
+    - '&8&oNhững bậc thang đầu tiên còn'
+    - '&8&onguyên.'
+
+  enchants:
+    efficiency: 1
+
+LUMBER:
+  material: IRON_AXE
+  name: '&a&lRìu Khai &f&lHoang'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'DỤNG CỤ'
+    subtitle: 'RÌU KHAI HOANG'
+    seal: 'Rìu Khai Hoang'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oLưỡi rìu cân bằng cho một ngày'
+    - '&8&odài.'
+    - '&8&oChim đã về làm tổ ở bìa rừng.'
+
+  enchants:
+    efficiency: 2
+
+TERRACE:
+  material: IRON_HOE
+  name: '&b&lCuốc Ruộng Bậc &f&lThang'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'DỤNG CỤ'
+    subtitle: 'CUỐC RUỘNG BẬC THANG'
+    seal: 'Cuốc Ruộng Bậc Thang'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oDùng trên những ô ruộng nhỏ sát'
+    - '&8&ovách núi.'
+    - '&8&oNước từ trên cao đổ qua từng bậc.'
+
+  enchants:
+    unbreaking: 2
+
+SILK_SHEARS:
+  material: SHEARS
+  name: '&b&lKéo Thợ &f&lDệt'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'DỤNG CỤ'
+    subtitle: 'KÉO THỢ DỆT'
+    seal: 'Kéo Thợ Dệt'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oDây da bọc tay cầm được nhuộm'
+    - '&8&ochàm.'
+    - '&8&oMỗi đường cắt đều gọn như sợi'
+    - '&8&ochỉ.'
+
+  enchants:
+    efficiency: 3
+
+RIVER_ROD:
+  material: FISHING_ROD
+  name: '&d&lCần Câu Bờ &f&lLau'
+  lore-format: storage_rpg
+  card:
+    accent: '&d'
+    title: 'DỤNG CỤ'
+    subtitle: 'CẦN CÂU BỜ LAU'
+    seal: 'Cần Câu Bờ Lau'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oMồi câu khắc hình cá bạc.'
+    - '&8&oThả câu khi trăng vừa chạm nước.'
+
+  enchants:
+    luck_of_the_sea: 2
+    lure: 2
+
+SAND_SCOOP:
+  material: DIAMOND_SHOVEL
+  name: '&d&lXẻng Cồn &f&lCát'
+  lore-format: storage_rpg
+  card:
+    accent: '&d'
+    title: 'DỤNG CỤ'
+    subtitle: 'XẺNG CỒN CÁT'
+    seal: 'Xẻng Cồn Cát'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oLưỡi xẻng cong như vành trăng.'
+    - '&8&oCát rơi hết, lộ ra một vỏ sò.'
+
+  enchants:
+    efficiency: 4
+
+SILK_MINER:
+  material: DIAMOND_PICKAXE
+  name: '&c&lCuốc Chạm &f&lNgọc'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'DỤNG CỤ'
+    subtitle: 'CUỐC CHẠM NGỌC'
+    seal: 'Cuốc Chạm Ngọc'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oGiữ nguyên khối đá quý khi khai'
+    - '&8&othác.'
+    - '&8&oMỗi thớ đá còn nguyên màu cũ.'
+
+  enchants:
+    silk_touch: 1
+    efficiency: 4
+
+FORTUNE_MINER:
+  material: NETHERITE_PICKAXE
+  name: '&6&lCuốc Mạch &f&lVàng'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'DỤNG CỤ'
+    subtitle: 'CUỐC MẠCH VÀNG'
+    seal: 'Cuốc Mạch Vàng'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oDành cho chuyến đi cuối cùng'
+    - '&8&oxuống mạch sâu.'
+    - '&8&oMạch quặng vẫn chạy xa dưới núi.'
+
+  enchants:
+    fortune: 3
+    efficiency: 5
+    unbreaking: 3

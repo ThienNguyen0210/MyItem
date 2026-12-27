@@ -1,0 +1,18 @@
+# Mặc định tắt trong config/world-effects.yml. Ví dụ: commands: true để cho phép dùng kỹ năng chạy lệnh.
+# MyItem • Kỹ năng chạy lệnh
+# Tên mục là ID dùng với /mi skill Command. Thử /mi skill Command HealSelf RIGHT_CLICK 5 1.
+# 5 là hồi chiêu theo giây, 1 là cấp. mana là chi phí năng lượng khi có MMOCore.
+# Giữ nguyên các biến thay thế. Kiểm tra quyền thực thi trước khi cho người chơi sử dụng.
+
+Test:
+  command: "say Chào mừng %player_name% (Cấp độ PAPI: %player_level%) đã dùng skill!"
+  execute_as: "console"
+
+HealSelf:
+  command: "heal %player%"
+  execute_as: "op"
+  mana: 50  # Chi phí mana MMOCore.
+
+BroadcastTarget:
+  command: "me đã tấn công %target% bằng kỹ năng %player_item_in_hand%!"
+  execute_as: "player"

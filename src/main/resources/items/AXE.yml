@@ -1,0 +1,209 @@
+# MyItem • Rìu chiến • phá giáp • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse AXE | /mi get AXE WOODCUTTER
+# slot_<chỉ số>: mainhand giới hạn ở tay chính. Sửa stats rồi /mi storage reload.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give AXE WOODCUTTER Steve 1 để cấp.
+
+WOODCUTTER:
+  material: WOODEN_AXE
+  name: '&7&lRìu Tiều &f&lPhu'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'CHIẾN PHỦ'
+    subtitle: 'RÌU TIỀU PHU'
+    seal: 'Rìu Tiều Phu'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oVẫn còn mùi nhựa thông trên cán.'
+    - '&8&oGốc thông còn giữ vết rìu cũ.'
+
+  auto-lore: true
+  stats:
+    damage: 3
+    slot_damage: mainhand
+    pve_damage: 3
+    slot_pve_damage: mainhand
+
+SPLIT_OAK:
+  material: STONE_AXE
+  name: '&a&lBổ &f&lSồi'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'CHIẾN PHỦ'
+    subtitle: 'BỔ SỒI'
+    seal: 'Bổ Sồi'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oBổ đôi cả những mắt gỗ cứng nhất.'
+    - '&8&oVân gỗ chỉ nơi lưỡi thép đi qua.'
+
+  auto-lore: true
+  stats:
+    damage: 5
+    slot_damage: mainhand
+    armor_pen: 1
+    slot_armor_pen: mainhand
+
+RAIDER:
+  material: IRON_AXE
+  name: '&b&lRìu Đột &f&lKích'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'CHIẾN PHỦ'
+    subtitle: 'RÌU ĐỘT KÍCH'
+    seal: 'Rìu Đột Kích'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oMột bên lưỡi mang huy hiệu hải'
+    - '&8&otặc.'
+    - '&8&oTiếng tù và vọng từ bên kia vịnh.'
+
+  auto-lore: true
+  stats:
+    damage: 9
+    slot_damage: mainhand
+    pvp_damage: 6
+    slot_pvp_damage: mainhand
+    armor_pen: 2
+    slot_armor_pen: mainhand
+
+BASALT_HORN:
+  material: IRON_AXE
+  name: '&7&lSừng Đá &f&lĐen'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'CHIẾN PHỦ'
+    subtitle: 'SỪNG ĐÁ ĐEN'
+    seal: 'Sừng Đá Đen'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oMài từ sừng của tượng canh hầm'
+    - '&8&omỏ.'
+    - '&8&oBụi mỏ vẫn nằm sâu trong vết rạn.'
+
+  element:
+    stone: 3
+
+  auto-lore: true
+  stats:
+    damage: 10
+    slot_damage: mainhand
+    health: 3
+    slot_health: mainhand
+    block_rate: 3
+    slot_block_rate: mainhand
+
+VOLCANO:
+  material: DIAMOND_AXE
+  name: '&c&lMiệng Núi &f&lLửa'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'CHIẾN PHỦ'
+    subtitle: 'MIỆNG NÚI LỬA'
+    seal: 'Miệng Núi Lửa'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oThan trong khe thép chưa từng'
+    - '&8&otắt.'
+    - '&8&oCó tiếng đá sôi dưới lớp xỉ.'
+
+  element:
+    fire: 4
+
+  auto-lore: true
+  stats:
+    damage: 14
+    slot_damage: mainhand
+    critical_damage: 15
+    slot_critical_damage: mainhand
+    pve_damage: 8
+    slot_pve_damage: mainhand
+
+THUNDER_OAK:
+  material: DIAMOND_AXE
+  name: '&e&lSồi Sét &f&lĐánh'
+  lore-format: storage_rpg
+  card:
+    accent: '&e'
+    title: 'CHIẾN PHỦ'
+    subtitle: 'SỒI SÉT ĐÁNH'
+    seal: 'Sồi Sét Đánh'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oLõi cây hóa bạc trong đêm giông.'
+    - '&8&oVết cháy rẽ nhánh như rễ cây.'
+
+  element:
+    lightning: 4
+
+  auto-lore: true
+  stats:
+    damage: 13
+    slot_damage: mainhand
+    penetration: 7
+    slot_penetration: mainhand
+    true_damage: 1
+    slot_true_damage: mainhand
+
+SIEGE_AXE:
+  material: DIAMOND_AXE
+  name: '&6&lPhá &f&lThành'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'CHIẾN PHỦ'
+    subtitle: 'PHÁ THÀNH'
+    seal: 'Phá Thành'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oCó tên mọi cổng thành từng bị'
+    - '&8&ophá.'
+    - '&8&oCánh cổng thứ chín chưa có tên.'
+
+  element:
+    earth: 5
+
+  auto-lore: true
+  stats:
+    damage: 19
+    slot_damage: mainhand
+    armor_pen: 6
+    slot_armor_pen: mainhand
+    penetration: 8
+    slot_penetration: mainhand
+
+EXECUTIONER:
+  material: NETHERITE_AXE
+  name: '&5&lRìu Phán &f&lQuyết'
+  lore-format: storage_rpg
+  card:
+    accent: '&5'
+    title: 'CHIẾN PHỦ'
+    subtitle: 'RÌU PHÁN QUYẾT'
+    seal: 'Rìu Phán Quyết'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oLưỡi rìu im lặng trước giờ tuyên'
+    - '&8&oán.'
+    - '&8&oNgười hành quyết đã tháo khăn'
+    - '&8&otrùm.'
+
+  element:
+    dark: 6
+
+  auto-lore: true
+  stats:
+    damage: 25
+    slot_damage: mainhand
+    critical_damage: 25
+    slot_critical_damage: mainhand
+    deep_wound: 10
+    slot_deep_wound: mainhand
+    armor_pen: 5
+    slot_armor_pen: mainhand

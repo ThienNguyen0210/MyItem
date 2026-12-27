@@ -1,0 +1,16 @@
+# MyItem • Cộng hưởng nhiều hệ
+# Phải đủ tất cả ngưỡng trong requirements cùng lúc. Xem tiến độ tại /elements.
+# Sao chép tệp và đổi id để tạo bộ mới. Các chỉ số thưởng nằm trong bonuses.
+
+id: storm_lord
+name: '&bLãnh Chúa Bão Tố'
+requirements:
+  WATER: 30
+  LIGHTNING: 30
+  WIND: 20
+bonuses:
+  stats:
+    elemental_mastery: 100
+    reaction_damage: 25
+  damage:
+    LIGHTNING: 10

@@ -1,11 +1,13 @@
 package org.ThienNguyen.API;
-import org.ThienNguyen.Listener.CacheListener;
-import org.ThienNguyen.Listener.PlayerCombatCache;
-import org.bukkit.Bukkit;
-import org.bukkit.entity.Player;
+
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
+import org.ThienNguyen.feature.combat.CombatCacheListener;
+import org.ThienNguyen.feature.combat.PlayerCombatCache;
+import org.bukkit.Bukkit;
+import org.bukkit.entity.Player;
+
 /**
  * Public API cho phép plugin khác cộng/nhân chỉ số cho người chơi (flat hoặc percent),
  * áp dụng LẶP LẠI mỗi lần stats được refresh (đổi đồ, respawn, join...) — khác với
@@ -46,7 +48,7 @@ public final class StatBoostAPI {
     /**
      * Nhân thêm {@code percent}% vào stat (vd 10.0 nghĩa là +10%), áp dụng SAU tất cả các
      * boost FLAT (kể cả flat của chính StatBoostAPI lẫn flat từ equipment/gem/combo), giống
-     * cách applyPercentStats()/AttributeAPI percent đang hoạt động trong CacheListener.
+     * cách applyPercentStats()/AttributeAPI percent đang hoạt động trong CombatCacheListener.
      */
     public static void addPercentBoost(UUID uuid, String sourceId, String statKey, double percent) {
         register(uuid, sourceId, new StatBoost(normalize(statKey), BoostType.PERCENT, percent));
@@ -80,11 +82,11 @@ public final class StatBoostAPI {
     private static void refresh(UUID uuid) {
         Player p = Bukkit.getPlayer(uuid);
         if (p != null && p.isOnline()) {
-            CacheListener.refreshCache(p);
+            CombatCacheListener.refreshCache(p);
         }
     }
     /**
-     * Gọi NỘI BỘ từ CacheListener#refreshCache(), sau khi mọi field gốc (equipment, gem,
+     * Gọi NỘI BỘ từ CombatCacheListener#refreshCache(), sau khi mọi field gốc (equipment, gem,
      * combo, MyAttribute...) đã được tính xong. Cộng flat trước, nhân percent sau — áp dụng
      * trực tiếp lên field CombatStats qua reflection (dùng chung registry tên stat của
      * PlayerCombatCache), nên bất kỳ stat nào đã có trong STAT_NAME_TO_FIELD đều tự động

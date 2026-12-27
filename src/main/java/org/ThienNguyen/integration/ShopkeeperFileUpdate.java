@@ -1,0 +1,42 @@
+package org.ThienNguyen.integration;
+
+import com.nisovin.shopkeepers.api.ShopkeepersAPI;
+import com.nisovin.shopkeepers.api.events.UpdateItemEvent;
+import org.ThienNguyen.Main;
+import org.bukkit.Bukkit;
+import org.bukkit.event.EventHandler;
+import org.bukkit.event.Listener;
+import org.bukkit.inventory.ItemStack;
+
+/**
+ * Hook cơ bản với Shopkeepers API.
+ * Hiện tại chỉ đăng ký event, không thay đổi item gì cả (dự án tạm dừng).
+ * Sau này có thể mở rộng lại ở đây nếu cần.
+ */
+public class ShopkeeperFileUpdate implements Listener {
+    private final Main plugin;
+    public ShopkeeperFileUpdate() {
+        this.plugin = Main.getInstance();
+    }
+    public void register() {
+        if (ShopkeepersAPI.isEnabled()) {
+            Bukkit.getPluginManager().registerEvents(this, plugin);
+            plugin.getLogger().info("[ShopkeeperHook] Đã đăng ký listener với Shopkeepers API");
+        } else {
+            plugin.getLogger().warning("[ShopkeeperHook] Shopkeepers không được enable, bỏ qua hook");
+        }
+    }
+    public void updateFileDirectly() {
+        if (ShopkeepersAPI.isEnabled()) {
+            ShopkeepersAPI.updateItems();
+            plugin.getLogger().info("[ShopkeeperHook] Đã gọi ShopkeepersAPI.updateItems()");
+        }
+    }
+    @EventHandler
+    public void onShopkeeperItemUpdate(UpdateItemEvent event) {
+        ItemStack item = event.getItem().copy();
+        if (item == null || item.getType().isAir() || !item.hasItemMeta()) {
+            return;
+        }
+    }
+}

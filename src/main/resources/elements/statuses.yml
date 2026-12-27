@@ -1,0 +1,93 @@
+# MyItem • Trạng thái nguyên tố
+# Dùng đúng ID bên dưới ở status hoặc full trong buildup.yml và ở status trong reactions.yml.
+# duration, interval và immunity tính bằng tick. 20 tick xấp xỉ 1 giây.
+# slow, incoming, armor-break, healing-reduction dùng 0–1: 0.25 nghĩa là 25%.
+# Riêng vulnerable dùng điểm phần trăm: 25 nghĩa là nhận thêm 25%.
+
+# Thiêu đốt: sau mỗi interval tick gây damage nhân số cộng dồn, tối đa max-stacks.
+BURNING:
+  duration: 80
+  interval: 20
+  damage: 1.5
+  max-stacks: 3
+
+# Ẩm ướt: nhận thêm 25% sát thương Lôi trong 100 tick.
+WET:
+  duration: 100
+  vulnerable:
+    LIGHTNING: 25
+
+# Làm chậm: giảm tốc chạy 20% và tốc đánh 15%.
+CHILLED:
+  duration: 50
+  slow: 0.20
+  attack-slow: 0.15
+
+# Điện giật: khóa kích hoạt kỹ năng MyItem, rồi miễn nhiễm tạm thời.
+SHOCKED:
+  duration: 15
+  silence: true
+  immunity: 30
+
+# Nứt giáp: giảm giáp vật lý của MyItem.
+FRACTURED:
+  duration: 80
+  armor-break: 0.20
+
+# Lộ điểm yếu: tăng sát thương nhận vào.
+EXPOSED:
+  duration: 60
+  incoming: 0.15
+
+# Trúng độc: giảm lượng máu hồi.
+POISONED:
+  duration: 100
+  healing-reduction: 0.50
+
+# Nguyền rủa: giảm cấp hiệu ứng có lợi được MyItem cấp lại.
+CURSED:
+  duration: 80
+  buff-reduction: 0.50
+
+# Thanh tẩy: thưởng sát thương khi đánh quái undead.
+PURIFIED:
+  duration: 40
+  undead-bonus: 0.40
+
+# Chảy máu: chỉ gây sát thương nếu mục tiêu đã di chuyển ngang.
+BLEEDING:
+  duration: 100
+  interval: 20
+  damage: 2
+  moving-only: true
+
+# Trói chân: khóa di chuyển ngang và nhảy, vẫn cho rơi xuống.
+ROOTED:
+  duration: 30
+  root: true
+  immunity: 60
+
+# Câm lặng: chặn kích hoạt Skill và Ability của MyItem.
+SILENCED:
+  duration: 40
+  silence: true
+  immunity: 60
+
+# Đóng băng 2 giây trước hệ số thời gian, sau đó miễn nhiễm thêm 5 giây.
+FROZEN:
+  duration: 40
+  root: true
+  silence: true
+  disarm: true
+  immunity: 100
+
+# Phá giáp mạnh sau phản ứng hoặc khi đầy tích lũy.
+SHATTERED:
+  duration: 60
+  armor-break: 0.40
+
+# Cháy mạnh: chỉnh damage và interval để đổi mức sát thương theo thời gian.
+INFERNO:
+  duration: 80
+  interval: 20
+  damage: 4

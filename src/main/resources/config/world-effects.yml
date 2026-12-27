@@ -1,0 +1,52 @@
+# MyItem • Tác động lên thế giới
+# Mặc định tắt. Chỉ bật từng dòng cần thiết, lưu rồi /mi validate và /mi reload.
+# Không cần xóa mẫu hay gỡ khả năng khỏi đồ. Chỉ có tác dụng với lần kích hoạt mới.
+# Ví dụ: muốn dùng sói của SPIRIT_WOLF thì đổi riêng summons thành true.
+# Text Display vẫn hoạt động độc lập: config/display/damage-numbers.yml → text-display.enabled.
+
+# Đổi block thật (FIRE_RAIN, FREEZE, LILAC_BLOOM_BOMB), đào vùng và phá khối do nổ.
+# Phá khối do nổ cần cả explosions và blocks, cùng break-blocks/destroy-blocks của nội tại.
+blocks: false
+
+# Kích hoạt nội tại khi người chơi phá khối (ON_BLOCK_BREAK).
+block-triggers: false
+
+# Nổ trực tiếp, TNT của nội tại, kỹ năng FireballExplosion và VoidCrystal.
+explosions: false
+
+# Sét thật và hiệu ứng sét của LIGHTNING, LightningStrike và nội tại.
+lightning: false
+
+# Sói, quái thường và quái MythicMobs do nội tại triệu hồi.
+summons: false
+
+# Giáp đứng trang trí do TNT_STUCK, DeathMark, SoulRelease và các kỹ năng kiếm tạo ra.
+# Không áp dụng cho chữ nổi Text Display.
+display-entities: false
+
+# Đạn thực thể, bình thuốc và mây hiệu ứng do nội tại tạo ra.
+# FireballExplosion cần bật thêm explosions vì có thể gây cháy hoặc nổ.
+projectiles: false
+
+# Nội tại tạo vật phẩm trực tiếp trên mặt đất. Không chặn hoàn đồ khi túi đầy.
+passive-drops: false
+
+# Chỉ bật sau khi đã xem các lệnh, script hoặc skill ngoài: chúng có thể tác động lên bản đồ.
+# commands: lệnh từ skill, nội tại và vật phẩm tiêu thụ. Khi tắt sẽ không trừ món chạy lệnh.
+commands: false
+
+# Cấu hình ở scripts/skills và scripts/abilities.
+scripts: false
+
+# Gọi kỹ năng MythicMobs từ skill hoặc nội tại.
+mythic-skills: false
+
+# Các cơ chế tự động khác có công tắc riêng, mặc định tắt trong bộ mẫu:
+#   config/combat/mob-drops.yml → settings.enabled (rơi đồ, tự nhặt, thưởng săn quái)
+#   config/items/journey.yml → hunts.<id>.enabled (từng bảng săn)
+#   elements/environment.yml → enabled (thời tiết, biome, thời gian, dung nham)
+#   elements/shields/fire-shield.yml → bỏ chú thích ở match để tự cấp khiên cho boss
+#   elements/profiles/<tên>.yml → enabled (hồ sơ tự áp lên quái)
+#   elements/settings.yml → features.mob-attacks, features.visuals, features.splash và max-zones
+#   config/display/particles.yml → enabled (hiệu ứng quanh người chơi)
+#   config/items/evolution.yml → settings.enable-broadcast và settings.effects.enabled

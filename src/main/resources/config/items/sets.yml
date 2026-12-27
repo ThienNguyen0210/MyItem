@@ -1,0 +1,16 @@
+# MyItem • Thưởng theo số món cùng bộ
+# Thử /mi set ember trên hai món rồi trang bị chúng. Dùng /mi set none để gỡ.
+# Mốc 2 và 3 cộng dồn. Hiệu ứng trùng tên dùng cấp cao nhất; 0 = cấp I, 1 = cấp II.
+# Tính bốn ô giáp và hai tay. Muốn yêu cầu đúng vị trí thì xem combos.yml.
+
+ember:
+  name: '&6Hỏa Long'
+
+  # Mỗi khóa số là số món tối thiểu. Nhân bản một mốc để thêm thưởng mới.
+  bonuses:
+    2:
+      effects:
+        SPEED: 0
+    3:
+      effects:
+        STRENGTH: 0

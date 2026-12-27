@@ -1,40 +1,230 @@
+# MyItem • Khai báo plugin cho Paper
+# Tệp kỹ thuật dùng khi build. Quản trị viên nên bắt đầu ở config.yml.
+# API tối thiểu cho bản JAR chung Paper 1.21.x và 26.4.
+
 name: MyItem
-version: 3.0
+version: '5.0'
 main: org.ThienNguyen.Main
-api-version: '1.13'
+api-version: '1.21'
 author: ThienDev
-description: Plugin quan ly vat pham tuy chinh
+softdepend:
+  - Vault
+  - PlaceholderAPI
+  - MythicMobs
+  - MMOCore
+  - Fabled
+  - Shopkeepers
+description: MyItem 5.0 • Vật phẩm RPG, giám định, chế tạo và chiến đấu nguyên tố
+
+# Các lệnh cấp cao và bí danh. /mi là tên ngắn của /myitem.
 commands:
+  elements:
+    description: Hồ sơ và bách khoa nguyên tố
+    usage: /elements [codex]
+    permission: myitem.elements
+
   myitem:
     description: Lenh chinh cho he thong MyItem
-    aliases: [mi]
-    permission: myitem.admin
+    aliases:
+      - mi
     usage: /<command>
+
   setname:
     description: Đổi tên vật phẩm trên tay (Hỗ trợ Hex)
     permission: myitem.setname
+
+  passiveeditor:
+    description: Open the in-game passive editor or discard a draft
+    permission: passive.editor
+    usage: /passiveeditor [discard]
+
   rpginv:
-    description: Đổi tên vật phẩm trên tay (Hỗ trợ Hex)
+    description: Open the jewelry inventory or manage jewelry types
     permission: myitem.rpginv
+
   setlore:
     description: Chỉnh sửa lore item
-    usage: /setlore <add|set|remove> <nội dung>
+    usage: /setlore <add|set|insert|remove|copy|paste> [nội dung]
     permission: myitem.setlore
+
   unbreaking:
     description: Bật/Tắt chế độ không thể phá hủy cho item.
     permission: myitem.unbreaking
+
   itemflag:
     description: Ẩn hoặc hiện các thuộc tính của item.
     permission: myitem.itemflag
+
   attribute:
     description: Ẩn hoặc hiện các thuộc tính của item.
     permission: myitem.attribute
+
   setmodel:
     description: "Đặt Custom Model Data cho item"
     permission: "myitem.setmodel"
+
   material:
     description: "Thay đổi loại vật liệu của item"
     permission: "myitem.material"
-    # and more...
-#Dự án ngưng update từ ngày 13.9.2026
-#
+
+# default: op dành cho OP; false cần cấp rõ ràng; true cấp mặc định.
+permissions:
+  # Cấp myitem.journey cho nhóm tham gia. Không bao gồm quyền cấp đồ hay sửa Tier.
+  myitem.journey:
+    default: op
+    children:
+      myitem.forge: true
+      myitem.hunt: true
+      myitem.compare: true
+      myitem.craft: true
+      myitem.salvage: true
+      myitem.ascend: true
+      myitem.roll: true
+      myitem.upgrade: true
+      myitem.socket: true
+      myitem.reforge: true
+  myitem.forge:
+    default: false
+  myitem.hunt:
+    default: false
+  myitem.compare:
+    default: false
+  myitem.craft:
+    default: false
+  myitem.salvage:
+    default: false
+  myitem.ascend:
+    default: false
+  myitem.elements:
+    default: true
+  myitem.elementdebug:
+    default: op
+  myitem.shield:
+    default: op
+  myitem.admin:
+    default: op
+    children:
+      myitem.rpginv: true
+  myitem.reload:
+    default: false
+  myitem.loreformat:
+    default: false
+  myitem.rpginv:
+    description: Mở kho trang sức của bản thân
+    default: true
+  myitem.jewelry.edit:
+    description: Thay đổi loại trang sức qua /rpginv type và untype
+    default: op
+  myitem.tiers.info:
+    default: true
+  myitem.tiers.list:
+    default: true
+  myitem.tiers.set:
+    default: op
+  myitem.tiers.reroll:
+    description: Bốc lại dòng phẩm chất miễn phí (quản trị)
+    default: op
+  myitem.tiers.admin:
+    default: op
+  myitem.tiers:
+    description: Quản trị phẩm chất, gán và tạo lại dòng thưởng trên vật phẩm
+    default: false
+  myitem.ic:
+    default: false
+  myitem.save:
+    default: false
+  myitem.load:
+    default: false
+  myitem.delete:
+    default: false
+  myitem.storage:
+    description: Quản lý mẫu TYPE ID trong items/, mở kho và cấp vật phẩm
+    default: false
+  myitem.give:
+    description: Chỉ cấp vật phẩm từ Storage với /mi give TYPE ID [player] [amount]
+    default: false
+  myitem.element:
+    default: false
+  myitem.stats:
+    default: false
+  myitem.owner-tag:
+    default: false
+  myitem.del-tag:
+    default: false
+  myitem.checkitem:
+    default: false
+  myitem.dye-color:
+    default: false
+  myitem.evo:
+    default: false
+  myitem.ability:
+    default: false
+  myitem.buff:
+    default: false
+  myitem.debuff:
+    default: false
+  myitem.skill:
+    default: false
+  myitem.unskill:
+    default: false
+  myitem.upgrade:
+    default: false
+  myitem.givegem:
+    default: false
+  myitem.giveamulet:
+    default: false
+  myitem.transfer:
+    default: false
+  myitem.enchant:
+    default: false
+  myitem.gemstone:
+    default: false
+  myitem.expire:
+    default: false
+  myitem.consume:
+    default: false
+  myitem.particle:
+    default: false
+  myitem.unparticle:
+    default: false
+  myitem.tooltip:
+    default: false
+  myitem.passive:
+    default: false
+  myitem.template:
+    default: false
+  myitem.roll:
+    description: Giám định một vật phẩm có chỉ số ẩn
+    default: op
+  myitem.reforge:
+    default: false
+  myitem.set:
+    default: false
+  myitem.history:
+    default: false
+  myitem.edit:
+    default: false
+  myitem.editor-all:
+    default: false
+    children:
+      myitem.edit: true
+      myitem.stats: true
+      myitem.ability: true
+      myitem.buff: true
+      myitem.debuff: true
+      myitem.element: true
+      myitem.skill: true
+      myitem.unskill: true
+      myitem.passive: true
+      myitem.setlore: true
+      myitem.setname: true
+      myitem.socket: true
+      myitem.set: true
+      myitem.upgrade: true
+      myitem.history: true
+  myitem.socket:
+    default: false
+  myitem.validate:
+    default: false
+  myitem.sync:
+    default: false

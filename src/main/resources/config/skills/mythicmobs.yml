@@ -1,0 +1,28 @@
+# Mặc định tắt trong config/world-effects.yml. Ví dụ: mythic-skills: true để gọi kỹ năng MythicMobs.
+# MyItem • Kỹ năng MythicMobs
+# Cần MythicMobs và kỹ năng tương ứng. ID ở đây dùng khi gắn lên đồ.
+# Thử /mi skill Mythicmob Blasting_Combo RIGHT_CLICK 5 1. Dùng /mi unskill Blasting_Combo để gỡ.
+
+# ID phải khớp chính xác với ID trong MythicMobs # dự án lỗi tạm thời không đụng
+Blasting_Combo:
+  damage: "%myitem_total_damage% * {value_level}"
+  default: 0.5
+  per-level: 0.1
+  mana: 20 #mana mmocore
+  lore:
+    - "&8&m       &r &d&lKỸ NĂNG HUYỀN THOẠI &8&m       "
+    - "&f▶ Kỹ năng: &bBộc Phá Liên Hoàn &7(Cấp %level%)"
+    - "&f▶ Kích hoạt: &e%trigger%"
+    - "&f▶ Sát thương: &7{value_level}x Sức mạnh"
+    - "&f▶ Hồi chiêu: &c%cooldown% giây"
+
+Super_Nova:
+  damage: "500 * {value_level}"
+  default: 1.0
+  per-level: 0.5
+  lore:
+    - "&8&m       &r &d&lKỸ NĂNG HUYỀN THOẠI &8&m       "
+    - "&f▶ Kỹ năng: &eSiêu Tân Tinh &7(Cấp %level%)"
+    - "&f▶ Kích hoạt: &e%trigger%"
+    - "&f▶ Trạng thái: &6Tàn Phá"
+    - "&f▶ Hồi chiêu: &c%cooldown% giây"

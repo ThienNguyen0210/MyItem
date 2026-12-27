@@ -1,0 +1,62 @@
+# MyItem • Khung tên và mô tả vật phẩm
+# Dùng /mi tooltip add <id> với ID dưới types. Dùng /mi tooltip undo để hoàn tác.
+# Nếu dùng ký tự trang trí riêng, người chơi cần có đúng gói tài nguyên.
+
+# fill-character là ký tự lấp khung. Hai giá trị fill-count chỉnh độ rộng hai bên.
+settings:
+  fill-character: ""
+  fill-count-right: 53
+  fill-count-left: 1
+
+# Dùng ký tự từ bộ font của gói tài nguyên trên máy chủ.
+# top là tên, mid là phần giữa, bottom là chân khung. custom-lines ghi đè theo số dòng.
+# Ví dụ: /mi tooltip add normal. Thử một mẫu trước khi chỉnh tất cả các khung.
+types:
+  normal:
+    top: "§f"
+    mid: "§f뀁"
+    bottom: "§f"
+    custom-lines:
+      1: "뀔"
+
+  common:
+    top: "§f뀍"
+    mid: "§f뀁"
+    bottom: "§f뀎"
+    custom-lines:
+      1: "뀔"
+
+  rare:
+    top: "§f뀊"
+    mid: "§f뀁"
+    bottom: "§f뀋"
+    custom-lines:
+      1: "뀔"
+
+  epic:
+    top: "§f뀇"
+    mid: "§f뀁"
+    bottom: "§f뀈"
+    custom-lines:
+      1: "뀔"
+
+  legendary:
+    top: "§f뀄"
+    mid: "§f뀁"
+    bottom: "§f뀅"
+    custom-lines:
+      1: "뀔"
+
+  mythic:
+    top: "§f뀀"
+    mid: "§f뀁"
+    bottom: "§f뀂"
+    custom-lines:
+      1: "뀔"
+
+  godlike:
+    top: "§f뀐"
+    mid: "§f뀁"
+    bottom: "§f뀑"
+    custom-lines:
+      1: "뀔"

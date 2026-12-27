@@ -1,0 +1,128 @@
+# MyItem • Nguyên tố • Chế độ cơ bản mặc định
+# enabled: false chỉ tắt phần NÂNG CAO. Tấn công và phòng thủ nguyên tố vẫn hoạt động.
+# Ví dụ: FIRE cấp 10 cộng 1 + 10 × 0.4 = 5 sát thương Lửa theo config/combat/elements.yml.
+# Phòng thủ FIRE cấp 5 giảm 5 × 2% = 10% phần Lửa → còn 4.5. Không giảm sát thương vật lý.
+# elemental_damage và elemental_defense vẫn cộng theo %. Trần kháng ở max-defense.
+# Chữ sát thương nổi chỉnh riêng trong config/display/damage-numbers.yml.
+#
+# BẬT NÂNG CAO: đổi enabled bên dưới thành true, rồi bật từng mục trong features.
+# Ví dụ: để kết hợp hai hệ, đổi reactions thành true. Để có hiệu ứng khi tích đủ điểm,
+# bật cả statuses và buildup. Muốn hiện thanh, chọn bar.mode: actionbar và bar.enabled: true.
+# Truyền hệ và cộng hưởng có công tắc riêng ở elements/infusions.yml.
+# Sau khi sửa dùng /mi validate rồi /mi reload. 20 tick = 1 giây.
+enabled: false
+
+# Các mục sau chỉ hoạt động khi enabled ở trên là true.
+features:
+  # Cho phép khiên hấp thụ đòn đánh chính. Xem shields/.
+  shields: false
+
+  # Cho phép hai đòn khác hệ kết hợp. Xem reactions.yml.
+  reactions: false
+
+  # Tắt trạng thái cũng tắt tích lũy vì không còn hiệu ứng khi đầy.
+  statuses: false
+
+  # Tắt mục này để giữ trạng thái trực tiếp, bỏ hiệu ứng khi đầy thanh.
+  buildup: false
+
+  # Chỉ quái có attack-elements trong profile hoặc được truyền hệ mới có đòn nguyên tố.
+  # Ví dụ: bật mục này và enabled trong profile quái, sau đó khai báo attack-elements.
+  mob-attacks: false
+
+  # Sát thương/trạng thái lan tức thời do phản ứng và cộng hưởng. Vùng kéo dài dùng max-zones.
+  splash: false
+
+  # Hạt và âm thanh nguyên tố. Chữ nổi chỉnh ở config/display/damage-numbers.yml.
+  visuals: false
+
+# Thời gian hệ đầu tiên còn lưu trên mục tiêu để đòn sau tạo phản ứng.
+aura-ticks: 100
+
+# Thời gian chờ chung sau phản ứng trên cùng mục tiêu.
+reaction-cooldown: 10
+
+# true: xóa aura cũ sau phản ứng. Một đòn kích hoạt tối đa một phản ứng.
+consume-aura: true
+
+# Cho sát thương lan trúng người chơi. Giữ false nếu chỉ muốn lan sang quái.
+secondary-hit-players: false
+
+# Số vùng sát thương cùng tồn tại. Đặt 0 nếu muốn tắt tạo vùng.
+max-zones: 0  # Ví dụ: đặt 64 nếu muốn cho phép tối đa 64 vùng.
+
+# Số mục tiêu phụ tối đa cho mỗi lần lan.
+max-targets: 8
+
+# Số điểm phần trăm kháng mỗi cấp phòng thủ cùng hệ.
+defense-per-level: 2.0
+
+# Trần kháng thông thường, không áp dụng cho miễn nhiễm riêng trong profile.
+max-defense: 90.0
+
+# Chí mạng nguyên tố gây 1,5 lần sát thương trước thưởng riêng.
+base-crit-multiplier: 1.5
+
+mastery:
+  # Hệ số thưởng = 1 + bonus * mastery / (mastery + half-point)
+  bonus: 2.0
+  half-point: 500.0
+
+# Chọn theo mục tiêu nhận đòn. 1.0 giữ nguyên, 0.5 giảm một nửa, 2.0 tăng gấp đôi.
+modes:
+  # damage: sát thương, buildup: điểm tích, duration: thời gian, reaction: sức phản ứng.
+  player:
+    damage: 1.0
+    buildup: 0.5
+    duration: 0.5
+    reaction: 0.65
+
+  monster:
+    damage: 1.0
+    buildup: 1.0
+    duration: 1.0
+    reaction: 1.0
+
+  boss:
+    damage: 1.0
+    buildup: 0.25
+    duration: 0.4
+    reaction: 0.9
+
+# Mob thuộc danh sách này hoặc có boss-tag dùng hệ số boss ở trên.
+boss-types:
+  - ENDER_DRAGON
+  - WITHER
+  - WARDEN
+
+boss-tag: myitem_boss
+
+# Bên trái là tên thay thế, bên phải là hệ chuẩn. Không tham chiếu vòng.
+aliases:
+  LOI: LIGHTNING
+  THUNDER: LIGHTNING
+  BANG: ICE
+  FROST: ICE
+  PHONG: WIND
+  DAT: EARTH
+  STONE: EARTH
+  QUANG: HOLY
+  AM: DARK
+  SHADOW: DARK
+
+# Thông báo cho người đánh. Tắt thông báo không làm mất hiệu ứng trong trận.
+bar:
+  # sendmess (chat) | bossbar | actionbar | none. File cũ thiếu mode sẽ dùng sendmess.
+  mode: none
+  enabled: false
+
+  # Chỉ áp dụng cho mode: bossbar. duration là thời gian giữ thanh sau lần cập nhật cuối.
+  bossbar:
+    duration: 50
+    color: BLUE
+    style: SOLID
+
+  # Số ký tự của thanh chữ, từ 1 đến 40.
+  width: 10
+  text: '&b{element} &3{bar} &f{value}/{max} {status}'
+  reaction: '&6✦ {name} &7• &b{element} {bar} &f{value}/{max} {status}'

@@ -1,0 +1,13 @@
+# MyItem • Hiển thị phù phép
+# Cầm vật phẩm và dùng /mi enchant sharpness 3. Nhập cấp 0 để gỡ.
+# Chỉnh phần chữ hiển thị, giữ nguyên ID phù phép và các biến trong mẫu.
+
+settings:
+  # Nếu true, sẽ ẩn enchant gốc và ghi vào Lore
+  custom-enchant-lore: false
+# Định nghĩa tên hiển thị cho các Enchant Vanilla trong Lore
+# lưu ý tên định nghĩa không ghi hoa
+display:
+  sharpness: "&eSắc bén {value}"
+  protection: "&7Bảo vệ {value}"
+  # Thêm các enchant khác tại đây...

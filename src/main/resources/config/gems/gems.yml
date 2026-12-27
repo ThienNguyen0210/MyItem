@@ -1,0 +1,21 @@
+# MyItem • Ngọc để khảm
+# Thử /mi gemstone give gem ruby1 Steve 1. Thay Steve bằng tên người chơi đang online.
+# type phải khớp loại lỗ trong socket-types.yml. success: 100 là luôn thành công.
+# Đá dùng cho cường hóa nằm ở config/upgrades/gems.yml, khác với ngọc khảm.
+
+ruby1:
+  display-name: '&cRuby Ngọn Lửa'
+  type: common
+  material: REDSTONE
+  success: 100
+  format: '&c[ ● ] Ruby Ngọn Lửa'
+  lore:
+    - '&7Khảm vào lỗ thường'
+
+  # Dùng một mục apply duy nhất. Mỗi dòng stats gồm tên chỉ số và giá trị.
+  apply:
+    # Muốn cộng 5 cấp Hỏa? Bỏ dấu # và khoảng trắng sau nó ở hai dòng dưới.
+    # element:
+    #   - "FIRE:5"
+    stats:
+      - 'DAMAGE:5'

@@ -1,0 +1,215 @@
+# MyItem • Khiên • tay phụ • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse SHIELD | /mi get SHIELD LINDEN
+# Chỉ số của khiên được giới hạn ở offhand. Đặt vào tay phụ để thử.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give SHIELD LINDEN Steve 1 để cấp.
+
+LINDEN:
+  material: SHIELD
+  name: '&7&lKhiên Gỗ &f&lĐoạn'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'KHIÊN'
+    subtitle: 'KHIÊN GỖ ĐOẠN'
+    seal: 'Khiên Gỗ Đoạn'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oGhép từ ba tấm gỗ nhẹ.'
+    - '&8&oMùi gỗ non còn vương sau quai da.'
+
+  auto-lore: true
+  stats:
+    armor: 1
+    slot_armor: offhand
+    block_rate: 2
+    slot_block_rate: offhand
+
+COPPER_WALL:
+  material: SHIELD
+  name: '&a&lTường &f&lĐồng'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'KHIÊN'
+    subtitle: 'TƯỜNG ĐỒNG'
+    seal: 'Tường Đồng'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oĐinh tán xếp thành hình lục giác.'
+    - '&8&oVành đồng giữ vết lõm của mũi'
+    - '&8&olao.'
+
+  auto-lore: true
+  stats:
+    armor: 2
+    slot_armor: offhand
+    block_rate: 3
+    slot_block_rate: offhand
+    health: 2
+    slot_health: offhand
+
+TURTLE_GUARD:
+  material: SHIELD
+  name: '&3&lMai &f&lRùa'
+  lore-format: storage_rpg
+  card:
+    accent: '&3'
+    title: 'KHIÊN'
+    subtitle: 'MAI RÙA'
+    seal: 'Mai Rùa'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oVân mai kể đường đi của rùa biển.'
+    - '&8&oNước triều chưa rửa mờ đường vân.'
+
+  element:
+    def_water: 3
+
+  auto-lore: true
+  stats:
+    armor: 3
+    slot_armor: offhand
+    damage_reduction: 1
+    slot_damage_reduction: offhand
+    health: 4
+    slot_health: offhand
+
+BRAMBLE:
+  material: SHIELD
+  name: '&6&lKhiên Bụi &f&lGai'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'KHIÊN'
+    subtitle: 'KHIÊN BỤI GAI'
+    seal: 'Khiên Bụi Gai'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oGai nhọn mọc dọc vành khiên.'
+    - '&8&oMột nhành non mọc giữa vết nứt.'
+
+  element:
+    def_earth: 4
+
+  auto-lore: true
+  stats:
+    armor: 4
+    slot_armor: offhand
+    thorns: 6
+    slot_thorns: offhand
+    block_rate: 3
+    slot_block_rate: offhand
+
+MIRROR_WARD:
+  material: SHIELD
+  name: '&b&lGương &f&lBăng'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'KHIÊN'
+    subtitle: 'GƯƠNG BĂNG'
+    seal: 'Gương Băng'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oMặt gương soi được cả bóng phép'
+    - '&8&othuật.'
+    - '&8&oKẻ nhìn lâu sẽ thấy mùa đông.'
+
+  element:
+    def_ice: 5
+
+  auto-lore: true
+  stats:
+    armor: 5
+    slot_armor: offhand
+    magic_defense: 6
+    slot_magic_defense: offhand
+    elemental_defense: 8
+    slot_elemental_defense: offhand
+
+SUN_DISC:
+  material: SHIELD
+  name: '&6&lĐĩa Mặt &f&lTrời'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'KHIÊN'
+    subtitle: 'ĐĨA MẶT TRỜI'
+    seal: 'Đĩa Mặt Trời'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oĐón ánh nắng đầu tiên trên tường'
+    - '&8&othành.'
+    - '&8&oBóng đêm dừng lại nơi vành khiên.'
+
+  element:
+    def_holy: 6
+
+  auto-lore: true
+  stats:
+    armor: 6
+    slot_armor: offhand
+    critical_damage_reduction: 8
+    slot_critical_damage_reduction: offhand
+    health_regen: 1
+    slot_health_regen: offhand
+
+OBSIDIAN:
+  material: SHIELD
+  name: '&c&lThành Hắc &f&lDiện'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'KHIÊN'
+    subtitle: 'THÀNH HẮC DIỆN'
+    seal: 'Thành Hắc Diện'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oKính núi lửa đen tuyền bọc lõi'
+    - '&8&othép.'
+    - '&8&oMặt đá còn phản chiếu miệng núi.'
+
+  element:
+    def_fire: 7
+
+  auto-lore: true
+  stats:
+    armor: 7
+    slot_armor: offhand
+    damage_reduction: 2
+    slot_damage_reduction: offhand
+    health: 7
+    slot_health: offhand
+    block_rate: 5
+    slot_block_rate: offhand
+
+AEGIS:
+  material: SHIELD
+  name: '&5&lKhiên Thiên &f&lMôn'
+  lore-format: storage_rpg
+  card:
+    accent: '&5'
+    title: 'KHIÊN'
+    subtitle: 'KHIÊN THIÊN MÔN'
+    seal: 'Khiên Thiên Môn'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oNgười giữ cổng truyền lại trước'
+    - '&8&ongày rời núi.'
+    - '&8&oPhía sau tấm khiên là đường về.'
+
+  element:
+    def_void: 8
+
+  auto-lore: true
+  stats:
+    armor: 8
+    slot_armor: offhand
+    block_rate: 8
+    slot_block_rate: offhand
+    magic_defense: 8
+    slot_magic_defense: offhand
+    status_resistance: 10
+    slot_status_resistance: offhand

@@ -1,0 +1,45 @@
+# MyItem • Mẫu Long Hồn • /mi template dragon blade
+# Mỗi khóa ngoài cùng là một ID. Nhân bản cả khối và đổi ID để tạo món khác.
+# Muốn cấp cho người khác, thêm tên ở cuối: /mi template dragon blade Steve.
+
+blade:
+  material: NETHERITE_SWORD
+  name: '&5Kiếm Long Hồn'
+
+  # attack gây sát thương, points chỉ cộng điểm cộng hưởng. Hai khóa có chức năng khác nhau.
+  elements:
+    attack:
+      DRAGON_SOUL: 10
+    points:
+      FIRE: 20
+
+  # Chuyển 40% sát thương vật lý sang Hỏa. Không cộng thêm 40% sát thương miễn phí.
+  infusion:
+    element: FIRE
+    conversion: 40
+    priority: 5
+    stackable: true
+
+ward:
+  material: DIAMOND_HELMET
+  name: '&6Mũ Kháng Hỏa'
+  elements:
+    # Tra cứu ID trong elements/profiles/.
+    profile: fire_ward
+    points:
+      FIRE: 10
+
+ring:
+  material: GOLD_NUGGET
+  name: '&eNhẫn Hỏa'
+
+  # Loại trang sức phải khớp cấu hình ô trong config/items/jewelry.yml.
+  jewelry-type: nhan
+  elements:
+    points:
+      FIRE: 25
+  infusion:
+    element: FIRE
+    conversion: 10
+    priority: 1
+    stackable: true

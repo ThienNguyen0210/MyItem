@@ -1,0 +1,241 @@
+# MyItem • Đinh ba • cận chiến và ném • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse TRIDENT | /mi get TRIDENT FISHER_SPEAR
+# slot_<chỉ số>: mainhand giới hạn ở tay chính. Sửa stats rồi /mi storage reload.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give TRIDENT FISHER_SPEAR Steve 1 để cấp.
+
+FISHER_SPEAR:
+  material: TRIDENT
+  name: '&7&lĐinh Ba Ngư &f&lPhủ'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'ĐINH BA'
+    subtitle: 'ĐINH BA NGƯ PHỦ'
+    seal: 'Đinh Ba Ngư Phủ'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oMũi giữa dài thêm đúng một đốt'
+    - '&8&otay.'
+    - '&8&oNơi nước cạn, bóng cá vẫn lẩn'
+    - '&8&okhuất.'
+
+  auto-lore: true
+  stats:
+    damage: 3
+    slot_damage: mainhand
+    accuracy: 2
+    slot_accuracy: mainhand
+
+REEF_SPIKE:
+  material: TRIDENT
+  name: '&3&lGai Rạn &f&lĐá'
+  lore-format: storage_rpg
+  card:
+    accent: '&3'
+    title: 'ĐINH BA'
+    subtitle: 'GAI RẠN ĐÁ'
+    seal: 'Gai Rạn Đá'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oRong biển quấn chặt phần chuôi.'
+    - '&8&oTừng mắc vào mỏ neo của tàu bạc.'
+
+  element:
+    water: 2
+
+  enchants:
+    loyalty: 1
+
+  auto-lore: true
+  stats:
+    damage: 5
+    slot_damage: mainhand
+    pve_damage: 4
+    slot_pve_damage: mainhand
+
+DEEP_HOOK:
+  material: TRIDENT
+  name: '&3&lMóc Vực &f&lSâu'
+  lore-format: storage_rpg
+  card:
+    accent: '&3'
+    title: 'ĐINH BA'
+    subtitle: 'MÓC VỰC SÂU'
+    seal: 'Móc Vực Sâu'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oĐược kéo lên từ một xác tàu cổ.'
+    - '&8&oSợi xích đứt còn quấn dưới cán.'
+
+  element:
+    water: 3
+
+  enchants:
+    impaling: 2
+
+  auto-lore: true
+  stats:
+    damage: 8
+    slot_damage: mainhand
+    armor_pen: 2
+    slot_armor_pen: mainhand
+    health: 2
+    slot_health: mainhand
+
+ICE_CURRENT:
+  material: TRIDENT
+  name: '&b&lHàn &f&lLưu'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'ĐINH BA'
+    subtitle: 'HÀN LƯU'
+    seal: 'Hàn Lưu'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oDòng hải lưu lạnh nhất chảy giữa'
+    - '&8&oba mũi thép.'
+    - '&8&oMũi giáo giữ lại mùa đông của'
+    - '&8&obiển.'
+
+  element:
+    ice: 3
+
+  enchants:
+    riptide: 1
+
+  auto-lore: true
+  stats:
+    damage: 7
+    slot_damage: mainhand
+    buildup_power: 9
+    slot_buildup_power: mainhand
+    movement_speed: 3
+    slot_movement_speed: mainhand
+
+STORM_FORK:
+  material: TRIDENT
+  name: '&e&lChạc Gọi &f&lSấm'
+  lore-format: storage_rpg
+  card:
+    accent: '&e'
+    title: 'ĐINH BA'
+    subtitle: 'CHẠC GỌI SẤM'
+    seal: 'Chạc Gọi Sấm'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oĐón tia chớp trên đỉnh hải đăng.'
+    - '&8&oÁnh chớp vạch lối cho tàu trở về.'
+
+  element:
+    lightning: 4
+
+  enchants:
+    channeling: 1
+    loyalty: 2
+
+  auto-lore: true
+  stats:
+    damage: 12
+    slot_damage: mainhand
+    reaction_damage: 10
+    slot_reaction_damage: mainhand
+    elemental_mastery: 10
+    slot_elemental_mastery: mainhand
+
+SALT_CROWN:
+  material: TRIDENT
+  name: '&3&lVương Miện &f&lMuối'
+  lore-format: storage_rpg
+  card:
+    accent: '&3'
+    title: 'ĐINH BA'
+    subtitle: 'VƯƠNG MIỆN MUỐI'
+    seal: 'Vương Miện Muối'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oTinh thể muối phủ kín huy hiệu'
+    - '&8&ocủa vua biển.'
+    - '&8&oMuối khô vẫn đọng thành hình'
+    - '&8&ovương miện.'
+
+  element:
+    water: 4
+
+  enchants:
+    impaling: 3
+
+  auto-lore: true
+  stats:
+    damage: 13
+    slot_damage: mainhand
+    pve_damage: 10
+    slot_pve_damage: mainhand
+    block_rate: 4
+    slot_block_rate: mainhand
+
+ABYSS_CURRENT:
+  material: TRIDENT
+  name: '&5&lDòng Xiết &f&lĐen'
+  lore-format: storage_rpg
+  card:
+    accent: '&5'
+    title: 'ĐINH BA'
+    subtitle: 'DÒNG XIẾT ĐEN'
+    seal: 'Dòng Xiết Đen'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oThủy triều cuốn theo tiếng hát'
+    - '&8&odưới vực.'
+    - '&8&oDưới vực sâu không còn ánh mặt'
+    - '&8&otrời.'
+
+  element:
+    dark: 5
+
+  enchants:
+    riptide: 3
+
+  auto-lore: true
+  stats:
+    damage: 16
+    slot_damage: mainhand
+    attack_speed: 8
+    slot_attack_speed: mainhand
+    lifesteal: 2
+    slot_lifesteal: mainhand
+
+OCEAN_KING:
+  material: TRIDENT
+  name: '&3&lHải Vương &f&lKích'
+  lore-format: storage_rpg
+  card:
+    accent: '&3'
+    title: 'HẢI KÍCH'
+    subtitle: 'VƯƠNG TRIỀU'
+    seal: 'Hải Vương Ấn'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oBa mũi giáo tượng trưng cho ba'
+    - '&8&ovùng biển.'
+    - '&8&oBa dòng hải lưu gặp nhau tại đây.'
+
+  element:
+    water: 6
+
+  enchants:
+    loyalty: 3
+    impaling: 5
+
+  auto-lore: true
+  stats:
+    damage: 21
+    slot_damage: mainhand
+    critical_chance: 8
+    slot_critical_chance: mainhand
+    elemental_damage: 14
+    slot_elemental_damage: mainhand
+    accuracy: 8
+    slot_accuracy: mainhand

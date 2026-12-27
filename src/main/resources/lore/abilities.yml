@@ -1,0 +1,339 @@
+# MyItem • Mô tả năng lực
+# Cầm vật phẩm và dùng /mi ability để chọn năng lực. Sửa mô tả dưới đúng ID của năng lực.
+# Tệp này chỉ định dạng chữ. Thời điểm kích hoạt nằm ở config/skills/ability-targets.yml.
+
+# =====================================================================
+# SYSTEM CONFIG - ABILITIES LORE FORMAT
+# =====================================================================
+# Đã đồng bộ đầy đủ các key theo danh sách gợi ý tab-complete (phân biệt hoa thường)
+abilities:
+  LIGHTNING:
+    lore:
+      - "&f⚡ &a{chance}% Kích Hoạt Lôi Điện Cấp {level}"
+  POISON:
+    lore:
+      - "&f🧪 &a{chance}% Kích Hoạt Độc Cấp {level}"
+  WEAK:
+    lore:
+      - "&f📉 &a{chance}% Kích Hoạt Hư Nhược Cấp {level}"
+  HUNGER:
+    lore:
+      - "&f🍖 &a{chance}% Kích Hoạt Cơn Đói Cấp {level}"
+  TIRED:
+    lore:
+      - "&f💤 &a{chance}% Kích Hoạt Bì Lao Cấp {level}"
+  CONFUSE:
+    lore:
+      - "&f🌀 &a{chance}% Kích Hoạt Hỗn Loạn Cấp {level}"
+  WITHER:
+    lore:
+      - "&f💀 &a{chance}% Kích Hoạt Héo Tàn Cấp {level}"
+  BLIND:
+    lore:
+      - "&f🕶 &a{chance}% Kích Hoạt Manh Cấp {level}"
+  SLOWNESS:
+    lore:
+      - "&f🐢 &a{chance}% Kích Hoạt Trì Hoãn Cấp {level}"
+  AIR_SHOCK:
+    lore:
+      - "&f💨 &a{chance}% Kích Hoạt Phong Chấn Cấp {level}"
+  CURSE:
+    lore:
+      - "&f🧿 &a{chance}% Kích Hoạt Nguyền Chú Cấp {level}"
+  BUBBLE:
+    lore:
+      - "&f🫧 &a{chance}% Kích Hoạt Khí Bào Cấp {level}"
+  BLEED:
+    lore:
+      - "&f🩸 &a{chance}% Kích Hoạt Xuất Huyết Cấp {level}"
+  FIRE_VORTEX:
+    lore:
+      - "&f🌪 &a{chance}% Kích Hoạt Hỏa Toàn Cấp {level}"
+  FREEZE:
+    lore:
+      - "&f❄ &a{chance}% Kích Hoạt Đóng Băng Cấp {level}"
+  DISARM:
+    lore:
+      - "&f⚔ &a{chance}% Kích Hoạt Giải Giáp Cấp {level}"
+  EXPLODE:
+    lore:
+      - "&f💣 &a{chance}% Kích Hoạt Bạo Phá Cấp {level}"
+  FLAME_PULSE:
+    lore:
+      - "&f🔥 &a{chance}% Kích Hoạt Hỏa Xung Cấp {level}"
+  ANGEL:
+    lore:
+      - "&f👼 &a{chance}% Kích Hoạt Thiên Sứ Cấp {level}"
+  SHADOW_DEVOUR:
+    lore:
+      - "&f👥 &a{chance}% Kích Hoạt Ảnh Thực Cấp {level}"
+  SONIC_WAVE:
+    lore:
+      - "&f🔊 &a{chance}% Kích Hoạt Âm Ba Cấp {level}"
+  FIRE_RAIN:
+    lore:
+      - "&f☄ &a{chance}% Kích Hoạt Hỏa Vũ Cấp {level}"
+  STAR_RITUAL:
+    lore:
+      - "&f✨ &a{chance}% Kích Hoạt Tinh Nghi Cấp {level}"
+  FIRE_TRIPLE_SHOT:
+    lore:
+      - "&f🏹 &a{chance}% Kích Hoạt Tam Liên Hỏa Cấp {level}"
+  STAR_FALL:
+    lore:
+      - "&f🌟 &a{chance}% Kích Hoạt Tinh Vẫn Cấp {level}"
+  SUN_STRIKE_AOE:
+    lore:
+      - "&f🔆 &a{chance}% Kích Hoạt Nhật Kích Phạm Vi Cấp {level}"
+  BLACK_HOLE:
+    lore:
+      - "&f🕳 &a{chance}% Kích Hoạt Hắc Động Cấp {level}"
+  SHADOW_WAVE:
+    lore:
+      - "&f👤 &a{chance}% Kích Hoạt Ảnh Ba Cấp {level}"
+  FAIRY_CHAIN:
+    lore:
+      - "&f🔗 &a{chance}% Kích Hoạt Tiên Liên Cấp {level}"
+  LILAC_BLOOM_BOMB:
+    lore:
+      - "&f🌸 &a{chance}% Kích Hoạt Tử Đinh Hoa Bạo Cấp {level}"
+  LEAF_STORM:
+    lore:
+      - "&f🍃 &a{chance}% Kích Hoạt Diệp Bạo Cấp {level}"
+  SPIRIT_WOLF:
+    lore:
+      - "&f🐺 &a{chance}% Kích Hoạt Linh Lang Cấp {level}"
+  PLAGUE_SPREAD:
+    lore:
+      - "&f🦠 &a{chance}% Kích Hoạt Dịch Tán Cấp {level}"
+  WIND_TORNADO:
+    lore:
+      - "&f🌪 &a{chance}% Kích Hoạt Phong Long Cấp {level}"
+  FIRE_ORB:
+    lore:
+      - "&f🔮 &a{chance}% Kích Hoạt Hỏa Cầu Cấp {level}"
+  PLASMA_ORB:
+    lore:
+      - "&f🔵 &a{chance}% Kích Hoạt Ly Tử Cầu Cấp {level}"
+  ELECTRIC_BLADE:
+    lore:
+      - "&f⚡ &a{chance}% Kích Hoạt Điện Nhận Cấp {level}"
+  FIRST_STRIKE:
+    lore:
+      - "&f🗡 &a{chance}% Kích Hoạt Tiên Kích Cấp {level}"
+  TNT_STUCK:
+    lore:
+      - "&f🧨 &a{chance}% Kích Hoạt Phụ Bám TNT Cấp {level}"
+  BadLuck:
+    lore:
+      - "&f🎲 &a{chance}% Kích Hoạt Ác Vận Cấp {level}"
+  Bubble_Deflector:
+    lore:
+      - "&f🛡 &a{chance}% Kích Hoạt Khí Bào Phản Cấp {level}"
+  DARK_FLAME:
+    lore:
+      - "&f🔥 &a{chance}% Kích Hoạt Ám Diệm Cấp {level}"
+  DARK_IMPACT:
+    lore:
+      - "&f💥 &a{chance}% Kích Hoạt Ám Kích Cấp {level}"
+  ROOTS:
+    lore:
+      - "&f🪵 &a{chance}% Kích Hoạt Thụ Căn Cấp {level}"
+  VAMPIRISM:
+    lore:
+      - "&f🦇 &a{chance}% Kích Hoạt Hấp Huyết Cấp {level}"
+  VENOM_SPREAD:
+    lore:
+      - "&f🧪 &a{chance}% Kích Hoạt Độc Tán Cấp {level}"
+  SOLAR_SEAL:
+    lore:
+      - "&f🔆 &a{chance}% Kích Hoạt Nhật Ấn Cấp {level}"
+  RADIANT_WAVE:
+    lore:
+      - "&f✨ &a{chance}% Kích Hoạt Quang Ba Cấp {level}"
+  FROST_NOVA:
+    lore:
+      - "&f❄ &a{chance}% Kích Hoạt Sương Giá Bộc Phát Cấp {level}"
+  CHAIN_LIGHTNING:
+    lore:
+      - "&f⚡ &a{chance}% Kích Hoạt Sấm Sét Liên Hoàn Cấp {level}"
+  VOID_PULL:
+    lore:
+      - "&f🕳 &a{chance}% Kích Hoạt Hư Không Hút Cạn Cấp {level}"
+  THORN_ARMOR:
+    lore:
+      - "&f🌵 &a{chance}% Kích Hoạt Giáp Gai Phản Kích Cấp {level}"
+  METEOR_STRIKE:
+    lore:
+      - "&f☄ &a{chance}% Kích Hoạt Thiên Thạch Giáng Lâm Cấp {level}"
+  HEALING_AURA:
+    lore:
+      - "&f💚 &a{chance}% Kích Hoạt Hào Quang Hồi Phục Cấp {level}"
+  SHADOW_STEP:
+    lore:
+      - "&f👥 &a{chance}% Kích Hoạt Bước Chân Bóng Tối Cấp {level}"
+  POISON_CLOUD:
+    lore:
+      - "&f🧪 &a{chance}% Kích Hoạt Vân Vụ Độc Dược Cấp {level}"
+  EARTHQUAKE_SLAM:
+    lore:
+      - "&f🌋 &a{chance}% Kích Hoạt Địa Chấn Sập Sàn Cấp {level}"
+  CELESTIAL_JUDGMENT:
+    lore:
+      - "&f✨ &a{chance}% Kích Hoạt Phán Xét Thiên Thượng Cấp {level}"
+  VENOM_LANCE:
+    lore:
+      - "&f🎋 &a{chance}% Kích Hoạt Mâu Độc Xuyên Phá Cấp {level}"
+  EMBER_TRAIL:
+    lore:
+      - "&f🔥 &a{chance}% Kích Hoạt Vệt Lửa Tro Tàn Cấp {level}"
+  CORRUPTED_GROUND:
+    lore:
+      - "&f🥀 &a{chance}% Kích Hoạt Vùng Đất Hắc Ám Cấp {level}"
+  STORM_CAGE:
+    lore:
+      - "&f⚡ &a{chance}% Kích Hoạt Lồng Sấm Sét Cấp {level}"
+  SPECTRAL_HOWL:
+    lore:
+      - "&f👻 &a{chance}% Kích Hoạt Tiếng Hét Hồn Ma Cấp {level}"
+  RUNIC_BLAST:
+    lore:
+      - "&f🔮 &a{chance}% Kích Hoạt Pháp Ấn Nổ Tung Cấp {level}"
+  STELLAR_COLLAPSE:
+    lore:
+      - "&f🌟 &a{chance}% Kích Hoạt Sụp Đổ Tinh Vân Cấp {level}"
+  BONE_SPIRE:
+    lore:
+      - "&f🦴 &a{chance}% Kích Hoạt Cọc Xương Gai Đôi Cấp {level}"
+  TIDAL_CRUSH:
+    lore:
+      - "&f🌊 &a{chance}% Kích Hoạt Sóng Triều Cuốn Phũ Cấp {level}"
+  INFERNO_RING:
+    lore:
+      - "&f🌋 &a{chance}% Kích Hoạt Vòng Tròn Địa Ngục Cấp {level}"
+  FROST_LANCE:
+    lore:
+      - "&f❄ &a{chance}% Kích Hoạt Thương Băng Giá Cấp {level}"
+  VOID_RIFT:
+    lore:
+      - "&f🕳 &a{chance}% Kích Hoạt Khe Nứt Hư Không Cấp {level}"
+  BLADE_DANCE:
+    lore:
+      - "&f⚔ &a{chance}% Kích Hoạt Vũ Khúc Kiếm Quang Cấp {level}"
+  INFERNO_PULSE:
+    lore:
+      - "&f🔥 &a{chance}% Kích Hoạt Xung Kích Địa Ngục Cấp {level}"
+  THUNDER_CASCADE:
+    lore:
+      - "&f⚡ &a{chance}% Kích Hoạt Sấm Sét Trút Xuống Cấp {level}"
+  CRIMSON_THORNS:
+    lore:
+      - "&f🌹 &a{chance}% Kích Hoạt Gai Máu Trồi Lên Cấp {level}"
+  SHADOW_STEP_SLASH:
+    lore:
+      - "&f👤 &a{chance}% Kích Hoạt Ảnh Bộ Trảm Cấp {level}"
+  TOXIC_BLOOM:
+    lore:
+      - "&f🌸 &a{chance}% Kích Hoạt Đóa Hoa Độc Dược Cấp {level}"
+  GALE_FANG:
+    lore:
+      - "&f🍃 &a{chance}% Kích Hoạt Nanh Gió Cuồng Phong Cấp {level}"
+  EMBER_SPIRAL:
+    lore:
+      - "&f🔥 &a{chance}% Kích Hoạt Hỏa Xoắn Ốc Cấp {level}"
+  TIDAL_CRESCENT:
+    lore:
+      - "&f🌊 &a{chance}% Kích Hoạt Thủy Nguyệt Đao Cấp {level}"
+  GRAVITY_CRUSH:
+    lore:
+      - "&f🌑 &a{chance}% Kích Hoạt Trọng Lực Nghiền Nát Cấp {level}"
+  CHRONO_FRACTURE:
+    lore:
+      - "&f⏳ &a{chance}% Kích Hoạt Rạn Nứt Thời Gian Cấp {level}"
+  OBSIDIAN_LANCE:
+    lore:
+      - "&f🗿 &a{chance}% Kích Hoạt Thương Hắc Diễm Cấp {level}"
+  PLASMA_CASCADE:
+    lore:
+      - "&f🔮 &a{chance}% Kích Hoạt Mưa Cầu Plasma Cấp {level}"
+  WHIRLWIND_SLASH:
+    lore:
+      - "&f🌀 &a{chance}% Kích Hoạt Trảm Cuồng Phong Cấp {level}"
+  RAZOR_GALE:
+    lore:
+      - "&f🍃 &a{chance}% Kích Hoạt Nanh Gió Lưỡi Dao Cấp {level}"
+  HOLY_LANCE:
+    lore:
+      - "&f✨ &a{chance}% Kích Hoạt Thương Thánh Quang Cấp {level}"
+  SANDSTORM_VORTEX:
+    lore:
+      - "&f🌪 &a{chance}% Kích Hoạt Bão Cát Xoáy Cấp {level}"
+  STATIC_OVERLOAD:
+    lore:
+      - "&f⚡ &a{chance}% Kích Hoạt Quá Tải Tĩnh Điện Cấp {level}"
+  QUICKSAND_MAW:
+    lore:
+      - "&f🕳 &a{chance}% Kích Hoạt Miệng Cát Lún Cấp {level}"
+  # Năng lực particle — đơn mục tiêu
+  ECLIPSE_FANG:
+    lore:
+      - "&5☽ &a{chance}% Kích Hoạt &dNanh Nhật Thực &aCấp {level}"
+  COMET_LOOM:
+    lore:
+      - "&b✦ &a{chance}% Kích Hoạt &bThiên Tinh Dệt Lưới &aCấp {level}"
+  AMBER_HOURGLASS:
+    lore:
+      - "&6⌛ &a{chance}% Kích Hoạt &6Đồng Hồ Hổ Phách &aCấp {level}"
+  SKY_HARPOON:
+    lore:
+      - "&b↑ &a{chance}% Kích Hoạt &bLao Xuyên Không &aCấp {level}"
+  CINDER_MOTH:
+    lore:
+      - "&c✧ &a{chance}% Kích Hoạt &cĐiệp Hỏa &aCấp {level}"
+  PEARL_TIDE:
+    lore:
+      - "&3≈ &a{chance}% Kích Hoạt &bTriều Ngọc &aCấp {level}"
+  IVORY_CHECKMATE:
+    lore:
+      - "&f♜ &a{chance}% Kích Hoạt &fChiếu Bí Bạch Ngà &aCấp {level}"
+  VIPER_KNOT:
+    lore:
+      - "&2∞ &a{chance}% Kích Hoạt &2Kết Xà Độc &aCấp {level}"
+  RUBY_PULSE:
+    lore:
+      - "&c♥ &a{chance}% Kích Hoạt &cNhịp Tim Hồng Ngọc &aCấp {level}"
+  NIGHT_DIAL:
+    lore:
+      - "&5☾ &a{chance}% Kích Hoạt &dDạ Thời Kế &aCấp {level}"
+  # Sát thương lan
+  SAKURA_FAN:
+    lore:
+      - "&d✿ &a{chance}% Kích Hoạt &dPhiến Anh Đào &aCấp {level}"
+  THUNDER_COMPASS:
+    lore:
+      - "&e⚡ &a{chance}% Kích Hoạt &eLa Bàn Lôi Quang &aCấp {level}"
+  MAGMA_CROWN:
+    lore:
+      - "&6♛ &a{chance}% Kích Hoạt &6Vương Miện Dung Nham &aCấp {level}"
+  ORBITAL_HARP:
+    lore:
+      - "&d♫ &a{chance}% Kích Hoạt &dĐàn Sao Quỹ Đạo &aCấp {level}"
+  # Hỗ trợ người sử dụng
+  ZEPHYR_WINGS:
+    lore:
+      - "&b» &a{chance}% Kích Hoạt &bCánh Gió Tây &aCấp {level}"
+  JADE_CITADEL:
+    lore:
+      - "&2⬡ &a{chance}% Kích Hoạt &aThành Ngọc Bích Cấp {level}"
+  SPRING_CHALICE:
+    lore:
+      - "&a✚ &a{chance}% Kích Hoạt &eChén Suối Xuân &aCấp {level}"
+  PHOENIX_MANTLE:
+    lore:
+      - "&6✦ &a{chance}% Kích Hoạt &6Áo Choàng Phượng Hoàng &aCấp {level}"
+  CLOUD_STAIR:
+    lore:
+      - "&f☁ &a{chance}% Kích Hoạt &fThang Mây &aCấp {level}"
+  DEW_BELL:
+    lore:
+      - "&b♦ &a{chance}% Kích Hoạt &bChuông Sương Mai &aCấp {level}"

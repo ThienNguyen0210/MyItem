@@ -1,0 +1,108 @@
+# MyItem • Biểu tượng từng loại trong /mi browse
+# TYPE là tên tệp trong items/ không có .yml. Ví dụ: SWORD cho items/SWORD.yml.
+# Đổi material thành mã vật liệu Minecraft. Có thể thêm custom-model-data nếu dùng resource pack.
+# name và lore hỗ trợ màu &, {type} là TYPE, {count} là số mẫu trong loại.
+# Dùng /mi validate rồi /mi reload và mở lại /mi browse sau khi chỉnh.
+
+# Loại chưa đặt material dùng vật liệu của mẫu đầu tiên, theo thứ tự ID.
+# Nếu loại trống hoặc tắt use-first-item, dùng material dự phòng bên dưới.
+defaults:
+  use-first-item: true
+  material: CHEST
+  name: '&6{type} &7({count})'
+  lore:
+    - '&7Loại: &f{type}'
+    - '&eNhấn để xem danh sách'
+
+# Nhân bản một mục bên dưới để thêm loại do bạn tạo.
+# Bỏ lore để dùng mô tả chung, hoặc đặt lore: [] để ẩn mô tả.
+types:
+  AXE:
+    material: IRON_AXE
+    name: '&6Rìu chiến &7({count})'
+
+  BOOTS:
+    material: DIAMOND_BOOTS
+    name: '&6Giày &7({count})'
+
+  BOW:
+    material: BOW
+    name: '&6Cung &7({count})'
+
+  BRACELET:
+    material: GOLD_INGOT
+    name: '&6Vòng tay &7({count})'
+
+  CHESTPLATE:
+    material: DIAMOND_CHESTPLATE
+    name: '&6Áo giáp &7({count})'
+
+  CROSSBOW:
+    material: CROSSBOW
+    name: '&6Nỏ &7({count})'
+
+  DAGGER:
+    material: IRON_SWORD
+    name: '&6Dao găm &7({count})'
+
+  HELMET:
+    material: DIAMOND_HELMET
+    name: '&6Mũ giáp &7({count})'
+
+  LEGGINGS:
+    material: DIAMOND_LEGGINGS
+    name: '&6Quần giáp &7({count})'
+
+  MACE:
+    material: MACE
+    name: '&6Chùy &7({count})'
+
+  MATERIAL:
+    material: AMETHYST_SHARD
+    name: '&6Nguyên liệu &7({count})'
+
+  MYSTERY:
+    material: ENDER_EYE
+    name: '&6Di vật chưa giám định &7({count})'
+
+  NECKLACE:
+    material: HEART_OF_THE_SEA
+    name: '&6Dây chuyền &7({count})'
+
+  RING:
+    material: GOLD_NUGGET
+    name: '&6Nhẫn &7({count})'
+
+  SHIELD:
+    material: SHIELD
+    name: '&6Khiên &7({count})'
+
+  STAFF:
+    material: BLAZE_ROD
+    name: '&6Trượng phép &7({count})'
+
+  SWORD:
+    material: DIAMOND_SWORD
+    name: '&6Kiếm &7({count})'
+    # custom-model-data: 1001
+    # lore:
+    #   - '&7Có &f{count} &7mẫu kiếm'
+    #   - '&eNhấn để mở'
+    # Tùy chọn: đổi riêng icon một ID trong trang kiếm. {lore} giữ mô tả thật.
+    # Các thay đổi này chỉ áp dụng trong GUI, không sửa vật phẩm nhận được.
+    # items:
+    #   FIRE_DRAGON:
+    #     material: NETHERITE_SWORD
+    #     name: '&cHỏa Long Kiếm'
+    #     custom-model-data: 1002
+    #     lore:
+    #       - '{lore}'
+    #       - '&6Bộ Hỏa Long'
+
+  TOOL:
+    material: DIAMOND_PICKAXE
+    name: '&6Dụng cụ &7({count})'
+
+  TRIDENT:
+    material: TRIDENT
+    name: '&6Đinh ba &7({count})'

@@ -1,0 +1,47 @@
+# MyItem • Loại lỗ và mũi khoan
+# general.max-sockets giới hạn tổng số lỗ; limit giới hạn từng loại trên một món.
+# Ví dụ: /mi gemstone give drill DRILL_COMMON Steve 1. Cầm trang bị và mở /mi socket.
+# Mỗi mũi khoan cần ID riêng. cost: 0 là miễn phí. success tính theo phần trăm.
+
+general:
+  # Số lỗ tối đa của một món, tính chung mọi loại.
+  max-sockets: 4
+
+common:
+  format: "&7[ ○ ] Lỗ Trống"      # Dòng mô tả lỗ khi chưa có ngọc.
+  limit: 4                        # Giới hạn lỗ loại common.
+  drills:
+    DRILL_COMMON:
+      display-name: "&f[ Khoan ] Cơ Bản"
+      material: IRON_PICKAXE
+      model-id: 300001
+      cost: 100                   # Phí mỗi lần khoan, kể cả khi thất bại.
+      success: 100                # Tỉ lệ thành công từ 0 đến 100.
+      lore:
+        - "&7Đục 1 lỗ trống loại thường."
+
+rare:
+  format: "&9[ ○ ] Lỗ Trống"
+  limit: 2
+  drills:
+    DRILL_RARE:
+      display-name: "&9[ Khoan ] Hiếm"
+      material: DIAMOND_PICKAXE
+      model-id: 300002
+      cost: 500
+      success: 80
+      lore:
+        - "&7Đục 1 lỗ trống loại hiếm."
+
+legendary:
+  format: "&6[ ○ ] Lỗ Trống"
+  limit: 1
+  drills:
+    DRILL_LEGENDARY:
+      display-name: "&6[ Khoan ] Huyền Thoại"
+      material: NETHERITE_PICKAXE
+      model-id: 300003
+      cost: 2000
+      success: 50
+      lore:
+        - "&7Đục 1 lỗ trống loại huyền thoại."

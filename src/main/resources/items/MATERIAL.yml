@@ -1,0 +1,178 @@
+# MyItem • Nguyên liệu • mẫu phần thưởng • 12 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse MATERIAL | /mi get MATERIAL WILD_FIBER
+# Đưa vào rewards của MobDrop bằng storage: MATERIAL/DRAGON_SCALE. Đây là nguyên liệu mẫu, không tự tạo công thức.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give MATERIAL WILD_FIBER Steve 1 để cấp.
+
+WILD_FIBER:
+  material: STRING
+  name: '&7&lSợi Cỏ &f&lDại'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'NGUYÊN LIỆU'
+    subtitle: 'SỢI CỎ DẠI'
+    seal: 'Sợi Cỏ Dại'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oBện từ cỏ mọc bên lối mòn.'
+    - '&8&oDân làng phơi sợi dưới hiên nhà.'
+
+IRON_DUST:
+  material: RAW_IRON
+  name: '&7&lBụi Quặng &f&lSắt'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'NGUYÊN LIỆU'
+    subtitle: 'BỤI QUẶNG SẮT'
+    seal: 'Bụi Quặng Sắt'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oCặn còn lại trong máng đãi quặng.'
+    - '&8&oLấp lánh dưới nắng cuối chiều.'
+
+FROST_SHARD:
+  material: PRISMARINE_SHARD
+  name: '&a&lMảnh Băng &f&lCổ'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'NGUYÊN LIỆU'
+    subtitle: 'MẢNH BĂNG CỔ'
+    seal: 'Mảnh Băng Cổ'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oBăng không tan của hồ phương bắc.'
+    - '&8&oNước hồ vẫn chảy trong lòng tinh'
+    - '&8&othể.'
+
+SPIRIT_LEAF:
+  material: KELP
+  name: '&a&lLá Linh &f&lMộc'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'NGUYÊN LIỆU'
+    subtitle: 'LÁ LINH MỘC'
+    seal: 'Lá Linh Mộc'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oChiếc lá cuối mùa của cây linh'
+    - '&8&omộc.'
+    - '&8&oGân lá còn vẽ đường qua rừng.'
+
+CORAL_PEARL:
+  material: PRISMARINE_CRYSTALS
+  name: '&b&lNgọc San &f&lHô'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'NGUYÊN LIỆU'
+    subtitle: 'NGỌC SAN HÔ'
+    seal: 'Ngọc San Hô'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oViên ngọc nhỏ từ rạn san hô đỏ.'
+    - '&8&oLắng tai nghe sẽ thấy tiếng biển.'
+
+STORM_CORE:
+  material: BREEZE_ROD
+  name: '&b&lLõi &f&lSấm'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'NGUYÊN LIỆU'
+    subtitle: 'LÕI SẤM'
+    seal: 'Lõi Sấm'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oVẫn rung sau khi giông tan.'
+    - '&8&oMột tia sáng ngủ yên trong lõi.'
+
+DRAGON_SCALE:
+  material: MAGMA_CREAM
+  name: '&d&lVảy Hỏa &f&lLong'
+  lore-format: storage_rpg
+  card:
+    accent: '&d'
+    title: 'NGUYÊN LIỆU'
+    subtitle: 'VẢY HỎA LONG'
+    seal: 'Vảy Hỏa Long'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oMảnh vảy nóng rơi từ cánh rồng.'
+    - '&8&oChạm khẽ cũng nghe tiếng lửa reo.'
+
+MOON_SILK:
+  material: PHANTOM_MEMBRANE
+  name: '&d&lTơ &f&lTrăng'
+  lore-format: storage_rpg
+  card:
+    accent: '&d'
+    title: 'NGUYÊN LIỆU'
+    subtitle: 'TƠ TRĂNG'
+    seal: 'Tơ Trăng'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oÁnh bạc lấp lánh giữa từng sợi.'
+    - '&8&oDệt vào áo sẽ giữ màu đêm.'
+
+VOID_GLASS:
+  material: ECHO_SHARD
+  name: '&c&lKính Hư &f&lKhông'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'NGUYÊN LIỆU'
+    subtitle: 'KÍNH HƯ KHÔNG'
+    seal: 'Kính Hư Không'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oMặt kính nuốt trọn ánh đèn.'
+    - '&8&oKhông một ngọn nến nào soi qua.'
+
+GIANT_HEART:
+  material: HEAVY_CORE
+  name: '&c&lTim Người &f&lĐá'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'NGUYÊN LIỆU'
+    subtitle: 'TIM NGƯỜI ĐÁ'
+    seal: 'Tim Người Đá'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oMột nhịp tim kéo dài cả mùa đông.'
+    - '&8&oLần cuối nó đập, cả núi rung lên.'
+
+SUN_FRAGMENT:
+  material: NETHER_STAR
+  name: '&6&lMảnh Mặt &f&lTrời'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'NGUYÊN LIỆU'
+    subtitle: 'MẢNH MẶT TRỜI'
+    seal: 'Mảnh Mặt Trời'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oBình minh thu nhỏ trong lòng bàn'
+    - '&8&otay.'
+    - '&8&oÁnh vàng còn vương trên đầu ngón.'
+
+WORLD_SEED:
+  material: DRAGON_BREATH
+  name: '&6&lHạt Mầm Thế &f&lGiới'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'NGUYÊN LIỆU'
+    subtitle: 'HẠT MẦM THẾ GIỚI'
+    seal: 'Hạt Mầm Thế Giới'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oTương truyền một khu rừng ngủ bên'
+    - '&8&otrong.'
+    - '&8&oChỉ chờ cơn mưa đầu tiên.'

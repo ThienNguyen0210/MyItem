@@ -1,0 +1,181 @@
+# MyItem • Nhẫn • phụ kiện • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse RING | /mi get RING RING_COPPER
+# Đặt vào ô nhan trong /rpginv. jewelry_type phải khớp config/items/jewelry.yml.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give RING RING_COPPER Steve 1 để cấp.
+
+RING_COPPER:
+  material: COPPER_INGOT
+  name: '&7&lNhẫn Dây &f&lĐồng'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'NHẪN'
+    subtitle: 'NHẪN DÂY ĐỒNG'
+    seal: 'Nhẫn Dây Đồng'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oKhắc dấu của phường thợ thủ công.'
+    - '&8&oKhắc một lời hẹn bên trong vành'
+    - '&8&onhẫn.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    accuracy: 2
+    jewelry_type: 'nhan'
+
+RING_SWALLOW:
+  material: GOLD_NUGGET
+  name: '&a&lNhẫn Chim &f&lÉn'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'NHẪN'
+    subtitle: 'NHẪN CHIM ÉN'
+    seal: 'Nhẫn Chim Én'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oLời chúc bình an của người lữ'
+    - '&8&okhách.'
+    - '&8&oKhắc một lời hẹn bên trong vành'
+    - '&8&onhẫn.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    critical_chance: 2
+    jewelry_type: 'nhan'
+
+RING_LAPIS:
+  material: IRON_NUGGET
+  name: '&b&lNhẫn Đá &f&lLam'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'NHẪN'
+    subtitle: 'NHẪN ĐÁ LAM'
+    seal: 'Nhẫn Đá Lam'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oSắc lam của vách hang sau mưa.'
+    - '&8&oKhắc một lời hẹn bên trong vành'
+    - '&8&onhẫn.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    block_rate: 3
+    jewelry_type: 'nhan'
+
+RING_JADE:
+  material: AMETHYST_SHARD
+  name: '&b&lNhẫn Ngọc &f&lLục'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'NHẪN'
+    subtitle: 'NHẪN NGỌC LỤC'
+    seal: 'Nhẫn Ngọc Lục'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oViên ngọc mát lạnh quanh năm.'
+    - '&8&oKhắc một lời hẹn bên trong vành'
+    - '&8&onhẫn.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    elemental_mastery: 10
+    jewelry_type: 'nhan'
+
+RING_LOTUS:
+  material: GOLD_INGOT
+  name: '&d&lNhẫn Hồng &f&lLiên'
+  lore-format: storage_rpg
+  card:
+    accent: '&d'
+    title: 'NHẪN'
+    subtitle: 'NHẪN HỒNG LIÊN'
+    seal: 'Nhẫn Hồng Liên'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oMột cánh sen đỏ nằm trong hổ'
+    - '&8&ophách.'
+    - '&8&oKhắc một lời hẹn bên trong vành'
+    - '&8&onhẫn.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    critical_damage: 10
+    critical_chance: 2
+    jewelry_type: 'nhan'
+
+RING_OCEAN:
+  material: PRISMARINE_CRYSTALS
+  name: '&d&lNhẫn Biển &f&lNgọc'
+  lore-format: storage_rpg
+  card:
+    accent: '&d'
+    title: 'NHẪN'
+    subtitle: 'NHẪN BIỂN NGỌC'
+    seal: 'Nhẫn Biển Ngọc'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oKỷ vật của người vượt biển.'
+    - '&8&oKhắc một lời hẹn bên trong vành'
+    - '&8&onhẫn.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    elemental_damage: 6
+    jewelry_type: 'nhan'
+
+RING_NIGHT:
+  material: ECHO_SHARD
+  name: '&c&lNhẫn Đêm &f&lSâu'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'NHẪN'
+    subtitle: 'NHẪN ĐÊM SÂU'
+    seal: 'Nhẫn Đêm Sâu'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oChạm vào sẽ nghe tiếng vọng rất'
+    - '&8&oxa.'
+    - '&8&oKhắc một lời hẹn bên trong vành'
+    - '&8&onhẫn.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    lifesteal: 1.5
+    critical_chance: 3
+    jewelry_type: 'nhan'
+
+RING_POLARIS:
+  material: DIAMOND
+  name: '&6&lNhẫn Sao &f&lBắc'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'NHẪN'
+    subtitle: 'NHẪN SAO BẮC'
+    seal: 'Nhẫn Sao Bắc'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oĐường chỉ bạc luôn hướng về'
+    - '&8&ophương bắc.'
+    - '&8&oKhắc một lời hẹn bên trong vành'
+    - '&8&onhẫn.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    all_damage: 4
+    critical_damage: 10
+    jewelry_type: 'nhan'

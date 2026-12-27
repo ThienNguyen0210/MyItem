@@ -1,0 +1,32 @@
+# MyItem • Nội tại mẫu • Kết liễu
+# Dùng /mi passive bind execute_5pct để gắn vào món đang cầm. Gỡ bằng /mi passive unbind execute_5pct.
+# trigger xác định thời điểm. condition lọc mục tiêu trước khi thử chance. cooldown ở đây tính bằng giây.
+
+# Passive mẫu: Tử Thần — instant kill khi HP victim dưới 5%
+id: execute_5pct
+display-name: "&c[Tử Thần]"
+trigger: ON_HIT
+condition:
+  target-hp-percent-below: "5"        # hỗ trợ expression: "%player_level% * 0.5"
+  target-type: BOTH
+  # expressions:                       # MỚI: điều kiện tùy ý
+  #   - "%player_level% >= 10"
+  #   - "{damage} > 5.0"
+chance: "100"                          # hỗ trợ expression: "%player_level% * 2"
+cooldown: 0
+actions:
+  - type: DAMAGE
+    target: VICTIM
+    amount: 99999
+    damage-type: TRUE
+
+# Passive mẫu: Kill drop vàng 25%
+# id: kill_drop_gold
+# trigger: ON_KILL
+# chance: 25
+# cooldown: 0
+# actions:
+#   - type: DROP_ITEM
+#     location: VICTIM
+#     material: GOLD_NUGGET
+#     amount: 1-3

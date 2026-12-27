@@ -1,0 +1,120 @@
+# Lan sang mục tiêu khác và vùng kéo dài mặc định tắt. Xem features.splash và max-zones trong elements/settings.yml.
+# MyItem • Phản ứng giữa hai nguyên tố
+# Đánh Thủy trước rồi Băng lên cùng mục tiêu khi aura còn hiệu lực để thử Đông kết.
+# aura là hệ có sẵn; trigger là hệ đánh vào. Mặc định cho phép đổi chiều và tiêu hao aura.
+# bonus: 0.5 cộng 50% sức mạnh phản ứng. chance: 50 là xác suất 50%. cooldown tính bằng tick.
+# Muốn tắt một phản ứng, thêm enabled: false ngay dưới ID. Xem công thức tại /elements codex.
+
+# Phản ứng tăng sát thương: 0.5 là phần thưởng cộng thêm trước các hệ số phản ứng.
+vaporize:
+  name: '&bBốc hơi'
+  aura: FIRE
+  trigger: WATER
+  bonus: 0.5
+  particle: CLOUD
+
+# clear liệt kê các trạng thái cần xóa khi phản ứng xảy ra.
+melt:
+  name: '&6Tan chảy'
+  aura: FIRE
+  trigger: ICE
+  bonus: 0.75
+  clear:
+    - FROZEN
+    - CHILLED
+  particle: CLOUD
+
+# chain bật lan nối tiếp. targets là số mục tiêu phụ, radius tính theo khối.
+electro_charged:
+  name: '&bĐiện cảm'
+  aura: WATER
+  trigger: LIGHTNING
+  splash: 0.6
+  radius: 5
+  targets: 3
+  chain: true
+  particle: ELECTRIC_SPARK
+
+# Đổi thời gian đóng băng tại FROZEN trong statuses.yml.
+freeze:
+  name: '&bĐông kết'
+  aura: WATER
+  trigger: ICE
+  status: FROZEN
+  particle: SNOWFLAKE
+
+# splash quyết định sát thương lan, bonus áp dụng cho mục tiêu ban đầu.
+overload:
+  name: '&cQuá tải'
+  aura: LIGHTNING
+  trigger: FIRE
+  bonus: 0.45
+  splash: 0.75
+  targets: 6
+  radius: 4
+  particle: EXPLOSION
+
+# spread gắn trạng thái trên mục tiêu phụ.
+firestorm:
+  name: '&6Hỏa phong'
+  aura: WIND
+  trigger: FIRE
+  spread: BURNING
+  splash: 0.25
+  radius: 5
+  targets: 5
+  particle: FLAME
+
+# zone-ticks là thời gian tồn tại của vùng, interval là khoảng giữa hai lần tác động.
+poison_cloud:
+  name: '&2Độc vụ'
+  aura: WIND
+  trigger: POISON
+  spread: POISONED
+  radius: 4
+  splash: 0.3
+  targets: 6
+  zone-ticks: 100
+  interval: 20
+  particle: SPORE_BLOSSOM_AIR
+
+# Vùng sát thương tại vị trí mục tiêu, không đặt khối dung nham.
+lava:
+  name: '&cDung nham'
+  aura: EARTH
+  trigger: FIRE
+  spread: BURNING
+  radius: 3
+  splash: 0.4
+  targets: 5
+  zone-ticks: 80
+  interval: 20
+  particle: LAVA
+
+# Phá giáp qua trạng thái SHATTERED.
+eclipse:
+  name: '&5Nhật thực'
+  aura: HOLY
+  trigger: DARK
+  status: SHATTERED
+  particle: PORTAL
+
+# lifesteal: 0.4 hồi theo 40% sức mạnh phản ứng, có giới hạn theo sát thương thực.
+blood_moon:
+  name: '&4Huyết nguyệt'
+  aura: BLOOD
+  trigger: DARK
+  status: CURSED
+  lifesteal: 0.4
+  particle: DAMAGE_INDICATOR
+
+# physical bổ sung sát thương vật lý, vẫn chịu quy tắc phòng thủ.
+shatter:
+  name: '&fPhá băng'
+  aura: ICE
+  trigger: EARTH
+  status: SHATTERED
+  physical: 0.75
+  clear:
+    - FROZEN
+  particle: CRIT

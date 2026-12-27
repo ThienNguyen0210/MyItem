@@ -1,0 +1,110 @@
+# MyItem • Hành trình Lò Rồng • thử /mi template journey blade
+# Kiếm có sát thương ẩn và một dòng chí mạng tẩy được. Mỗi món giáp có một dòng ẩn.
+# Tất cả mang ID template thật. Không dùng tên hiển thị để nhận dạng nguyên liệu.
+blade:
+  material: DIAMOND_SWORD
+  name: '&6Kiếm Tro Rồng'
+  set: ember
+  tier: common
+  lore:
+    - '&6Hỏa Long &8• &7Vũ khí'
+  stats:
+    damage: '??'
+  random-stats:
+    critical_damage:
+      min: 3
+      max: 12
+      decimals: 1
+  elements:
+    attack:
+      FIRE: 2
+
+helm:
+  material: DIAMOND_HELMET
+  name: '&6Mũ Tro Rồng'
+  set: ember
+  tier: common
+  lore:
+    - '&6Hỏa Long &8• &7Phòng cụ'
+  stats:
+    armor: '?'
+  random-stats:
+    magic_defense:
+      min: 1
+      max: 5
+  elements:
+    defense:
+      FIRE: 2
+
+chest:
+  material: DIAMOND_CHESTPLATE
+  name: '&6Giáp Tro Rồng'
+  set: ember
+  tier: common
+  lore:
+    - '&6Hỏa Long &8• &7Phòng cụ'
+  stats:
+    health: '??'
+  random-stats:
+    pve_defense:
+      min: 1
+      max: 5
+  elements:
+    defense:
+      FIRE: 2
+
+legs:
+  material: DIAMOND_LEGGINGS
+  name: '&6Quần Tro Rồng'
+  set: ember
+  tier: common
+  lore:
+    - '&6Hỏa Long &8• &7Phòng cụ'
+  stats:
+    armor: '?'
+  random-stats:
+    all_defense:
+      min: 1
+      max: 5
+  elements:
+    defense:
+      FIRE: 2
+
+boots:
+  material: DIAMOND_BOOTS
+  name: '&6Ủng Tro Rồng'
+  set: ember
+  tier: common
+  lore:
+    - '&6Hỏa Long &8• &7Phòng cụ'
+  stats:
+    dodge_rate: '?'
+  random-stats:
+    movement_speed:
+      min: 1
+      max: 5
+  elements:
+    defense:
+      FIRE: 2
+
+# Nguyên liệu riêng của hành trình. Tránh dùng vật liệu có thể đặt thành khối.
+scrap:
+  material: BRICK
+  name: '&eMảnh lò rèn'
+  lore:
+    - '&7Từ phân rã di vật • /mi craft'
+core:
+  material: PRISMARINE_CRYSTALS
+  name: '&bTinh hạch hầm ngục'
+  lore:
+    - '&7Từ Blaze hoặc Wither Skeleton • /mi ascend'
+heart:
+  material: ECHO_SHARD
+  name: '&dTâm hỏa cổ đại'
+  lore:
+    - '&7Chiến lợi phẩm từ Wither • /mi ascend'
+relic:
+  material: NETHER_STAR
+  name: '&6Huy hiệu Chinh Long'
+  lore:
+    - '&7Chiến tích của người hạ Rồng End với bộ Hỏa Long.'

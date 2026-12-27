@@ -1,0 +1,15 @@
+# Mặc định tắt trong config/world-effects.yml. Ví dụ: projectiles: true và explosions: true cho FireballExplosion, lightning: true cho LightningStrike.
+# MyItem • Chi phí kỹ năng vũ khí
+# Ví dụ: /mi skill Weapon SongAm RIGHT_CLICK 5 1. mana: 0 nghĩa là không tốn mana.
+# Dùng Tab để chọn đúng tên kỹ năng. Khai báo mana không tự tạo kỹ năng mới.
+
+# Cấu hình mana cho các kỹ năng Java (Weapon)
+SongAm:
+  mana: 20
+
+LightningStrike:
+  mana: 15
+
+FireballExplosionSkill:
+  mana: 25
+# Thêm các kỹ năng khác tương tự...

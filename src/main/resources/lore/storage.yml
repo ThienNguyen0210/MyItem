@@ -1,0 +1,81 @@
+# MyItem • Thẻ trang bị Storage • lore-format: storage_rpg
+# /mi reload sau khi sửa. card.accent trong items/<TYPE>.yml chọn bộ họa tiết.
+# {type} lấy từ card.title. {grade} ưu tiên Tier thật, nếu thiếu dùng card.grade.
+# {ending} dùng ấn riêng của món hoặc “Kết Thúc” nếu ấn trùng tên phụ.
+# reflow-story: ngắt lại truyện mẫu &8&o theo chiều rộng ước tính của font mặc định.
+width: 186
+stat-column: 0
+reflow-story: true
+palette:
+  '&b': frost
+  '&3': ocean
+  '&c': flame
+  '&6': relic
+  '&e': sun
+  '&a': grove
+  '&2': grove
+  '&5': astral
+  '&d': astral
+
+# Cặp họa tiết hai bên, màu tiêu đề, dấu đầu dòng và màu loại trang bị.
+themes:
+  default: {left: '&8──&7◆&f◇', right: '&f◇&7◆&8──', ink: '&f', mark: '&7◆', tint: '&f'}
+  frost: {left: '&3✦&b❄&3━&8◆&b✧', right: '&b✧&8◆&3━&b❄&3✦', ink: '&f', mark: '&3✦&b✧', tint: '&b'}
+  ocean: {left: '&6☠&e━━&3≈', right: '&3≈&e━━&6☠', ink: '&b', mark: '&3≈&b✦', tint: '&b'}
+  flame: {left: '&4⚔&c━&6═&e✹', right: '&e✹&6═&c━&4⚔', ink: '&e', mark: '&c✦&6━', tint: '&c'}
+  relic: {left: '&6❙&e❖&6❙&8◆', right: '&8◆&6❙&e❖&6❙', ink: '&f', mark: '&6❙&e❖&6❙', tint: '&e'}
+  sun: {left: '&6☀&e═&6━&e✧', right: '&e✧&6━&e═&6☀', ink: '&e', mark: '&6✦&e✧', tint: '&e'}
+  grove: {left: '&2❧&a─&2━&e❖', right: '&e❖&2━&a─&2❧', ink: '&a', mark: '&2❧&a◆', tint: '&a'}
+  astral: {left: '&5✧&d━&5◆&d☾', right: '&d☽&5◆&d━&5✧', ink: '&f', mark: '&5✧&d✦', tint: '&d'}
+
+header:
+  - '{left} {ink}&l{subtitle} {right}'
+  - '{lore}'
+  - ''
+  - '{mark} {ink}&lThông Tin'
+  - '&6❖ &7Phẩm Chất: {grade}'
+  - '{tint}◆ &7Thuộc Loại: {tint}&l{type}'
+
+# Chỉ hiện nhóm có dữ liệu. Phẩm chất đã nằm ở đầu thẻ.
+sections:
+  stats: '{mark} {ink}&lChỉ Số &8· {tint}⚔'
+  effect: '{mark} {ink}&lHiệu Ứng &8· &a✚'
+  element: '{mark} {ink}&lNguyên Tố &8· &b✧'
+  ability: '{mark} {ink}&lNăng Lực &8· &e✦'
+  skill: '{mark} {ink}&lKỹ Năng &8· &d✵'
+  sockets: '{mark} {ink}&lKhảm Ngọc &8· &b◇'
+
+footer:
+  - '{left} {ink}&l{ending} {right}'
+
+# Chỉ đổi cách hiển thị của storage_rpg. Các dòng khác vẫn dùng lore/stats.yml.
+stat-lines:
+  damage: '&c⚔ &7Sát Thương: &c+{value} &6+{tiers}'
+  attack_speed: '&6⚡ &7Tốc Độ Tấn Công: &6+{value}% &6+{tiers}%'
+  health: '&a❤ &7Máu Tối Đa: &a+{value} &6+{tiers}'
+  armor: '&b♦ &7Giáp Vật Lý: &b+{value} &6+{tiers}'
+  critical_chance: '&e✧ &7Tỷ Lệ Chí Mạng: &e+{value}% &6+{tiers}%'
+  critical_damage: '&c✹ &7Sát Thương Chí Mạng: &c+{value}% &6+{tiers}%'
+  lifesteal: '&4♥ &7Hút Máu: &c+{value}% &6+{tiers}%'
+  pve_damage: '&6⚔ &7Sát Thương PvE: &e+{value}% &6+{tiers}%'
+  pvp_damage: '&c⚔ &7Sát Thương PvP: &e+{value}% &6+{tiers}%'
+  bow_damage: '&6➶ &7Sát Thương Cung: &6+{value} &6+{tiers}'
+  magic_damage: '&d✧ &7Sức Mạnh Phép: &d+{value} &6+{tiers}'
+  true_damage: '&f✦ &7Sát Thương Chuẩn: &f+{value} &6+{tiers}'
+  armor_pen: '&6➳ &7Sát Lực: &6+{value} &6+{tiers}'
+  penetration: '&e➳ &7Xuyên Giáp: &e+{value}% &6+{tiers}%'
+  magic_defense: '&9✧ &7Kháng Phép: &b+{value} &6+{tiers}'
+  knockback_resistance: '&9◆ &7Kháng Bật Lùi: &9+{value}% &6+{tiers}%'
+  dodge_rate: '&b» &7Tỷ Lệ Né Tránh: &b+{value}% &6+{tiers}%'
+  block_rate: '&3◆ &7Tỷ Lệ Chặn Đòn: &b+{value}% &6+{tiers}%'
+  damage_reduction: '&9♦ &7Giảm Sát Thương: &9+{value}% &6+{tiers}%'
+  max_mana: '&9✦ &7Năng Lượng: &b+{value} &6+{tiers}'
+  all_damage: '&6✦ &7Sát Thương Toàn Phần: &e+{value}% &6+{tiers}%'
+  accuracy: '&e◎ &7Độ Chính Xác: &e+{value}% &6+{tiers}%'
+  thorns: '&2✹ &7Phản Sát Thương: &a+{value}% &6+{tiers}%'
+  critical_damage_reduction: '&9♦ &7Giảm Sát Thương Chí Mạng: &b+{value}% &6+{tiers}%'
+  deep_wound: '&4✦ &7Vết Thương Sâu: &c+{value}% &6+{tiers}%'
+  health_regen: '&2✚ &7Hồi Phục Máu: &a+{value}/s &6+{tiers}/s'
+  cooldown_reduction: '&3◷ &7Giảm Hồi Chiêu: &b+{value}% &6+{tiers}%'
+  exp_bonus: '&9✧ &7Kinh Nghiệm: &b+{value}% &6+{tiers}%'
+  movement_speed: '&3» &7Tốc Độ Di Chuyển: &b+{value}% &6+{tiers}%'

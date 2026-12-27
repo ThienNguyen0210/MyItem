@@ -1,0 +1,80 @@
+# MyItem • Menu chỉnh vật phẩm • /mi edit
+# Cầm một món rồi chọn chức năng. Với skill và passive: nhấn trái để gắn, phải để gỡ.
+# Khi được hỏi trong chat, nhập cancel để hủy. Nút chỉ hoạt động nếu có quyền tương ứng.
+# Giữ nguyên ID nút. Sửa slot, material, name, lore hoặc custom-model-data để đổi giao diện.
+
+title: '&3&lMyItem • Chỉnh vật phẩm'
+
+rows: 4
+
+# Nền lấp các ô trống. name là một dấu cách để ẩn chữ.
+filler:
+  material: BLACK_STAINED_GLASS_PANE
+  name: ' '
+
+# Mỗi ô chỉ đặt một nút. Hàng đầu là 0–8, hàng thứ hai 9–17, tiếp tục như vậy.
+buttons:
+  stats:
+    slot: 10
+    material: IRON_SWORD
+    name: '&aChỉ số'
+
+  ability:
+    slot: 11
+    material: BLAZE_POWDER
+    name: '&eNăng lực'
+
+  effect:
+    slot: 12
+    material: POTION
+    name: '&bHiệu ứng'
+
+  element:
+    slot: 13
+    material: FIRE_CHARGE
+    name: '&6Nguyên tố'
+
+  skill:
+    slot: 14
+    material: ENCHANTED_BOOK
+    name: '&dKỹ năng'
+    lore:
+      - '&7Trái: gắn | Phải: gỡ'
+
+  # Ví dụ nhập trong chat: add &7Kiếm cổ hoặc remove 1 để xóa dòng đầu.
+  lore:
+    slot: 15
+    material: WRITABLE_BOOK
+    name: '&fSửa lore'
+
+  passive:
+    slot: 16
+    material: BOOK
+    name: '&6Nội tại'
+    lore:
+      - '&7Trái: gắn | Phải: gỡ'
+
+  socket:
+    slot: 20
+    material: EMERALD
+    name: '&aKhoan / Khảm / Tháo'
+
+  name:
+    slot: 21
+    material: NAME_TAG
+    name: '&eĐổi tên'
+
+  set:
+    slot: 22
+    material: CHAINMAIL_CHESTPLATE
+    name: '&6Bộ trang bị'
+
+  history:
+    slot: 23
+    material: CLOCK
+    name: '&fLịch sử'
+
+  upgrade:
+    slot: 24
+    material: ANVIL
+    name: '&eCường hóa'

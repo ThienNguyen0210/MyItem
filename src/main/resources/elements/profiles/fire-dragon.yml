@@ -1,0 +1,40 @@
+# MyItem • Hồ sơ nguyên tố • fire-dragon
+# Áp dụng khi trùng tag hoặc ID MythicMobs. Nếu nhiều profile cùng khớp, ưu tiên số lớn hơn.
+# resistance: 100 là miễn nhiễm. buildup-threshold thay ngưỡng tích điểm theo từng hệ.
+
+# Mẫu tự áp lên quái đã tắt. Đổi thành true để dùng kháng/điểm yếu của hồ sơ này.
+# Muốn quái có đòn nguyên tố, xem thêm features.mob-attacks ở elements/settings.yml.
+enabled: false
+id: fire_dragon
+priority: 100
+match:
+  mythicmobs:
+    - FIRE_DRAGON
+    - ANCIENT_FIRE_DRAGON
+  tags:
+    - fire_dragon
+# resistance dùng quy ước ngược damage-taken: dương kháng, âm yếu.
+resistance:
+  FIRE: 100
+  WATER: -80
+  ICE: -50
+  LIGHTNING: 30
+
+# Những trạng thái không thể áp dụng lên mục tiêu.
+immune-statuses:
+  - BURNING
+  - INFERNO
+
+# Dùng ID phản ứng trong reactions.yml, không dùng tên hiển thị.
+immune-reactions:
+  - overload
+
+# Ghi đè số điểm cần để đạt full. Chỉ có tác dụng với hệ đã khai báo full.
+buildup-threshold:
+  ICE: 300
+  WATER: 200
+
+# Tùy chọn: bỏ dấu # để boss gây Hỏa và Lôi khi đánh thường hoặc bắn đạn.
+# attack-elements:
+#   FIRE: 12
+#   LIGHTNING: 3

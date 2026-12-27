@@ -1,0 +1,81 @@
+# MyItem • Mô tả kỹ năng
+# Tìm đúng loại và tên kỹ năng, sửa phần hiển thị. Chi phí mana chỉnh ở config/skills/.
+# Dùng /mi skill Weapon SongAm RIGHT_CLICK 5 1 để thử trên món đang cầm.
+
+settings:
+  use-roman: true
+# Nhánh dành cho các kỹ năng gắn vào vũ khí (Type: Weapon)
+# Placeholder có sẵn:
+#   %level%     → Cấp độ kỹ năng
+#   %trigger%   → Kích hoạt (ví dụ: RIGHT_CLICK, HIT, SNEAK,...)
+#   %cooldown%  → Thời gian hồi chiêu (giây)
+#   %name%      → Tên kỹ năng (skillId)
+
+# Nhánh dành cho các kỹ năng gắn vào vũ khí (Type: Weapon)
+Weapon:
+  SongAm:
+    - "&f&8&m                &r &6&lKỸ NĂNG VŨ KHÍ &8&m                "
+    - "&f&f▶ &bSóng Âm &7(Cấp %level%)"
+    - "&f&f▶ Kích hoạt: &e%trigger%"
+    - "&f&f▶ Hồi chiêu: &c%cooldown% giây"
+    - "&f&7Phát ra sóng âm gây choáng và sát thương khu vực."
+
+  HakiBaVuong:
+    - "&f&8&m                &r &6&lKỸ NĂNG VŨ KHÍ &8&m                "
+    - "&f&f▶ &eKiếm Khí &7(Cấp %level%)"
+    - "&f&f▶ Kích hoạt: &e%trigger%"
+    - "&f&f▶ Hồi chiêu: &c%cooldown% giây"
+    - "&f&7Giải phóng kiếm khí chém xuyên kẻ địch."
+
+  LightningStrike:
+    - "&f&8&m                &r &6&lKỸ NĂNG VŨ KHÍ &8&m                "
+    - "&f&f▶ &fSét Đánh &7(Cấp %level%)"
+    - "&f&f▶ Kích hoạt: &e%trigger%"
+    - "&f&f▶ Hồi chiêu: &c%cooldown% giây"
+    - "&f&7Triệu hồi tia sét giáng xuống kẻ địch."
+
+  AmaterasuSkill:
+    - "&f&8&m                &r &6&lKỸ NĂNG VŨ KHÍ &8&m                "
+    - "&f&f▶ &4Amaterasu &7(Cấp %level%)"
+    - "&f&f▶ Kích hoạt: &e%trigger%"
+    - "&f&f▶ Hồi chiêu: &c%cooldown% giây"
+    - "&f&7Thiêu đốt vĩnh cửu bằng ngọn lửa đen."
+
+# Nhánh dành cho các kỹ năng chạy lệnh (Type: Command)
+Command:
+  Fireball:
+    - "&f&8&m                &r &c&lKỸ NĂNG PHÁP THUẬT &8&m                "
+    - "&f&f▶ &6Quả Cầu Lửa &7(Cấp %level%)"
+    - "&f&f▶ Kích hoạt: &e%trigger%"
+    - "&f&f▶ Hồi chiêu: &c%cooldown% giây"
+    - "&f&7Bắn quả cầu lửa gây nổ lớn."
+
+  HealSelf:
+    - "&f&8&m                &r &a&lKỸ NĂNG HỖ TRỢ &8&m                "
+    - "&f&f▶ &2Hồi Phục &7(Cấp %level%)"
+    - "&f&f▶ Kích hoạt: &e%trigger%"
+    - "&f&f▶ Hồi chiêu: &c%cooldown% giây"
+    - "&f&7Hồi máu cho bản thân theo cấp độ."
+
+  Teleport:
+    - "&f&8&m                &r &d&lKỸ NĂNG DỊ CHUYỂN &8&m                "
+    - "&f&f▶ &5Dịch Chuyển &7(Cấp %level%)"
+    - "&f&f▶ Kích hoạt: &e%trigger%"
+    - "&f&f▶ Hồi chiêu: &c%cooldown% giây"
+    - "&f&7Dịch chuyển tức thời về phía trước."
+
+  DashSkill:
+    - "&f&8&m                &r &9&lKỸ NĂNG DI CHUYỂN &8&m                "
+    - "&f&f▶ &bLao Về Phía Trước &7(Cấp %level%)"
+    - "&f&f▶ Kích hoạt: &e%trigger%"
+    - "&f&f▶ Hồi chiêu: &c%cooldown% giây"
+    - "&f&7Tăng tốc lao về phía trước, gây sát thương."
+
+# (Tùy chọn) Nếu bạn muốn có nhánh MythicMobs riêng (nếu type là MythicMob)
+# MythicMobs:
+#   BossSummon:
+#     - "&f&8&m                &r &5&lKỸ NĂNG MYTHIC &8&m                "
+#     - "&f&f▶ &5Triệu Hồi Boss &7(Cấp %level%)"
+#     - "&f&f▶ Kích hoạt: &e%trigger%"
+#     - "&f&f▶ Hồi chiêu: &c%cooldown% giây"
+# bạn tự định nghĩa

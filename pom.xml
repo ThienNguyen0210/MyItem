@@ -6,15 +6,75 @@
 
     <groupId>org.ThienNguyen</groupId>
     <artifactId>MyItem</artifactId>
-    <version>4.2</version>
+    <version>5.0</version>
 
     <properties>
-        <maven.compiler.source>21</maven.compiler.source>
-        <maven.compiler.target>21</maven.compiler.target>
+        <maven.compiler.release>21</maven.compiler.release>
+        <paper.version>1.21-R0.1-SNAPSHOT</paper.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
+    <!-- Build against the minimum API. Obfuscation is opt-in and requires JDK 21. -->
+    <profiles>
+        <profile>
+            <id>obfuscate</id>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>com.github.wvengen</groupId>
+                        <artifactId>proguard-maven-plugin</artifactId>
+                        <version>2.6.1</version>
+                        <executions>
+                            <execution>
+                                <phase>package</phase>
+                                <goals>
+                                    <goal>proguard</goal>
+                                </goals>
+                            </execution>
+                        </executions>
+
+                        <configuration>
+                            <proguardVersion>7.4.2</proguardVersion>
+                            <obfuscate>true</obfuscate>
+                            <injar>${project.build.finalName}.jar</injar>
+                            <outjar>${project.build.finalName}-Obfuscated.jar</outjar>
+                            <outputDirectory>${project.build.directory}</outputDirectory>
+
+                            <options>
+                                <option>-dontwarn</option>
+                                <option>-dontnote</option>
+                                <option>-ignorewarnings</option>
+                                <option>-allowaccessmodification</option>
+                                <option>-keepparameternames</option>
+
+                                <option>-keepnames class * extends org.bukkit.plugin.java.JavaPlugin { *; }</option>
+                                <option>-keep class * implements org.bukkit.event.Listener { *; }</option>
+                                <option>-keep class org.ThienNguyen.integration.** { *; }</option>
+                                <option>-keep class !org.ThienNguyen.command.**, !org.ThienNguyen.feature.gem.**, !org.ThienNguyen.feature.upgrade.**, !org.ThienNguyen.feature.evolution.**, org.ThienNguyen.** { *; }</option>
+                            </options>
+                            <libs>
+                                <lib>${java.home}/jmods/java.base.jmod</lib>
+                            </libs>
+                        </configuration>
+                        <dependencies>
+                            <dependency>
+                                <groupId>com.guardsquare</groupId>
+                                <artifactId>proguard-base</artifactId>
+                                <version>7.4.2</version>
+                                <scope>runtime</scope>
+                            </dependency>
+                        </dependencies>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
+
     <repositories>
+        <repository>
+            <id>central</id>
+            <url>https://repo.maven.apache.org/maven2</url>
+        </repository>
         <repository>
             <id>papermc</id>
             <url>https://repo.papermc.io/repository/maven-public/</url>
@@ -37,7 +97,7 @@
         <dependency>
             <groupId>io.papermc.paper</groupId>
             <artifactId>paper-api</artifactId>
-            <version>1.21-R0.1-SNAPSHOT</version>
+            <version>${paper.version}</version>
             <scope>provided</scope>
         </dependency>
 
@@ -46,6 +106,9 @@
             <artifactId>VaultAPI</artifactId>
             <version>1.7</version>
             <scope>provided</scope>
+            <exclusions>
+                <exclusion><groupId>org.bukkit</groupId><artifactId>bukkit</artifactId></exclusion>
+            </exclusions>
         </dependency>
 
         <dependency>
@@ -58,13 +121,9 @@
         <dependency>
             <groupId>io.lumine</groupId>
             <artifactId>fabled</artifactId>
-            <version>1.0.0</version> <scope>system</scope>
+            <version>1.0.0</version>
+            <scope>system</scope>
             <systemPath>${project.basedir}/libs/Fabled.jar</systemPath>
-        </dependency>
-        <dependency>
-            <groupId>org.json</groupId>
-            <artifactId>json</artifactId>
-            <version>20231013</version>
         </dependency>
         <dependency>
             <groupId>org.beanshell</groupId>
@@ -113,14 +172,20 @@
     </dependencies>
 
     <build>
+
+        <resources>
+            <resource>
+                <directory>src/main/resources</directory>
+                <filtering>false</filtering>
+            </resource>
+        </resources>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.11.0</version>
                 <configuration>
-                    <source>21</source>
-                    <target>21</target>
+                    <release>${maven.compiler.release}</release>
                     <compilerArgs>
                         <arg>-parameters</arg>
                     </compilerArgs>
@@ -131,6 +196,9 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-shade-plugin</artifactId>
                 <version>3.5.0</version>
+                <configuration>
+                    <createDependencyReducedPom>false</createDependencyReducedPom>
+                </configuration>
                 <executions>
                     <execution>
                         <phase>package</phase>
@@ -141,62 +209,6 @@
                 </executions>
             </plugin>
 
-            <plugin>
-                <groupId>com.github.wvengen</groupId>
-                <artifactId>proguard-maven-plugin</artifactId>
-                <version>2.6.1</version>
-                <executions>
-                    <execution>
-                        <phase>package</phase>
-                        <goals>
-                            <goal>proguard</goal>
-                        </goals>
-                    </execution>
-                </executions>
-
-                <configuration>
-                    <proguardVersion>7.4.2</proguardVersion>
-                    <obfuscate>true</obfuscate>
-                    <injar>${project.build.finalName}.jar</injar>
-                    <outjar>${project.build.finalName}-Obfuscated.jar</outjar>
-                    <outputDirectory>${project.build.directory}</outputDirectory>
-                    <proguardInclude>${basedir}/proguard.pro</proguardInclude>
-
-                    <options>
-                        <!-- Các cài đặt cơ bản -->
-                        <option>-dontwarn</option>
-                        <option>-dontnote</option>
-                        <option>-ignorewarnings</option>
-                        <option>-allowaccessmodification</option>
-                        <option>-keepparameternames</option>
-
-                        <!-- Bắt buộc: Giữ nguyên Main class (kế thừa JavaPlugin) để server load được -->
-                        <option>-keepnames class * extends org.bukkit.plugin.java.JavaPlugin { *; }</option>
-
-                        <!-- Bắt buộc: Giữ nguyên các hàm sự kiện (Listener) để Bukkit nhận diện -->
-                        <option>-keepnames class * implements org.bukkit.event.Listener { *; }</option>
-                        <option>-keep class org.ThienNguyen.Listener.** { *; }</option>
-
-                        <!-- Giữ nguyên Hook để API bên ngoài có thể gọi -->
-                        <option>-keep class org.ThienNguyen.Hook.** { *; }</option>
-
-                        <!-- QUAN TRỌNG: Giữ nguyên toàn bộ mã nguồn NGOẠI TRỪ 7 package bạn muốn Obfuscate -->
-                        <!-- Những package có dấu "!" phía trước sẽ BỊ LÀM RỐI, còn lại giữ nguyên -->
-                        <option>-keep class !org.ThienNguyen.Command.**, !org.ThienNguyen.GemSocket.**, !org.ThienNguyen.Utils.**, !org.ThienNguyen.Evolution.**, org.ThienNguyen.** { *; }</option>
-                    </options>
-                    <libs>
-                        <lib>${java.home}/jmods/java.base.jmod</lib>
-                    </libs>
-                </configuration>
-                <dependencies>
-                    <dependency>
-                        <groupId>com.guardsquare</groupId>
-                        <artifactId>proguard-base</artifactId>
-                        <version>7.4.2</version>
-                        <scope>runtime</scope>
-                    </dependency>
-                </dependencies>
-            </plugin>
         </plugins>
     </build>
 </project>

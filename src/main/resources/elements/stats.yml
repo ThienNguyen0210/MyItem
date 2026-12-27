@@ -1,0 +1,52 @@
+# MyItem • Tên và mô tả chỉ số nguyên tố
+# Thử /mi stats elemental_mastery 250 mainhand. Chỉnh name cho menu và lore cho dòng mô tả.
+# Giữ {value:0} để chèn số. Nếu lore/stats.yml đã định nghĩa cùng khóa thì tệp đó được ưu tiên.
+
+# Các chỉ số trừ mastery tính theo điểm %. Cả 10 và 10% đều cộng 10 điểm.
+elemental_damage:
+  name: 'Sát thương nguyên tố'
+  lore: '&d✧ &fSát thương nguyên tố &b+{value:0}%'
+
+elemental_defense:
+  name: 'Kháng nguyên tố'
+  lore: '&d✧ &fKháng nguyên tố &b+{value:0}%'
+
+elemental_mastery:
+  name: 'Tinh thông nguyên tố'
+  lore: '&d✧ &fTinh thông nguyên tố &b+{value:0}'
+
+elemental_penetration:
+  name: 'Xuyên kháng nguyên tố'
+  lore: '&d✧ &fXuyên kháng nguyên tố &b+{value:0}%'
+
+elemental_crit_chance:
+  name: 'Tỉ lệ chí mạng nguyên tố'
+  lore: '&d✧ &fTỉ lệ chí mạng nguyên tố &b+{value:0}%'
+
+elemental_crit_damage:
+  name: 'Sát thương chí mạng nguyên tố'
+  lore: '&d✧ &fSát thương chí mạng nguyên tố &b+{value:0}%'
+
+reaction_damage:
+  name: 'Sát thương phản ứng'
+  lore: '&d✧ &fSát thương phản ứng &b+{value:0}%'
+
+reaction_resistance:
+  name: 'Kháng phản ứng'
+  lore: '&d✧ &fKháng phản ứng &b+{value:0}%'
+
+buildup_power:
+  name: 'Sức tích lũy'
+  lore: '&d✧ &fSức tích lũy &b+{value:0}%'
+
+buildup_resistance:
+  name: 'Kháng tích lũy'
+  lore: '&d✧ &fKháng tích lũy &b+{value:0}%'
+
+status_duration:
+  name: 'Thời gian trạng thái'
+  lore: '&d✧ &fThời gian trạng thái &b+{value:0}%'
+
+status_resistance:
+  name: 'Kháng thời gian trạng thái'
+  lore: '&d✧ &fKháng thời gian trạng thái &b+{value:0}%'

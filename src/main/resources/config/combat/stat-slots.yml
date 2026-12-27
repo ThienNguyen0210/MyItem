@@ -1,0 +1,52 @@
+# MyItem • Vị trí trang bị được tính chỉ số
+# Ví dụ: chỉ để HEAD dưới armor nếu muốn tính giáp từ mũ khi không có ràng buộc riêng.
+# Chỉ số không liệt kê hoặc có danh sách rỗng được phép ở mọi vị trí.
+# Slot đặt trực tiếp bằng /mi stats có ưu tiên cao hơn quy tắc chung này.
+
+stats-slots:
+  # Máu: tính trên bốn ô giáp và cả hai tay.
+  health:
+    - HEAD
+    - CHEST
+    - LEGS
+    - FEET
+    - HAND
+    - OFF_HAND
+
+  # Chỉ số giáp: thường chỉ tính cho trang bị mặc
+  armor:
+    - HEAD
+    - CHEST
+    - LEGS
+    - FEET
+
+  # Chỉ số tốc đánh: thường chỉ tính khi cầm trên tay (Main Hand)
+  attack_speed:
+    - HAND
+
+  # Chỉ số tốc độ chạy: giày hoặc trang bị đặc biệt
+  movement_speed:
+    - FEET
+    - LEGS
+
+  # Các chỉ số Mana của MMOCore
+  max_mana:
+    - HEAD
+    - CHEST
+    - LEGS
+    - FEET
+    - HAND
+    - OFF_HAND
+
+  mana_regen:
+    - HEAD
+    - CHEST
+    - LEGS
+    - FEET
+    - HAND
+    - OFF_HAND
+
+  # Chỉ số sát thương (Dùng trong EventDamage)
+  damage:
+    - HAND
+    - OFF_HAND

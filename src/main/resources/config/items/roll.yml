@@ -1,0 +1,51 @@
+# MyItem • Giám định giá trị ẩn
+# /mi roll: mở GUI, kéo thả hoặc Shift + nhấp một chồng tối đa 64 món.
+# /mi roll all mở cả chồng; /mi roll 3 chỉ mở 3 và trả phần còn lại.
+# Túi thiếu chỗ: kết quả còn lại lưu theo người chơi, /mi roll claim để nhận tiếp.
+# Cầm món chưa có damage, dùng /mi stats damage ?? rồi /mi roll.
+# Trong Template hoặc Storage, khai báo dưới ID vật phẩm (giữ dấu nháy):
+#   stats:
+#     damage: '??'
+#     critical_chance: '?'
+# Một dấu ? là số nguyên 0–9, hai dấu ?? là 10–99, ba dấu ??? là 100–999.
+# Tối đa 9 dấu. Riêng knockback_resistance dùng 1–2 dấu theo đơn vị % hiển thị.
+# Tên, màu, biểu tượng, dấu + và % lấy từ lore/stats.yml. Chỉ {value} được ẩn.
+# Không nhập dấu hỏi trong lore. Mở xem và hủy không bốc số. Mỗi món mở một lần.
+enabled: true
+
+triggers:
+  # Xem khoảng trước khi xác nhận. Giao diện ở config/menus/roll.yml.
+  command: true
+
+  # Giữ Shift và chuột phải vào không khí để giám định trực tiếp.
+  sneak-right-click: false
+
+# true: chỉ cho phép nguồn Template và (nếu allow-storage bật) Storage.
+templates-only: false
+allow-storage: true
+
+# Số chỉ số được ẩn trên một món, từ 1 đến 32.
+max-lines: 8
+
+# Giới hạn 1–64. Giá trị cũ 36 tự chuyển thành 64 khi đọc để hỗ trợ một chồng đầy.
+# Nếu muốn cố định giới hạn 36, bỏ dấu # ở dòng batch-limit bên dưới.
+max-batch: 64
+# batch-limit: 36
+
+messages:
+  success-batch: '&aĐã giám định {count} món, mỗi món có kết quả riêng.'
+  amount: '&eChọn từ 1 đến {max} món, không vượt số món đã đặt.'
+  pending: '&eCòn {count} món chờ nhận. Dọn túi rồi dùng /mi roll claim.'
+  claimed: '&aĐã nhận {count} món từ giám định.'
+  empty: '&7Không còn món chờ nhận.'
+  insert: '&eĐặt vật phẩm có chỉ số ẩn vào ô giám định.'
+  changed: '&cVật phẩm hoặc cấu hình đã thay đổi. Hãy mở lại giao diện.'
+  success: '&aĐã giám định! Xem chỉ số mới trên vật phẩm.'
+  disabled: '&cMáy chủ đã tắt thao tác giám định này.'
+  hold: '&eHãy cầm một chồng vật phẩm có chỉ số ẩn ở tay chính.'
+  owner: '&cBạn không phải chủ của vật phẩm này.'
+  template: '&cNguồn vật phẩm không được phép giám định.'
+  already: '&eMón đồ này đã được giám định.'
+  missing: '&eMón này không có chỉ số ẩn để giám định.'
+  conflict: '&cChỉ số ẩn đã có giá trị khác. Vật phẩm được giữ nguyên.'
+  limit: '&cQuá nhiều dòng chỉ số ẩn. Vật phẩm được giữ nguyên.'

@@ -1,0 +1,17 @@
+# Mặc định tắt trong config/world-effects.yml. Ví dụ: blocks: true cho FREEZE, FIRE_RAIN và LILAC_BLOOM_BOMB.
+# MyItem • Thời điểm kích hoạt Ability
+# Các khóa dưới Abilities là ID năng lực. Giữ đúng tên và phân biệt với skill chủ động.
+# attack và defense tác động lên đối phương; hậu tố _self chuyển mục tiêu về bản thân.
+
+# Định nghĩa đối tượng chịu tác động của kỹ năng theo hệ thống mới
+# attack: Khi ĐÁNH, gây hiệu ứng lên ĐỐI THỦ (Nạn nhân)
+# attack_self: Khi ĐÁNH, gây hiệu ứng lên CHÍNH MÌNH (Người đánh)
+# defense: Khi BỊ ĐÁNH, gây hiệu ứng lên KẺ ĐỊCH (Người vừa đánh mình)
+# defense_self: Khi BỊ ĐÁNH, gây hiệu ứng lên CHÍNH MÌNH (Người bị đánh)
+
+Abilities:
+  # Bỏ dấu # và một dấu cách sau nó ở dòng cần bật. Giữ 2 dấu cách trước ID.
+  # BLEED: "attack"
+  # FREEZE: "attack"
+  # LIFESTEAL: "attack_self"
+  # DISARM: "defense"

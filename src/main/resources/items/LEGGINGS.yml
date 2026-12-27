@@ -1,0 +1,213 @@
+# MyItem • Quần Giáp • tám dòng giáp • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse LEGGINGS | /mi get LEGGINGS SCOUT_LEGGINGS
+# Mặc đúng vị trí legs. Bốn món EMBER thuộc bộ ember trong config/items/sets.yml.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give LEGGINGS SCOUT_LEGGINGS Steve 1 để cấp.
+
+SCOUT_LEGGINGS:
+  material: LEATHER_LEGGINGS
+  name: '&a&lQuần Giáp Trinh &f&lSát'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'GIÁP CHÂN'
+    subtitle: 'QUẦN GIÁP TRINH SÁT'
+    seal: 'Quần Giáp Trinh Sát'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oMũi tên bay sát vành mũ.'
+    - '&8&oBản lề khép kín khi người quỳ'
+    - '&8&ogối.'
+
+  element:
+    def_wind: 1
+
+  auto-lore: true
+  stats:
+    armor: 1
+    slot_armor: legs
+    dodge_rate: 2
+    slot_dodge_rate: legs
+
+MILITIA_LEGGINGS:
+  material: CHAINMAIL_LEGGINGS
+  name: '&7&lQuần Giáp Dân &f&lBinh'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'GIÁP CHÂN'
+    subtitle: 'QUẦN GIÁP DÂN BINH'
+    seal: 'Quần Giáp Dân Binh'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oDấu triện còn nguyên trên lớp'
+    - '&8&osắt.'
+    - '&8&oBản lề khép kín khi người quỳ'
+    - '&8&ogối.'
+
+  element:
+    def_stone: 2
+
+  auto-lore: true
+  stats:
+    armor: 2
+    slot_armor: legs
+    health: 2
+    slot_health: legs
+
+TIDE_LEGGINGS:
+  material: IRON_LEGGINGS
+  name: '&3&lQuần Giáp Thủy &f&lTriều'
+  lore-format: storage_rpg
+  card:
+    accent: '&3'
+    title: 'GIÁP CHÂN'
+    subtitle: 'QUẦN GIÁP THỦY TRIỀU'
+    seal: 'Quần Giáp Thủy Triều'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oSóng rút, vảy bạc vẫn ngời.'
+    - '&8&oBản lề khép kín khi người quỳ'
+    - '&8&ogối.'
+
+  element:
+    def_water: 3
+
+  auto-lore: true
+  stats:
+    armor: 3
+    slot_armor: legs
+    health_regen: 0.5
+    slot_health_regen: legs
+
+PINE_LEGGINGS:
+  material: IRON_LEGGINGS
+  name: '&6&lQuần Giáp Tùng &f&lXanh'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'GIÁP CHÂN'
+    subtitle: 'QUẦN GIÁP TÙNG XANH'
+    seal: 'Quần Giáp Tùng Xanh'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oMùi nhựa thông theo người xuống'
+    - '&8&onúi.'
+    - '&8&oBản lề khép kín khi người quỳ'
+    - '&8&ogối.'
+
+  element:
+    def_earth: 3
+
+  auto-lore: true
+  stats:
+    armor: 4
+    slot_armor: legs
+    dodge_rate: 3
+    slot_dodge_rate: legs
+
+GLACIER_LEGGINGS:
+  material: DIAMOND_LEGGINGS
+  name: '&b&lQuần Giáp Băng &f&lHà'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'GIÁP CHÂN'
+    subtitle: 'QUẦN GIÁP BĂNG HÀ'
+    seal: 'Quần Giáp Băng Hà'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oBăng lam phủ kín những mối hàn.'
+    - '&8&oBản lề khép kín khi người quỳ'
+    - '&8&ogối.'
+
+  element:
+    def_ice: 4
+
+  auto-lore: true
+  stats:
+    armor: 5
+    slot_armor: legs
+    critical_damage_reduction: 6
+    slot_critical_damage_reduction: legs
+
+EMBER_LEGGINGS:
+  material: DIAMOND_LEGGINGS
+  name: '&c&lQuần Giáp Hỏa &f&lLong'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'GIÁP CHÂN'
+    subtitle: 'QUẦN GIÁP HỎA LONG'
+    seal: 'Quần Giáp Hỏa Long'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oHơi thở của rồng còn trong thép.'
+    - '&8&oBản lề khép kín khi người quỳ'
+    - '&8&ogối.'
+    - '&6Bộ Hỏa Long'
+    - '&72 món: Tốc độ I &8• &73 món: Sức mạnh I'
+
+  element:
+    def_fire: 4
+
+  auto-lore: true
+  stats:
+    armor: 6
+    slot_armor: legs
+    health_regen: 1
+    slot_health_regen: legs
+    item_set: 'ember'
+
+DUSK_LEGGINGS:
+  material: NETHERITE_LEGGINGS
+  name: '&5&lQuần Giáp Chạng &f&lVạng'
+  lore-format: storage_rpg
+  card:
+    accent: '&5'
+    title: 'GIÁP CHÂN'
+    subtitle: 'QUẦN GIÁP CHẠNG VẠNG'
+    seal: 'Quần Giáp Chạng Vạng'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oSắc tím khuất dần sau đỉnh tháp.'
+    - '&8&oBản lề khép kín khi người quỳ'
+    - '&8&ogối.'
+
+  element:
+    def_dark: 5
+
+  auto-lore: true
+  stats:
+    armor: 7
+    slot_armor: legs
+    dodge_rate: 5
+    slot_dodge_rate: legs
+
+CELESTIAL_LEGGINGS:
+  material: NETHERITE_LEGGINGS
+  name: '&6&lQuần Giáp Thiên &f&lTinh'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'GIÁP CHÂN'
+    subtitle: 'QUẦN GIÁP THIÊN TINH'
+    seal: 'Quần Giáp Thiên Tinh'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oSợi bạc nối những vì sao xa.'
+    - '&8&oBản lề khép kín khi người quỳ'
+    - '&8&ogối.'
+
+  element:
+    def_holy: 6
+
+  auto-lore: true
+  stats:
+    armor: 8
+    slot_armor: legs
+    elemental_defense: 10
+    slot_elemental_defense: legs
+    critical_damage_reduction: 8
+    slot_critical_damage_reduction: legs

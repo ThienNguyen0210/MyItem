@@ -1,0 +1,29 @@
+# Mặc định tắt trong config/world-effects.yml. Ví dụ: passive-drops: true để dùng DROP_ITEM.
+# MyItem • Ví dụ nội tại: Xử trảm và thưởng khi hạ mục tiêu
+# Sao chép riêng tệp này vào passives/. Mỗi tệp chỉ có một ID nội tại.
+# Chạy /mi validate rồi /mi reload. Cầm đồ và dùng /mi passive bind execute_then_celebrate.
+# children là các hành động con, chỉ chạy khi hành động cha thành công.
+
+id: execute_then_celebrate
+display-name: "§c[Xử Trảm]"
+trigger: ON_HIT
+condition:
+  target-hp-percent-below: 15
+chance: 100
+cooldown: 8
+actions:
+  - type: DAMAGE
+    target: VICTIM
+    amount: 99999
+    damage-type: TRUE          # xuyên giáp tuyệt đối, không qua armor
+    children:
+      - type: DROP_ITEM
+        target: VICTIM
+        material: GOLD_NUGGET
+        amount: 2-5
+        children:
+          - type: BUFF_STAT
+            target: SELF
+            stat: critical_damage
+            amount: 25
+            duration-seconds: 6

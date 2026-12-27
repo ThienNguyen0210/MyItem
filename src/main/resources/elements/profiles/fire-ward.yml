@@ -1,0 +1,11 @@
+# MyItem • Hồ sơ nguyên tố • fire-ward
+# Trong template, đặt profile: fire_ward dưới elements. Không có match nên không tự áp cho quái.
+# Kháng Hỏa 25%, yếu Thủy 10% và miễn BURNING.
+
+# Không có match: chỉ dùng khi gắn profile lên trang bị.
+id: fire_ward
+resistance:
+  FIRE: 25
+  WATER: -10
+immune-statuses:
+  - BURNING

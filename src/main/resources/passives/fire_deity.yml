@@ -1,0 +1,16 @@
+# MyItem • Nội tại Hỏa Thần
+# Mốc cộng hưởng Hỏa 100 dùng ID này. Khi đánh trúng, nội tại có thể truyền Hỏa tạm thời.
+# cooldown của nội tại tính bằng giây, duration của ELEMENT_INFUSION tính bằng tick.
+
+id: fire_deity
+display-name: '&6Hỏa Thần'
+trigger: ON_HIT
+chance: 20
+cooldown: 10
+actions:
+  - type: ELEMENT_INFUSION
+    element: FIRE
+    conversion: 50
+    duration: 100
+    priority: 30
+    target: SELF

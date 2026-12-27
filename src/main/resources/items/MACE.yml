@@ -1,0 +1,225 @@
+# MyItem • Chùy • đòn nặng và sát thương chuẩn • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse MACE | /mi get MACE STONE_MALLET
+# slot_<chỉ số>: mainhand giới hạn ở tay chính. Sửa stats rồi /mi storage reload.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give MACE STONE_MALLET Steve 1 để cấp.
+
+STONE_MALLET:
+  material: MACE
+  name: '&7&lVồ &f&lĐá'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'CHIẾN CHÙY'
+    subtitle: 'VỒ ĐÁ'
+    seal: 'Vồ Đá'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oCán gỗ còn những vết đục thô.'
+    - '&8&oĐây từng là chiếc búa mở đường.'
+
+  auto-lore: true
+  stats:
+    damage: 3
+    slot_damage: mainhand
+    health: 1
+    slot_health: mainhand
+
+BELL_HAMMER:
+  material: MACE
+  name: '&a&lBúa Gõ &f&lChuông'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'CHIẾN CHÙY'
+    subtitle: 'BÚA GÕ CHUÔNG'
+    seal: 'Búa Gõ Chuông'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oÂm trầm vang từ tháp phía đông.'
+    - '&8&oChuông vẫn ngân khi tháp đã đổ.'
+
+  auto-lore: true
+  stats:
+    damage: 5
+    slot_damage: mainhand
+    block_rate: 2
+    slot_block_rate: mainhand
+
+DEEP_ANVIL:
+  material: MACE
+  name: '&7&lĐe Đá &f&lSâu'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'CHIẾN CHÙY'
+    subtitle: 'ĐE ĐÁ SÂU'
+    seal: 'Đe Đá Sâu'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oNặng bằng cả bộ đồ nghề thợ mỏ.'
+    - '&8&oĐá dưới chân cũng biết cúi đầu.'
+
+  element:
+    stone: 3
+
+  enchants:
+    density: 1
+
+  auto-lore: true
+  stats:
+    damage: 9
+    slot_damage: mainhand
+    armor_pen: 3
+    slot_armor_pen: mainhand
+
+MONSOON:
+  material: MACE
+  name: '&a&lGió &f&lMùa'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'CHIẾN CHÙY'
+    subtitle: 'GIÓ MÙA'
+    seal: 'Gió Mùa'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oSức nặng dồn vào khoảnh khắc chạm'
+    - '&8&ođất.'
+    - '&8&oGió đổi chiều ngay trước khi rơi.'
+
+  element:
+    wind: 3
+
+  auto-lore: true
+  stats:
+    damage: 8
+    slot_damage: mainhand
+    movement_speed: 4
+    slot_movement_speed: mainhand
+    accuracy: 4
+    slot_accuracy: mainhand
+
+CRATER:
+  material: MACE
+  name: '&c&lHố Thiên &f&lThạch'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'CHIẾN CHÙY'
+    subtitle: 'HỐ THIÊN THẠCH'
+    seal: 'Hố Thiên Thạch'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oMảnh sắt lạ tìm thấy giữa đồng'
+    - '&8&ocháy.'
+    - '&8&oChiếc hố cũ đã đầy hoa dại.'
+
+  element:
+    fire: 4
+
+  enchants:
+    density: 3
+
+  auto-lore: true
+  stats:
+    damage: 13
+    slot_damage: mainhand
+    true_damage: 2
+    slot_true_damage: mainhand
+    health: 3
+    slot_health: mainhand
+
+FAULT_LINE:
+  material: MACE
+  name: '&6&lĐứt &f&lGãy'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'CHIẾN CHÙY'
+    subtitle: 'ĐỨT GÃY'
+    seal: 'Đứt Gãy'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oĐường nứt mảnh chạy dọc đầu chùy.'
+    - '&8&oDưới khe sâu vẫn nghe tiếng vọng.'
+
+  element:
+    earth: 4
+
+  enchants:
+    breach: 2
+
+  auto-lore: true
+  stats:
+    damage: 14
+    slot_damage: mainhand
+    penetration: 7
+    slot_penetration: mainhand
+    armor_pen: 2
+    slot_armor_pen: mainhand
+
+TEMPLE_GONG:
+  material: MACE
+  name: '&6&lChuông Cổ &f&lTự'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'CHIẾN CHÙY'
+    subtitle: 'CHUÔNG CỔ TỰ'
+    seal: 'Chuông Cổ Tự'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oTiếng chuông đánh thức khu đền'
+    - '&8&ongủ quên.'
+    - '&8&oĐến hồi thứ ba, cửa đá mở ra.'
+
+  element:
+    holy: 5
+
+  enchants:
+    density: 4
+
+  auto-lore: true
+  stats:
+    damage: 18
+    slot_damage: mainhand
+    pve_damage: 12
+    slot_pve_damage: mainhand
+    critical_damage: 15
+    slot_critical_damage: mainhand
+
+WORLD_WEIGHT:
+  material: MACE
+  name: '&7&lSức Nặng Sơn &f&lHà'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'CHIẾN CHÙY'
+    subtitle: 'SỨC NẶNG SƠN HÀ'
+    seal: 'Sức Nặng Sơn Hà'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oTrên cán khắc bản đồ chín dãy'
+    - '&8&onúi.'
+    - '&8&oMỗi nhát giáng là một lần đất'
+    - '&8&othở.'
+
+  element:
+    stone: 6
+
+  enchants:
+    breach: 4
+    unbreaking: 3
+
+  auto-lore: true
+  stats:
+    damage: 23
+    slot_damage: mainhand
+    true_damage: 3
+    slot_true_damage: mainhand
+    armor_pen: 5
+    slot_armor_pen: mainhand
+    health: 6
+    slot_health: mainhand

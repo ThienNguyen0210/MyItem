@@ -1,0 +1,205 @@
+# MyItem • Mũ • tám dòng giáp • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse HELMET | /mi get HELMET SCOUT_HELMET
+# Mặc đúng vị trí head. Bốn món EMBER thuộc bộ ember trong config/items/sets.yml.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give HELMET SCOUT_HELMET Steve 1 để cấp.
+
+SCOUT_HELMET:
+  material: LEATHER_HELMET
+  name: '&a&lMũ Trinh &f&lSát'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'MŨ GIÁP'
+    subtitle: 'MŨ TRINH SÁT'
+    seal: 'Mũ Trinh Sát'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oMũi tên bay sát vành mũ.'
+    - '&8&oDưới vành mũ, đôi mắt vẫn mở.'
+
+  element:
+    def_wind: 1
+
+  auto-lore: true
+  stats:
+    armor: 1
+    slot_armor: head
+    accuracy: 2
+    slot_accuracy: head
+
+MILITIA_HELMET:
+  material: CHAINMAIL_HELMET
+  name: '&7&lMũ Dân &f&lBinh'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'MŨ GIÁP'
+    subtitle: 'MŨ DÂN BINH'
+    seal: 'Mũ Dân Binh'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oDấu triện còn nguyên trên lớp'
+    - '&8&osắt.'
+    - '&8&oDưới vành mũ, đôi mắt vẫn mở.'
+
+  element:
+    def_stone: 2
+
+  auto-lore: true
+  stats:
+    armor: 1
+    slot_armor: head
+    health: 1
+    slot_health: head
+
+TIDE_HELMET:
+  material: IRON_HELMET
+  name: '&3&lMũ Thủy &f&lTriều'
+  lore-format: storage_rpg
+  card:
+    accent: '&3'
+    title: 'MŨ GIÁP'
+    subtitle: 'MŨ THỦY TRIỀU'
+    seal: 'Mũ Thủy Triều'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oSóng rút, vảy bạc vẫn ngời.'
+    - '&8&oDưới vành mũ, đôi mắt vẫn mở.'
+
+  element:
+    def_water: 3
+
+  auto-lore: true
+  stats:
+    armor: 2
+    slot_armor: head
+    magic_defense: 3
+    slot_magic_defense: head
+
+PINE_HELMET:
+  material: IRON_HELMET
+  name: '&6&lMũ Tùng &f&lXanh'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'MŨ GIÁP'
+    subtitle: 'MŨ TÙNG XANH'
+    seal: 'Mũ Tùng Xanh'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oMùi nhựa thông theo người xuống'
+    - '&8&onúi.'
+    - '&8&oDưới vành mũ, đôi mắt vẫn mở.'
+
+  element:
+    def_earth: 3
+
+  auto-lore: true
+  stats:
+    armor: 3
+    slot_armor: head
+    accuracy: 5
+    slot_accuracy: head
+
+GLACIER_HELMET:
+  material: DIAMOND_HELMET
+  name: '&b&lMũ Băng &f&lHà'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'MŨ GIÁP'
+    subtitle: 'MŨ BĂNG HÀ'
+    seal: 'Mũ Băng Hà'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oBăng lam phủ kín những mối hàn.'
+    - '&8&oDưới vành mũ, đôi mắt vẫn mở.'
+
+  element:
+    def_ice: 4
+
+  auto-lore: true
+  stats:
+    armor: 4
+    slot_armor: head
+    magic_defense: 5
+    slot_magic_defense: head
+
+EMBER_HELMET:
+  material: DIAMOND_HELMET
+  name: '&c&lMũ Hỏa &f&lLong'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'MŨ GIÁP'
+    subtitle: 'MŨ HỎA LONG'
+    seal: 'Mũ Hỏa Long'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oHơi thở của rồng còn trong thép.'
+    - '&8&oDưới vành mũ, đôi mắt vẫn mở.'
+    - '&6Bộ Hỏa Long'
+    - '&72 món: Tốc độ I &8• &73 món: Sức mạnh I'
+
+  element:
+    def_fire: 4
+
+  auto-lore: true
+  stats:
+    armor: 4
+    slot_armor: head
+    elemental_mastery: 10
+    slot_elemental_mastery: head
+    item_set: 'ember'
+
+DUSK_HELMET:
+  material: NETHERITE_HELMET
+  name: '&5&lMũ Chạng &f&lVạng'
+  lore-format: storage_rpg
+  card:
+    accent: '&5'
+    title: 'MŨ GIÁP'
+    subtitle: 'MŨ CHẠNG VẠNG'
+    seal: 'Mũ Chạng Vạng'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oSắc tím khuất dần sau đỉnh tháp.'
+    - '&8&oDưới vành mũ, đôi mắt vẫn mở.'
+
+  element:
+    def_dark: 5
+
+  auto-lore: true
+  stats:
+    armor: 5
+    slot_armor: head
+    critical_chance: 4
+    slot_critical_chance: head
+
+CELESTIAL_HELMET:
+  material: NETHERITE_HELMET
+  name: '&6&lMũ Thiên &f&lTinh'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'MŨ GIÁP'
+    subtitle: 'MŨ THIÊN TINH'
+    seal: 'Mũ Thiên Tinh'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oSợi bạc nối những vì sao xa.'
+    - '&8&oDưới vành mũ, đôi mắt vẫn mở.'
+
+  element:
+    def_holy: 6
+
+  auto-lore: true
+  stats:
+    armor: 6
+    slot_armor: head
+    magic_defense: 8
+    slot_magic_defense: head
+    elemental_mastery: 12
+    slot_elemental_mastery: head

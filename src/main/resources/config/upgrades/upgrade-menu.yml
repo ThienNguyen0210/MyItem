@@ -1,0 +1,56 @@
+# MyItem • Giao diện cường hóa • /mi upgrade
+# item nhận trang bị, gem nhận đá, protection nhận bùa, result trả trang bị sau lượt nâng.
+# Để xem chỉ số trước khi nâng, giữ dòng {status} trong lore và bật show-preview.
+# Đổi phí và tỉ lệ trong settings.yml, đổi bố cục tại đây.
+# rows: 1–6, mỗi hàng 9 ô đánh số từ 0. Ví dụ: 4 hàng có ô từ 0 đến 35.
+# Có thể thêm custom-model-data dưới filler, button hoặc từng nhóm trong decorations.
+
+title: '&0Cường Hóa Vật Phẩm'
+
+rows: 4
+
+slots:
+  item: 10
+  gem: 12
+  protection: 20
+  button: 14
+  result: 16
+
+filler:
+  enabled: true
+  material: BLACK_STAINED_GLASS_PANE
+  name: ' '
+
+# Bỏ dấu # dưới đây để thêm trang trí. Không đặt vào ô chức năng.
+# decorations:
+#   border:
+#     slots:
+#       - 0
+#       - 8
+#       - 27
+#       - 35
+#     material: GOLD_BLOCK
+#     name: '&6MyItem'
+#     lore:
+#       - '&7Trang trí'
+
+button:
+  show-preview: true
+  material: ANVIL
+  name: '&e&lBẤM ĐỂ NÂNG CẤP'
+  lore:
+    - '&7Đặt trang bị, đá và bùa (nếu có).'
+    - '{status}'
+  ready:
+    - '&fCấp: &e+{level} &7→ &a+{next}'
+    - '&fTỉ lệ thành công: &a{chance}%'
+    - '&fChi phí: &6{cost}$'
+    - '{protection}'
+  protected: '&b✔ Đã kích hoạt Bùa Hộ Mệnh'
+  missing: '&cThiếu trang bị hoặc đá.'
+  max: '&eĐã đạt cấp tối đa.'
+  occupied: '&eHãy lấy vật phẩm ở ô kết quả.'
+
+sounds:
+  success: ENTITY_PLAYER_LEVELUP
+  failure: BLOCK_ANVIL_LAND

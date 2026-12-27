@@ -1,0 +1,14 @@
+# MyItem • Ví dụ nội tại • Nhận khiên khi gây Đông kết
+# Để thử, sao chép tệp vào passives/ và đặt ID riêng nếu đã có nội tại trùng tên.
+# Chạy /mi validate rồi /mi reload. Cầm đồ và dùng /mi passive bind ice_guard.
+
+id: ice_guard
+trigger: ON_REACTION
+condition:
+  event-id: freeze
+chance: 100
+cooldown: 30
+actions:
+  - type: ELEMENT_SHIELD
+    target: SELF
+    id: ice_guard
