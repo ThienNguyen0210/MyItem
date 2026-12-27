@@ -1,0 +1,91 @@
+# Danh sách và xác nhận /mi craft     → config/menus/craft.yml
+# Giao diện /mi compare              → config/menus/compare.yml
+# MyItem — Bắt đầu tại đây
+# THẾ GIỚI • Các tác động lên bản đồ mặc định tắt. Không cần bỏ mã ví dụ.
+# config/world-effects.yml: bật từng nhóm như đặt/phá khối, TNT, sét, triệu hồi và script.
+# Ví dụ bật sói: mở config/world-effects.yml và đổi summons: false thành summons: true.
+# config/combat/mob-drops.yml: settings.enabled bật xử lý đồ rơi. Bật thêm từng bảng cần dùng.
+# Text Display vẫn bật độc lập ở config/display/damage-numbers.yml → text-display.enabled.
+#
+# 1. Chọn ngôn ngữ ở dòng language. Có thể giữ nguyên các mục còn lại.
+# 2. Tìm tính năng muốn đổi trong bảng dưới. Mỗi lần chỉ sửa một nhóm.
+# 3. Lưu UTF-8, chạy /mi validate. Khi hết lỗi, dùng /mi reload rồi mở lại menu.
+#
+# Mỗi cấp thụt 2 dấu cách, không dùng Tab. Dòng bắt đầu bằng # là ghi chú.
+# true = bật, false = tắt. Đặt chuỗi chứa mã màu & hoặc # trong dấu nháy.
+
+# Ngôn ngữ tin nhắn: tên tệp trong languages/. Đổi thành vi.yml để dùng tiếng Việt.
+language: en.yml
+
+# Hồi máu tự nhiên. Giá trị 1.0 nghĩa là hồi 1% máu tối đa mỗi giây.
+regeneration:
+  enabled: true
+  percent-per-second: 1.0
+
+# /mi history: số dòng lưu trên mỗi vật phẩm. Đặt 0 để ngừng ghi; tối đa 100.
+history-limit: 20
+
+# HÀNH TRÌNH LÒ RỒNG • cấp quyền myitem.journey cho nhóm chơi RPG.
+# /mi forge mở lò, /mi hunt xem nguồn đồ và tiến độ. Cần Vault + kinh tế nếu có phí.
+# config/items/journey.yml: bảng quái, công thức, giá nâng Tier và điều kiện thưởng boss.
+# config/menus/forge.yml: giao diện. templates/journey.yml: 5 mảnh trang bị và vật liệu.
+#
+# THỬ TRONG GAME (cần quyền lệnh tương ứng)
+#   /mi template sword ember  → nhận kiếm mẫu từ templates/sword.yml
+#   /mi edit                  → cầm kiếm để sửa chỉ số hoặc mô tả
+#   /elements codex           → tra cứu cách phối hợp các hệ
+#
+# KHO VẬT PHẨM • TYPE là tên tệp, ID là khóa trong tệp.
+#   /mi save SWORD EMBER              → lưu món trên tay vào items/SWORD.yml
+#   /mi browse SWORD                  → xem danh sách kiếm
+#   /mi edit SWORD EMBER              → tay trống để nhận bản sao và mở editor
+#   /mi save SWORD EMBER confirm      → ghi đè sau khi sửa
+#   /mi give SWORD EMBER Steve 1      → cấp vật phẩm
+#   /mi storage reload                → nạp lại khi chỉnh YAML
+#
+# Icon các loại trong /mi browse     → config/menus/storage-icons.yml
+# TRA NHANH — Muốn chỉnh gì thì mở tệp đó, không cần đọc hết thư mục.
+#
+# Tạo kiếm, cung, giáp hoặc phụ kiện → templates/ (thử /mi template sword ember)
+# Phẩm chất, dòng thưởng, phí nâng   → lore/tiers.yml (thử /mi tiers add epic)
+# Chỉ số ẩn ?, ??, ???               → config/items/roll.yml (thử /mi stats damage ??)
+# Chỉnh món đang cầm                 → /mi edit ; bố cục: config/menus/editor.yml
+# Chỉ số và cách sắp xếp mô tả      → lore/stats.yml và lore/format.yml
+# Phẩm chất, bộ trang bị             → lore/tiers.yml và config/items/sets.yml
+# Trang sức, tẩy luyện               → config/items/jewelry.yml và config/items/reforge.yml
+# Giá, tỉ lệ nâng, bảo hiểm          → config/upgrades/settings.yml
+# Chuyển cấp giữa hai món            → config/upgrades/transfer.yml
+# Khoan lỗ, khảm và tháo ngọc        → config/gems/ ; giao diện: config/menus/socket.yml
+# Công thức sát thương               → config/combat/formulas.yml
+# Quái rơi đồ, Looting, bảo hiểm     → config/combat/mob-drops.yml (thử bảng zombie_hunt)
+# Số sát thương nổi, hạt, khung đồ   → config/display/
+# Kỹ năng và nội tại                 → config/skills/ và passives/
+# Nguyên tố cơ bản: tăng/giảm sát thương → config/combat/elements.yml và elements/settings.yml
+# Nâng cao: bật enabled ở elements/settings.yml rồi chọn từng tính năng. /elements codex để tra cứu.
+#
+# NẾU CHỈ DÙNG MỘT VÀI TÍNH NĂNG
+#   Ẩn tiến độ nguyên tố: elements/settings.yml → bar → mode: none
+#   Bật khiên: elements/settings.yml → enabled: true và features → shields: true
+#   Bật phản ứng: elements/settings.yml → enabled: true và features → reactions: true
+#   Bật ảnh hưởng thời tiết: enabled: true ở cả elements/settings.yml và elements/environment.yml
+#   Bật cộng hưởng: bật nâng cao rồi đặt resonance.enabled: true trong elements/infusions.yml
+#   Tắt số sát thương nổi: config/display/damage-numbers.yml → text-display → enabled: false
+# Các dòng trên chỉ là đường dẫn. Sửa trong tệp tương ứng, không chép khóa vào đây.
+
+# KHOẢNG CHỈ SỐ • /mi stats damage 50-55 → Sát thương: 50->55
+# Chọn lại mỗi đòn, gồm cả hai đầu. 50-55 là số nguyên, 1.5-2.5 dùng bước 0.1.
+# Có thể đổi thành '{min} ~ {max}' hoặc '{min} đến {max}'. Giữ cả hai biến.
+stat-ranges:
+  format: '{min}->{max}'
+
+  # Dòng riêng cho damage theo khoảng. Để trống để dùng dòng damage trong lore/stats.yml.
+  # Những chỉ số khác dùng dòng có sẵn trong lore/stats.yml và thay {value} bằng khoảng.
+  # Có {tiers}: 50->55 +9->9.5 với epic (10% và 4 điểm). Bỏ ' &6+{tiers}' để hiện tổng 59->64.5.
+  damage-line: '&fSát thương: &e{value} &6+{tiers}'
+
+# KHO MẪU • 160 món trong 19 loại. Thử /mi browse hoặc /mi get SWORD FIRE_DRAGON.
+# Khi khởi động, chỉ chép các loại chưa có. Không gộp vào tệp của bạn.
+# Sau lần cài đầu, items/.samples-v1 ngăn tạo lại mẫu bạn đã xóa.
+# Đặt false trước lần chạy đầu nếu muốn tự quản lý kho. Không xóa món đã cài.
+storage:
+  install-samples: true

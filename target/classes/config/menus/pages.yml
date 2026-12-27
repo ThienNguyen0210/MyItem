@@ -1,0 +1,214 @@
+# MyItem • Các menu phân trang
+# Tìm nhóm stats, ability, effect, element, storage hoặc socket bên dưới.
+# rows: 3–6. Hàng đầu và cuối dành cho điều hướng. Trang 6 hàng có ô 0–53.
+# Nếu đổi rows, nhớ đổi previous, info, next, back. Mỗi nút phải nằm ở một ô riêng.
+# Nếu không đặt content-slots, menu tự dùng hàng giữa. Bỏ # và một dấu cách sau nó để bật mẫu.
+# Giữ {page}, {pages} cho số trang. Trong lore của icon, {lore} chèn mô tả gốc.
+
+# Chỉnh chỉ số khi cầm đồ: /mi stats.
+stats:
+  title: '&3&lChỉ số'
+  rows: 6
+
+  filler:
+    material: GRAY_STAINED_GLASS_PANE
+    name: ' '
+
+  held: 4
+
+  previous:
+    slot: 45
+    material: ARROW
+    name: '&e« Trang trước'
+
+  info:
+    slot: 49
+    material: PAPER
+    name: '&6Trang {page}/{pages}'
+
+  next:
+    slot: 53
+    material: ARROW
+    name: '&eTrang sau »'
+
+  back:
+    slot: 47
+    material: BARRIER
+    name: '&cQuay lại'
+
+  # content-slots:
+  #   - 10
+  #   - 11
+  #   - 12
+  #   - 13
+  #   - 14
+  #   - 15
+  #   - 16
+
+  # Đổi biểu tượng của một ID. Giữ {lore} để chèn thông tin mặc định.
+  entries:
+    damage:
+      material: IRON_SWORD
+      lore:
+        - '{lore}'
+        - '&8MyItem • Damage'
+
+# Gắn năng lực: /mi ability.
+ability:
+  title: '&3&lNăng lực'
+  rows: 6
+
+  filler:
+    material: GRAY_STAINED_GLASS_PANE
+    name: ' '
+
+  held: 4
+
+  previous:
+    slot: 45
+    material: ARROW
+    name: '&e« Trang trước'
+
+  info:
+    slot: 49
+    material: PAPER
+    name: '&6Trang {page}/{pages}'
+
+  next:
+    slot: 53
+    material: ARROW
+    name: '&eTrang sau »'
+
+  back:
+    slot: 47
+    material: BARRIER
+    name: '&cQuay lại'
+
+
+# Chọn hiệu ứng: /mi buff.
+effect:
+  title: '&3&lHiệu ứng'
+  rows: 6
+
+  filler:
+    material: GRAY_STAINED_GLASS_PANE
+    name: ' '
+
+  held: 4
+
+  previous:
+    slot: 45
+    material: ARROW
+    name: '&e« Trang trước'
+
+  info:
+    slot: 49
+    material: PAPER
+    name: '&6Trang {page}/{pages}'
+
+  next:
+    slot: 53
+    material: ARROW
+    name: '&eTrang sau »'
+
+  back:
+    slot: 47
+    material: BARRIER
+    name: '&cQuay lại'
+
+
+# Chỉnh cấp nguyên tố: /mi element.
+element:
+  title: '&3&lNguyên tố'
+  rows: 6
+
+  filler:
+    material: GRAY_STAINED_GLASS_PANE
+    name: ' '
+
+  held: 4
+
+  previous:
+    slot: 45
+    material: ARROW
+    name: '&e« Trang trước'
+
+  info:
+    slot: 49
+    material: PAPER
+    name: '&6Trang {page}/{pages}'
+
+  next:
+    slot: 53
+    material: ARROW
+    name: '&eTrang sau »'
+
+  back:
+    slot: 47
+    material: BARRIER
+    name: '&cQuay lại'
+
+
+# Chỉnh icon từng TYPE và từng ID trong config/menus/storage-icons.yml.
+# Duyệt kho: /mi storage browse. {type} là loại vật phẩm đang mở.
+storage:
+  title: '&3&lKho vật phẩm • {type}'
+  rows: 6
+
+  filler:
+    material: GRAY_STAINED_GLASS_PANE
+    name: ' '
+
+  held: 4
+
+  previous:
+    slot: 45
+    material: ARROW
+    name: '&e« Trang trước'
+
+  info:
+    slot: 49
+    material: PAPER
+    name: '&6Trang {page}/{pages}'
+
+  next:
+    slot: 53
+    material: ARROW
+    name: '&eTrang sau »'
+
+  back:
+    slot: 47
+    material: BARRIER
+    name: '&cQuay lại'
+
+
+# Trang chọn dụng cụ sau khi chọn thao tác ở /mi socket.
+socket:
+  title: '&2Chọn dụng cụ • {type}'
+  rows: 6
+
+  filler:
+    material: BLACK_STAINED_GLASS_PANE
+    name: ' '
+
+  held: 4
+
+  previous:
+    slot: 45
+    material: ARROW
+    name: '&e« Trang trước'
+
+  info:
+    slot: 49
+    material: PAPER
+    name: '&6Trang {page}/{pages}'
+
+  next:
+    slot: 53
+    material: ARROW
+    name: '&eTrang sau »'
+
+  back:
+    slot: 47
+    material: BARRIER
+    name: '&cQuay lại'

@@ -1,0 +1,161 @@
+# MyItem • Nguyên tố cơ bản
+# Mặc định: chỉ cộng sát thương và giảm sát thương cùng hệ. Xem elements/settings.yml.
+# FIRE cấp 10 = 1 + 10 × 0.4 = 5. Phòng thủ FIRE cấp 5 giảm 10% phần Lửa.
+# Muốn dùng trạng thái, bật enabled và features.statuses rồi chỉnh elements/buildup.yml.
+# Cầm trang bị, thử /mi element attack ICE 10 hoặc /mi element defense ICE 5.
+# base-damage là sát thương gốc, damage-per là phần cộng mỗi cấp. density là số hạt.
+# Muốn tạo hệ mới? Sao chép elements/types/dragon_soul.yml rồi đổi ID.
+
+FIRE:
+  display-name: "§cLửa"
+  particle: "FLAME"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+
+ICE:
+  display-name: "§bBăng Nguyên"
+  particle: "SNOWFLAKE"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+  # extra-effect: "SLOWNESS:2:40"
+
+STONE:
+  display-name: "§8Đá"
+  particle: "BLOCK"
+  material: "STONE"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+
+LIGHTNING:
+  display-name: "§eSấm Sét"
+  particle: "ELECTRIC_SPARK"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+  # extra-effect: "CONFUSE:1:30"
+
+WATER:
+  display-name: "§9Nước"
+  particle: "DRIPPING_WATER"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+  # extra-effect: "SLOWNESS:1:60"
+
+WIND:
+  display-name: "§aGió"
+  particle: "CLOUD"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+  # extra-effect: "KNOCKBACK:1"
+
+EARTH:
+  display-name: "§6Đất"
+  particle: "BLOCK"
+  material: "DIRT"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+
+POISON:
+  display-name: "§2Độc"
+  particle: "HAPPY_VILLAGER"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+  # extra-effect: "POISON:1:80"
+
+DARK:
+  display-name: "§5Bóng Tối"
+  particle: "LARGE_SMOKE"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+  # extra-effect: "BLIND:1:50"
+
+HOLY:
+  display-name: "§fThánh Quang"
+  particle: "ENCHANTMENT_TABLE"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+
+SHADOW:
+  display-name: "§0Bóng Ma"
+  particle: "SOUL"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+  # extra-effect: "WITHER:1:40"
+
+LAVA:
+  display-name: "§4Dung Nham"
+  particle: "LAVA"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+  # extra-effect: "FIRE:60"
+
+FROST:
+  display-name: "§3Sương Lạnh"
+  particle: "SNOW_SHOVEL"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+  # extra-effect: "SLOWNESS:3:30"
+
+THUNDER:
+  display-name: "§3Sét"
+  particle: "CRIT"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+
+NATURE:
+  display-name: "§2Thiên Nhiên"
+  particle: "VILLAGER_PLANT_GROW"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+  # extra-effect: "REGENERATION:1:60"
+
+VOID:
+  display-name: "§4Hư Không"
+  particle: "PORTAL"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+  # extra-effect: "WITHER:2:30"
+
+PLASMA:
+  display-name: "§dHuyết Tương"
+  particle: "DUST"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+
+ARCANE:
+  display-name: "§dHuyền Bí"
+  particle: "WITCH"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+
+BLOOD:
+  display-name: "§4Máu"
+  particle: "DRIP_LAVA"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4
+  # extra-effect: "VAMPIRISM:20"
+
+SPIRIT:
+  display-name: "§fLinh Hồn"
+  particle: "SOUL_FIRE_FLAME"
+  density: 1
+  base-damage: 1.0
+  damage-per: 0.4

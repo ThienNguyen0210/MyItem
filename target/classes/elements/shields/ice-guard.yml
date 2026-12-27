@@ -1,0 +1,15 @@
+# MyItem • Khiên tạm thời
+# Dùng /mi shield ice_guard self để thử. Không có match nên khiên này không tự xuất hiện.
+# duration tính bằng tick. Khiên hấp thụ đòn chính và mất khi hết thời gian hoặc cạn HP.
+
+id: ice_guard
+name: '&bBăng Giáp'
+capacity: 80
+duration: 100
+multipliers:
+  FIRE: 2
+  ICE: 0
+  DEFAULT: 1
+on-break:
+  message: '&b{name} đã vỡ!'
+progress: '&b{name} &f{value}/{max}'

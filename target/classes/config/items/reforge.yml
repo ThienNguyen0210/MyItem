@@ -1,0 +1,6 @@
+# MyItem • Tẩy luyện chỉ số
+# Cầm món tạo từ template có random-stats, dùng /mi reforge để xem phí.
+# Giữ nguyên món đồ và dùng /mi reforge confirm trong 30 giây để xác nhận.
+# cost: 0 là miễn phí. Giá riêng reforge-cost trong template được ưu tiên.
+
+cost: 500

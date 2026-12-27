@@ -1,0 +1,104 @@
+# MyItem • Hồ sơ và bách khoa • /elements
+# /elements mở hồ sơ cá nhân. /elements codex mở danh sách hệ; nhấn một hệ để xem phản ứng.
+# layout là bố cục chung. Đặt khóa trùng tên trong overview, codex hoặc reactions để thay riêng.
+# Hàng có 9 ô, đánh số từ 0. Giữ nguyên biến trong dấu ngoặc nhọn để hiện giá trị thật.
+
+layout:
+  rows: 6
+  held: 4
+
+  filler:
+    material: BLACK_STAINED_GLASS_PANE
+    name: ' '
+
+  previous:
+    slot: 45
+    material: ARROW
+    name: '&e« Trang trước'
+
+  next:
+    slot: 53
+    material: ARROW
+    name: '&eTrang sau »'
+
+  back:
+    slot: 47
+    material: BARRIER
+    name: '&cQuay lại'
+
+  info:
+    slot: 49
+    material: PAPER
+    name: '&6Trang {page}/{pages}'
+
+  # content-slots:
+  #   - 10
+  #   - 11
+  #   - 12
+  #   - 13
+  #   - 14
+  #   - 15
+  #   - 16
+# Trang cá nhân: nhấn một hệ để mở danh sách phản ứng tương ứng.
+overview:
+  title: '&3Hồ sơ nguyên tố'
+
+  codex:
+    material: BOOK
+    name: '&6Bách khoa nguyên tố'
+
+  stats:
+    material: NETHER_STAR
+    name: '&bChỉ số nguyên tố'
+
+  resonance:
+    material: BEACON
+    name: '&eCộng hưởng'
+
+  state:
+    material: SHIELD
+    name: '&dTrạng thái & khiên'
+
+  element-lore:
+    - '&7Cấp tấn công: &f{attack}'
+    - '&7Cấp phòng thủ: &f{defense}'
+    - '&7Điểm cộng hưởng: &f{points}'
+    - '&7Thưởng sát thương: &f{bonus}%'
+    - '&7Kháng từ trang bị: &f{resistance}%'
+    - '&eNhấn để tra cứu phản ứng'
+
+# Trang tra cứu: số liệu lấy từ cấu hình nguyên tố và tích lũy.
+codex:
+  title: '&6Bách khoa nguyên tố'
+
+  element-lore:
+    - '&7Sát thương gốc: &f{base} &7| Mỗi cấp: &f{per}'
+    - '&7Trạng thái: &f{status}'
+    - '&7Đầy tích lũy: &f{full} &7| Ngưỡng: &f{threshold}'
+    - '&eNhấn để xem các phản ứng'
+
+# Mỗi công thức phản ứng được hiển thị bằng một biểu tượng.
+reactions:
+  title: '&6Phản ứng • {type}'
+  material: ENCHANTED_BOOK
+
+  lore:
+    - '&b{aura} {arrow} {trigger}'
+    - '&7Tỷ lệ: {chance}% | Hồi: {cooldown} tick'
+    - '&7Thưởng nguyên tố: {bonus}% | Vật lý: {physical}%'
+    - '&7Trạng thái: {status} | Xóa: {clear}'
+    - '&7Lan: {spread} | Sát thương lan: {splash}%'
+    - '&7Bán kính: {radius} | Mục tiêu: {targets}'
+    - '&7Vùng: {zone} tick | Hút máu: {drain}%'
+  empty: '&7Hệ này chưa có phản ứng.'
+
+# Dành cho quản trị viên. /mi elementdebug target xem mục tiêu đang ngắm.
+debug:
+  # Khoảng cách ngắm tối đa, tính theo khối.
+  range: 24
+
+  # Thời gian tự tắt theo dõi. 600 tick ≈ 30 giây.
+  trace-ticks: 600
+
+  # Số tick tối thiểu giữa hai dòng debug.
+  interval: 10

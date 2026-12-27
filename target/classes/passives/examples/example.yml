@@ -1,0 +1,23 @@
+# MyItem • Ví dụ nội tại: Phản đòn và hồi máu
+# Sao chép riêng tệp này vào passives/. Mỗi tệp chỉ có một ID nội tại.
+# Chạy /mi validate rồi /mi reload. Cầm đồ và dùng /mi passive bind thorn_counter.
+# children là các hành động con, chỉ chạy khi hành động cha thành công.
+
+id: thorn_counter
+display-name: "§a[Phản Đòn]"
+trigger: ON_TAKE_DAMAGE
+chance: 30
+cooldown: 4
+actions:
+  - type: DAMAGE
+    target: VICTIM              # = kẻ vừa đánh actor
+    amount: 12
+    damage-type: NORMAL
+    children:
+      - type: DAMAGE
+        target: SELF
+        amount: -5               # Giá trị âm bị bỏ qua. Hồi máu bằng HEAL ở bên dưới.
+        damage-type: TRUE
+      - type: HEAL
+        target: SELF
+        amount: 5

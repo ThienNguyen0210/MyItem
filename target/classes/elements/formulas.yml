@@ -1,0 +1,40 @@
+# MyItem • Công thức nâng cao
+# Nếu chỉ cần chỉnh cân bằng, hãy dùng settings.yml và buildup.yml trước.
+# Viết công thức trong dấu nháy, giữ nguyên tên biến. Dùng dấu chấm thập phân trong biểu thức.
+# Ví dụ: 100 + %player_level% * 2 cho ra 140 khi PlaceholderAPI trả về cấp 20.
+
+# Biểu thức exp4j; dùng dấu chấm thập phân. Áp dụng sau /mi reload.
+# %player_level% = PlaceholderAPI của người đánh; %target:player_level% = người bị đánh.
+# Ví dụ: 'raw * (1 + bonus_damage / 100) + %player_level% * 0.25'
+# Để trống hoặc bỏ một công thức để dùng công thức Java mặc định.
+cache:
+  # Thời gian dùng lại kết quả của một placeholder. 20 tick ≈ 1 giây, 0 tắt cache số.
+  ttl-ticks: 20
+
+  # Giới hạn tổng số cặp người chơi và placeholder được giữ.
+  max-entries: 4096
+
+  # Số mẫu biểu thức nội tại được lưu để không phải biên dịch lại liên tục.
+  passive-expressions: 256
+  # Giá trị khi không có PAPI, mục tiêu không phải người chơi hoặc kết quả không phải số.
+  fallback: 0
+  # '1,234.50' theo mặc định; đổi sang ',' cho '1.234,50'.
+  decimal-separator: '.'
+
+# Sửa một công thức mỗi lần rồi so sánh bằng /mi elementdebug on.
+formulas:
+  # Hai biểu thức tùy chọn thay công thức giáp cũ. Để trống dùng config/combat/formulas.yml.
+  armor: ''
+  magic-defense: ''
+  # raw đã gồm sát thương chuyển đổi. Trả về sát thương TRƯỚC kháng và chí mạng.
+  damage: 'raw * (1 + bonus_damage / 100)'
+  # Trả về % kháng sau xuyên. Số âm = yếu, xuyên không làm tăng điểm yếu.
+  resistance: 'resistance - min(max(0, resistance), penetration)'
+  # Hệ số nhân khi chí mạng nguyên tố.
+  critical: 'base_crit + crit_damage / 100'
+  # Chỉ nhân phần thưởng phản ứng. Không nhân thêm vào damage cơ bản.
+  mastery: '1 + mastery_bonus * mastery / (mastery + half_point)'
+  reaction: 'damage * mastery_factor * (1 + reaction_damage / 100) * (1 - reaction_resistance / 100)'
+  buildup: '(per_hit + per_level * level) * (1 + buildup_power / 100) * (1 - buildup_resistance / 100)'
+  # Hệ số thời gian, không phải số tick.
+  duration: '(1 + status_duration / 100) * (1 - status_resistance / 100)'

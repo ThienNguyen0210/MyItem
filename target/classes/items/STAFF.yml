@@ -1,0 +1,219 @@
+# MyItem • Trượng • cộng sức mạnh phép khi cầm • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse STAFF | /mi get STAFF ACOLYTE
+# slot_<chỉ số>: mainhand giới hạn ở tay chính. Sửa stats rồi /mi storage reload.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give STAFF ACOLYTE Steve 1 để cấp.
+
+ACOLYTE:
+  material: STICK
+  name: '&7&lGậy Học &f&lViệc'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'PHÁP TRƯỢNG'
+    subtitle: 'GẬY HỌC VIỆC'
+    seal: 'Gậy Học Việc'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oBa vạch khắc cho ba bài học đầu'
+    - '&8&otiên.'
+    - '&8&oBài thứ tư phải tự tìm lấy.'
+
+  auto-lore: true
+  stats:
+    magic_damage: 3
+    slot_magic_damage: mainhand
+    elemental_mastery: 3
+    slot_elemental_mastery: mainhand
+
+CINDER_WAND:
+  material: BLAZE_ROD
+  name: '&c&lĐũa Than &f&lHồng'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'PHÁP TRƯỢNG'
+    subtitle: 'ĐŨA THAN HỒNG'
+    seal: 'Đũa Than Hồng'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oĐầu gậy nóng như viên than mới'
+    - '&8&onhóm.'
+    - '&8&oLửa nhỏ đủ sưởi cả đêm dài.'
+
+  element:
+    fire: 2
+
+  auto-lore: true
+  stats:
+    magic_damage: 6
+    slot_magic_damage: mainhand
+    elemental_damage: 4
+    slot_elemental_damage: mainhand
+
+TIDE_CALLER:
+  material: AMETHYST_SHARD
+  name: '&3&lTrượng Gọi &f&lTriều'
+  lore-format: storage_rpg
+  card:
+    accent: '&3'
+    title: 'PHÁP TRƯỢNG'
+    subtitle: 'TRƯỢNG GỌI TRIỀU'
+    seal: 'Trượng Gọi Triều'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oTiếng sóng vọng lại sau mỗi bước'
+    - '&8&ođi.'
+    - '&8&oVỏ sò im tiếng khi triều rút.'
+
+  element:
+    water: 3
+
+  auto-lore: true
+  stats:
+    magic_damage: 9
+    slot_magic_damage: mainhand
+    elemental_mastery: 12
+    slot_elemental_mastery: mainhand
+    health_regen: 0.5
+    slot_health_regen: mainhand
+
+QUARTZ_BRANCH:
+  material: AMETHYST_SHARD
+  name: '&7&lNhánh Thạch &f&lAnh'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'PHÁP TRƯỢNG'
+    subtitle: 'NHÁNH THẠCH ANH'
+    seal: 'Nhánh Thạch Anh'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oCành pha lê mọc từ vách hang'
+    - '&8&otrắng.'
+    - '&8&oÁnh đèn tách thành bảy dải màu.'
+
+  element:
+    stone: 3
+
+  auto-lore: true
+  stats:
+    magic_damage: 10
+    slot_magic_damage: mainhand
+    magic_defense: 4
+    slot_magic_defense: mainhand
+    elemental_damage: 5
+    slot_elemental_damage: mainhand
+
+BLIZZARD:
+  material: BLAZE_ROD
+  name: '&b&lTrượng Bão &f&lTuyết'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'PHÁP TRƯỢNG'
+    subtitle: 'TRƯỢNG BÃO TUYẾT'
+    seal: 'Trượng Bão Tuyết'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oChạm vào găng tay cũng để lại hoa'
+    - '&8&otuyết.'
+    - '&8&oTuyết đầu mùa chưa bao giờ tan.'
+
+  element:
+    ice: 4
+
+  auto-lore: true
+  stats:
+    magic_damage: 13
+    slot_magic_damage: mainhand
+    buildup_power: 14
+    slot_buildup_power: mainhand
+    cooldown_reduction: 4
+    slot_cooldown_reduction: mainhand
+
+TEMPEST:
+  material: BLAZE_ROD
+  name: '&a&lTrượng Cuồng &f&lPhong'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'PHÁP TRƯỢNG'
+    subtitle: 'TRƯỢNG CUỒNG PHONG'
+    seal: 'Trượng Cuồng Phong'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oMảnh vải trên ngọn trượng luôn'
+    - '&8&ochỉ về biển.'
+    - '&8&oGió mang tên chủ cũ đi rất xa.'
+
+  element:
+    wind: 4
+
+  auto-lore: true
+  stats:
+    magic_damage: 14
+    slot_magic_damage: mainhand
+    reaction_damage: 12
+    slot_reaction_damage: mainhand
+    movement_speed: 4
+    slot_movement_speed: mainhand
+
+ECLIPSE:
+  material: END_ROD
+  name: '&5&lNhật &f&lThực'
+  lore-format: storage_rpg
+  card:
+    accent: '&5'
+    title: 'PHÁP TRƯỢNG'
+    subtitle: 'NHẬT THỰC'
+    seal: 'Nhật Thực'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oQuầng sáng đen che khuất viên'
+    - '&8&ongọc giữa trượng.'
+    - '&8&oMặt trời lặn hai lần trên ngọn'
+    - '&8&onúi.'
+
+  element:
+    dark: 5
+
+  auto-lore: true
+  stats:
+    magic_damage: 19
+    slot_magic_damage: mainhand
+    cooldown_reduction: 8
+    slot_cooldown_reduction: mainhand
+    elemental_mastery: 25
+    slot_elemental_mastery: mainhand
+
+ASTRAL_GATE:
+  material: BREEZE_ROD
+  name: '&5&lCổng Tinh &f&lTú'
+  lore-format: storage_rpg
+  card:
+    accent: '&5'
+    title: 'TINH TRƯỢNG'
+    subtitle: 'THIÊN MÔN'
+    seal: 'Tinh Môn'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oCác vòng đồng đánh dấu đường về'
+    - '&8&ogiữa hư không.'
+    - '&8&oBước qua rồi, xin đừng ngoảnh'
+    - '&8&olại.'
+
+  element:
+    void: 6
+
+  auto-lore: true
+  stats:
+    magic_damage: 24
+    slot_magic_damage: mainhand
+    elemental_mastery: 35
+    slot_elemental_mastery: mainhand
+    elemental_damage: 15
+    slot_elemental_damage: mainhand
+    reaction_damage: 12
+    slot_reaction_damage: mainhand

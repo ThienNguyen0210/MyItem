@@ -1,0 +1,144 @@
+# MyItem • Giao diện chế tạo • /myitem craft và /mi craft <id>
+# File này chỉ đổi cách hiển thị. Thành phẩm và số nguyên liệu cần dùng ở config/items/journey.yml → recipes.
+# Chỉnh xong: /mi validate → /mi reload. Ô tính từ 0, mỗi hàng 9 ô, không đặt trùng.
+# Ví dụ 5 hàng: 0–8, 9–17, 18–26, 27–35, 36–44.
+# Mỗi biểu tượng hỗ trợ material, custom-model-data, name và lore (danh sách dòng).
+# {page}/{pages}: trang hiện tại/tổng trang. {count}: tổng công thức. {ready}: số công thức đủ nguyên liệu.
+# {id}, {name}, {output}: mã, tên và đích công thức. {status}: đủ/thiếu nguyên liệu.
+# {ingredients} phải ở riêng một dòng để hiện toàn bộ nguyên liệu.
+
+# 1. Danh sách công thức. Số ô trong slots quyết định số công thức trên mỗi trang.
+book:
+  title: '&8Lò Rồng &6┃ &8Chế tạo &7{page}/{pages}'
+  rows: 5
+  slots: [11, 12, 13, 14, 15, 21, 22, 23]
+  filler:
+    enabled: true
+    material: BLACK_STAINED_GLASS_PANE
+    name: ' '
+  # Thêm hoặc xóa nhóm trang trí tùy ý. Mỗi nhóm có thể chiếm nhiều ô.
+  decorations:
+    border:
+      slots: [0, 8, 36, 44]
+      material: ORANGE_STAINED_GLASS_PANE
+      name: ' '
+    guide:
+      slots: [4]
+      material: CRAFTING_TABLE
+      name: '&6&lSỔ CÔNG THỨC'
+      lore:
+        - '&7Đủ nguyên liệu: &a{ready}&7/{count} công thức'
+        - '&7Chọn thành phẩm để xem và xác nhận.'
+  previous:
+    slot: 38
+    material: ARROW
+    name: '&e← Trang trước'
+  next:
+    slot: 42
+    material: ARROW
+    name: '&eTrang sau →'
+  close:
+    slot: 40
+    material: BARRIER
+    name: '&cĐóng'
+
+# 2. Mẫu chung cho mọi công thức, kể cả ID mới tạo.
+recipe:
+  material: WRITABLE_BOOK
+  name: '&6✦ &f{name}'
+  lore:
+    - '&8Mã: {id}'
+    - ''
+    - '&6┃ &fNguyên liệu'
+    - '{ingredients}'
+    - ''
+    - '{status}'
+    - '&eNhấn để xem chi tiết'
+
+# Thứ tự các ID trong entries tương ứng với thứ tự ô ở book.slots.
+# ID chưa khai báo tự xếp sau. Bỏ một trường để kế thừa recipe, lore: [] để ẩn mô tả.
+# Không dùng tên hiển thị hoặc vật liệu của icon để xác định thành phẩm.
+entries:
+  blade:
+    material: DIAMOND_SWORD
+    # custom-model-data: 1001
+    # name: '&6⚔ &f{name}'
+    # lore:
+    #   - '&7Công thức: &f{id}'
+    #   - '{ingredients}'
+    #   - '{status}'
+
+  helm:
+    material: DIAMOND_HELMET
+
+  chest:
+    material: DIAMOND_CHESTPLATE
+
+  legs:
+    material: DIAMOND_LEGGINGS
+
+  boots:
+    material: DIAMOND_BOOTS
+
+  stone:
+    material: EMERALD
+
+  drill:
+    material: IRON_PICKAXE
+
+  ruby:
+    material: REDSTONE
+
+# 3. Dòng nguyên liệu. {have}: đang có, {need}: cần, {missing}: còn thiếu.
+# {key}: mã template, {ingredient}: tên bên dưới hoặc mã nếu chưa đặt tên.
+ingredients:
+  enough: '&a  ✔ {ingredient} &8• &a{have}/{need}'
+  short: '&c  ✘ {ingredient} &8• &c{have}/{need} &7(thiếu {missing})'
+  ready: '&a✔ Đủ nguyên liệu'
+  missing: '&c✘ Chưa đủ nguyên liệu'
+  names:
+    journey/scrap: 'Mảnh di vật'
+    journey/core: 'Tinh hạch hầm ngục'
+    journey/heart: 'Tâm hỏa cổ đại'
+
+# 4. Màn hình xác nhận riêng cho chế tạo. Nút quay lại trở về đúng trang công thức.
+# result kế thừa material và custom-model-data của icon công thức nếu không khai báo.
+# Có thể chỉnh riêng từng món qua entries.<id>.result.name, .material, .lore, .custom-model-data.
+confirm:
+  title: '&8Chế tạo &6┃ &8{name}'
+  rows: 3
+  filler:
+    enabled: true
+    material: BLACK_STAINED_GLASS_PANE
+    name: ' '
+  decorations:
+    border:
+      slots: [0, 8, 18, 26]
+      material: ORANGE_STAINED_GLASS_PANE
+      name: ' '
+  result:
+    slot: 13
+    name: '&6✦ &f{name} &7×1'
+    lore:
+      - '&8{output}'
+      - ''
+      - '&6┃ &fNguyên liệu sẽ dùng'
+      - '{ingredients}'
+      - ''
+      - '{status}'
+  accept:
+    slot: 15
+    material: LIME_DYE
+    name: '&aXác nhận chế tạo'
+    lore:
+      - '&7Nhận &f{name} &7×1'
+      - '{ingredients}'
+      - '{status}'
+  cancel:
+    slot: 11
+    material: RED_DYE
+    name: '&cHủy và đóng'
+  back:
+    slot: 22
+    material: ARROW
+    name: '&e← Quay lại trang {page}'

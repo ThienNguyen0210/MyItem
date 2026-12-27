@@ -1,0 +1,15 @@
+# MyItem • Hồ sơ nguyên tố • wither
+# match.entities dùng tên loại quái. Dùng /mi elementdebug target khi nhắm vào quái để kiểm tra.
+# Chỉ khai báo kháng không làm quái gây sát thương nguyên tố. Muốn thêm đòn nguyên tố, xem fire-dragon.yml.
+
+# Mẫu tự áp lên quái đã tắt. Đổi thành true để dùng kháng/điểm yếu của hồ sơ này.
+# Muốn quái có đòn nguyên tố, xem thêm features.mob-attacks ở elements/settings.yml.
+enabled: false
+id: wither
+match:
+  entities:
+    - WITHER
+# damage-taken: dương = nhận thêm, âm = nhận ít. -100 = miễn nhiễm.
+damage-taken:
+  FIRE: -50
+  ICE: -30

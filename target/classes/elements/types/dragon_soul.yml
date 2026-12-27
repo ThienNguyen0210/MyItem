@@ -1,0 +1,66 @@
+# MyItem • Tạo hệ mới từ mẫu Long Hồn
+# Sao chép file, đổi id và name. ID viết hoa, không dấu, không dùng tiền tố DEF_.
+# Sau /mi validate và /mi reload, thử /mi element attack DRAGON_SOUL 10 trên món đang cầm.
+# Đặt enabled: false để bỏ loại này. Mỗi ID chỉ nên có một file trong types/.
+
+id: DRAGON_SOUL
+enabled: true
+name: '&5Long Hồn'
+symbol: '✦'
+color: '#AA55FF'
+
+# Biểu tượng trong menu. Bỏ custom-model-data nếu không dùng resource pack.
+icon:
+  material: DRAGON_BREATH
+  custom-model-data: 1005
+
+# Dùng dấu chấm cho số thập phân. level là cấp nguyên tố được tính cho đòn đánh.
+attack:
+  base-damage: 5
+  damage-per-level: 3
+  max-level: 100
+  formula: 'base_damage + level * damage_per_level'
+
+  # chance: 10 là 10%. multiplier: 1.5 nghĩa là sát thương nhân 1,5 khi chí mạng.
+  # Chí mạng riêng cần chế độ nâng cao trong elements/settings.yml.
+  critical:
+    enabled: false
+    chance: 10
+    multiplier: 1.5
+
+# resistance-per-level là điểm kháng mỗi cấp, max-resistance là trần kháng.
+defense:
+  resistance-per-level: 2
+  max-resistance: 80
+
+# ID phải tồn tại trong elements/statuses.yml. duration tính bằng tick.
+status:
+  id: CURSED
+  chance: 25
+  duration: 60
+
+# Đầy điểm sẽ kích hoạt full. Các giá trị không khai báo lấy từ buildup.yml.
+buildup:
+  threshold: 100
+  per-hit: 20
+  full: SILENCED
+  decay-per-second: 8
+
+# Màu hạt DUST viết trong dấu nháy để dấu # không bị coi là chú thích.
+visual:
+  particle: DUST
+  color: '#AA55FF'
+  amount: 4
+  sound: ENTITY_ENDER_DRAGON_FLAP
+  volume: 0.3
+  pitch: 1.4
+
+# Giữ {value} để chèn cấp nguyên tố trên trang bị.
+lore:
+  attack: '&5✦ Long Hồn: &d+{value}'
+  defense: '&5✦ Kháng Long Hồn: &d+{value}'
+
+# Giữ {damage} để chèn sát thương của đòn thường hoặc chí mạng.
+damage-display:
+  format: '&5✦ &d{damage}'
+  critical-format: '&d&l✦ {damage} ✦'

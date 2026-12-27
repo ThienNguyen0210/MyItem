@@ -1,0 +1,181 @@
+# MyItem • Dây Chuyền • phụ kiện • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse NECKLACE | /mi get NECKLACE NECKLACE_COPPER
+# Đặt vào ô day-chuyen trong /rpginv. jewelry_type phải khớp config/items/jewelry.yml.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give NECKLACE NECKLACE_COPPER Steve 1 để cấp.
+
+NECKLACE_COPPER:
+  material: FLINT
+  name: '&7&lDây Chuyền Dây &f&lĐồng'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'DÂY CHUYỀN'
+    subtitle: 'DÂY CHUYỀN DÂY ĐỒNG'
+    seal: 'Dây Chuyền Dây Đồng'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oKhắc dấu của phường thợ thủ công.'
+    - '&8&oMặt dây nằm sát nhịp tim người'
+    - '&8&ođeo.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    exp_bonus: 3
+    jewelry_type: 'day-chuyen'
+
+NECKLACE_SWALLOW:
+  material: FEATHER
+  name: '&a&lDây Chuyền Chim &f&lÉn'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'DÂY CHUYỀN'
+    subtitle: 'DÂY CHUYỀN CHIM ÉN'
+    seal: 'Dây Chuyền Chim Én'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oLời chúc bình an của người lữ'
+    - '&8&okhách.'
+    - '&8&oMặt dây nằm sát nhịp tim người'
+    - '&8&ođeo.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    movement_speed: 2
+    jewelry_type: 'day-chuyen'
+
+NECKLACE_LAPIS:
+  material: LAPIS_LAZULI
+  name: '&b&lDây Chuyền Đá &f&lLam'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'DÂY CHUYỀN'
+    subtitle: 'DÂY CHUYỀN ĐÁ LAM'
+    seal: 'Dây Chuyền Đá Lam'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oSắc lam của vách hang sau mưa.'
+    - '&8&oMặt dây nằm sát nhịp tim người'
+    - '&8&ođeo.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    magic_damage: 3
+    jewelry_type: 'day-chuyen'
+
+NECKLACE_JADE:
+  material: EMERALD
+  name: '&b&lDây Chuyền Ngọc &f&lLục'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'DÂY CHUYỀN'
+    subtitle: 'DÂY CHUYỀN NGỌC LỤC'
+    seal: 'Dây Chuyền Ngọc Lục'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oViên ngọc mát lạnh quanh năm.'
+    - '&8&oMặt dây nằm sát nhịp tim người'
+    - '&8&ođeo.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    health_regen: 0.5
+    jewelry_type: 'day-chuyen'
+
+NECKLACE_LOTUS:
+  material: MAGMA_CREAM
+  name: '&d&lDây Chuyền Hồng &f&lLiên'
+  lore-format: storage_rpg
+  card:
+    accent: '&d'
+    title: 'DÂY CHUYỀN'
+    subtitle: 'DÂY CHUYỀN HỒNG LIÊN'
+    seal: 'Dây Chuyền Hồng Liên'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oMột cánh sen đỏ nằm trong hổ'
+    - '&8&ophách.'
+    - '&8&oMặt dây nằm sát nhịp tim người'
+    - '&8&ođeo.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    buildup_power: 8
+    jewelry_type: 'day-chuyen'
+
+NECKLACE_OCEAN:
+  material: HEART_OF_THE_SEA
+  name: '&d&lDây Chuyền Biển &f&lNgọc'
+  lore-format: storage_rpg
+  card:
+    accent: '&d'
+    title: 'DÂY CHUYỀN'
+    subtitle: 'DÂY CHUYỀN BIỂN NGỌC'
+    seal: 'Dây Chuyền Biển Ngọc'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oKỷ vật của người vượt biển.'
+    - '&8&oMặt dây nằm sát nhịp tim người'
+    - '&8&ođeo.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    elemental_mastery: 14
+    magic_defense: 3
+    jewelry_type: 'day-chuyen'
+
+NECKLACE_NIGHT:
+  material: ENDER_PEARL
+  name: '&c&lDây Chuyền Đêm &f&lSâu'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'DÂY CHUYỀN'
+    subtitle: 'DÂY CHUYỀN ĐÊM SÂU'
+    seal: 'Dây Chuyền Đêm Sâu'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oChạm vào sẽ nghe tiếng vọng rất'
+    - '&8&oxa.'
+    - '&8&oMặt dây nằm sát nhịp tim người'
+    - '&8&ođeo.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    reaction_damage: 10
+    cooldown_reduction: 4
+    jewelry_type: 'day-chuyen'
+
+NECKLACE_POLARIS:
+  material: NETHER_STAR
+  name: '&6&lDây Chuyền Sao &f&lBắc'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'DÂY CHUYỀN'
+    subtitle: 'DÂY CHUYỀN SAO BẮC'
+    seal: 'Dây Chuyền Sao Bắc'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oĐường chỉ bạc luôn hướng về'
+    - '&8&ophương bắc.'
+    - '&8&oMặt dây nằm sát nhịp tim người'
+    - '&8&ođeo.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    elemental_damage: 8
+    elemental_mastery: 20
+    jewelry_type: 'day-chuyen'

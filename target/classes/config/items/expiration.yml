@@ -1,0 +1,7 @@
+# MyItem • Hạn sử dụng
+# Ví dụ: /mi expire 1d 2h 30m đặt thời hạn một ngày, hai giờ và 30 phút.
+# scan-interval-seconds là khoảng cách giữa các lần quét, không phải tuổi thọ món đồ.
+
+# Đơn vị lệnh: mo = tháng 30 ngày, d = ngày, h = giờ, m = phút, s = giây.
+# Ví dụ: /mi expire 10m cho vật phẩm có hạn 10 phút.
+scan-interval-seconds: 60

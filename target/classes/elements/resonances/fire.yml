@@ -1,0 +1,61 @@
+# MyItem • Cộng hưởng Hỏa theo mốc
+# Điểm đến từ cấp tấn công, cấp phòng thủ và elements.points trên đồ. Xem tổng bằng /elements.
+# Các mốc cộng dồn: 55 điểm đạt cả mốc 10, 25 và 50. Tắt riêng bằng enabled: false dưới tên mốc.
+
+id: fire
+name: '&6Cộng hưởng Hỏa'
+# Các mốc cộng dồn. Có thể yêu cầu nhiều hệ cùng lúc.
+tiers:
+  # 10 điểm: tăng sát thương riêng của hệ Hỏa.
+  spark:
+    requirements:
+      FIRE: 10
+    bonuses:
+      damage:
+        FIRE: 5
+
+  # 25 điểm: nhận thêm kháng Hỏa.
+  ward:
+    requirements:
+      FIRE: 25
+    bonuses:
+      resistance:
+        FIRE: 10
+
+  # 50 điểm: có cơ hội tạo sát thương lan. cooldown tính bằng tick.
+  eruption:
+    requirements:
+      FIRE: 50
+    bonuses:
+      on-hit:
+        element: FIRE
+        chance: 15
+        cooldown: 40
+        radius: 3
+        targets: 4
+        splash: 0.6
+        particle: EXPLOSION
+
+  # 75 điểm: lan BURNING sang mục tiêu gần đó.
+  spread:
+    requirements:
+      FIRE: 75
+    bonuses:
+      on-hit:
+        element: FIRE
+        chance: 100
+        cooldown: 20
+        radius: 4
+        targets: 3
+        spread: BURNING
+        particle: FLAME
+
+  # 100 điểm: ID trong passives phải trùng id của tệp nội tại.
+  deity:
+    requirements:
+      FIRE: 100
+    bonuses:
+      stats:
+        elemental_mastery: 100
+      passives:
+        - fire_deity

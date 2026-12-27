@@ -1,0 +1,85 @@
+# MyItem • /mi forge • menu hành trình và xác nhận giao dịch
+# Ô bắt đầu từ 0. Các nút ẩn nếu người chơi thiếu quyền tương ứng.
+title: '&3Lò Rồng • Hành trình trang bị'
+# Danh sách công thức và xác nhận /mi craft nằm trong config/menus/craft.yml.
+rows: 4
+filler:
+  enabled: true
+  material: BLACK_STAINED_GLASS_PANE
+  name: ' '
+buttons:
+  hunt:
+    slot: 4
+    material: COMPASS
+    name: '&eSăn quái và tiến độ bộ'
+    lore:
+      - '&7Xem các bảng săn đã được máy chủ bật.'
+      - '&7Nhấn để xem thưởng và tiến độ bảo hiểm.'
+  roll:
+    slot: 10
+    material: ENDER_EYE
+    name: '&eGiám định'
+  compare:
+    slot: 11
+    material: SPYGLASS
+    name: '&eSo sánh trang bị'
+    lore:
+      - '&7Đồ mới ở tay chính. Giáp so với ô đang mặc.'
+      - '&7Vũ khí cũ để tay phụ hoặc /mi compare 2.'
+  salvage:
+    slot: 12
+    material: GRINDSTONE
+    name: '&ePhân rã'
+    lore:
+      - '&cPhá hủy món sau khi xác nhận.'
+      - '&7Tháo ngọc trước để bảo toàn ngọc.'
+  craft:
+    slot: 13
+    material: CRAFTING_TABLE
+    name: '&eChế tạo'
+    lore:
+      - '&7Đổi mảnh lấy trang bị, đá, khoan và ruby.'
+  upgrade:
+    slot: 14
+    material: ANVIL
+    name: '&eCường hóa'
+  socket:
+    slot: 15
+    material: EMERALD
+    name: '&eKhảm ngọc'
+  reforge:
+    slot: 16
+    material: SMITHING_TABLE
+    name: '&eTẩy luyện'
+  ascend:
+    slot: 22
+    material: NETHER_STAR
+    name: '&eNâng phẩm chất'
+    lore:
+      - '&7Cầm trang bị Lò Rồng đã giám định.'
+      - '&7Kiểm tra giá và bậc tiếp theo trước khi nâng.'
+
+# Xác nhận phân rã và nâng phẩm chất. {details} phải ở một dòng riêng.
+transaction:
+  title: '&3Lò Rồng • Kiểm tra trước khi xác nhận'
+  rows: 3
+  held: 4
+  filler:
+    material: BLACK_STAINED_GLASS_PANE
+    name: ' '
+  info:
+    slot: 13
+    material: BOOK
+    name: '&eChi tiết'
+    lore:
+      - '{details}'
+  confirm:
+    slot: 15
+    material: LIME_DYE
+    name: '&aXác nhận'
+    lore:
+      - '&7Kiểm tra nguyên liệu và trang bị trước khi nhấn.'
+  cancel:
+    slot: 11
+    material: RED_DYE
+    name: '&cHủy'

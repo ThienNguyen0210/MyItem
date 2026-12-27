@@ -1,5 +1,15 @@
 # MyItem — Nhật ký thay đổi
 
+## 2026-12-27 — Đồng bộ thư mục MyItem lên GitHub
+
+- Bổ sung `media/` và các sản phẩm build hiện có trong `target/` (gồm `target/release/`) vào nhánh `main`. Git mặc định bỏ qua `target/` theo `.gitignore`. Giữ tệp phiên làm việc cá nhân `.idea/workspace.xml` trên máy.
+- Đối chiếu danh sách file với Git trước khi commit. Thao tác này không yêu cầu thay đổi lệnh, quyền hoặc YAML. Các JAR là bản có sẵn trong thư mục, chưa thử chạy trên máy chủ ở bước đồng bộ này.
+
+## 2026-12-27 — Trailer tiếng Việt • MyItem 5.0
+
+- Đang dựng video tổng hợp từ phiên làm việc, các mục cũ trong update.md và docs/. Dùng myitem.png làm nền.
+- Kiểm tra: đang chờ xuất video 5.0.
+
 ## 2026-12-27 — MyItem 4.3 • Tổng hợp bản cập nhật trên nhánh main
 
 - Gom các thay đổi hiện có của dự án, gồm hệ thống RPG, 20 ability mới và giao diện 160 mẫu Storage. Hướng dẫn nâng cấp JAR và YAML nằm ở các mục bên dưới. Thao tác Git không yêu cầu thêm lệnh, quyền hay cấu hình trong game.

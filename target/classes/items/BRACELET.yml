@@ -1,0 +1,180 @@
+# MyItem • Vòng Tay • phụ kiện • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse BRACELET | /mi get BRACELET BRACELET_COPPER
+# Đặt vào ô vong-tay trong /rpginv. jewelry_type phải khớp config/items/jewelry.yml.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give BRACELET BRACELET_COPPER Steve 1 để cấp.
+
+BRACELET_COPPER:
+  material: STRING
+  name: '&7&lVòng Tay Dây &f&lĐồng'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'VÒNG TAY'
+    subtitle: 'VÒNG TAY DÂY ĐỒNG'
+    seal: 'Vòng Tay Dây Đồng'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oKhắc dấu của phường thợ thủ công.'
+    - '&8&oChiếc khóa nhỏ vừa một vòng cổ'
+    - '&8&otay.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    block_rate: 1
+    jewelry_type: 'vong-tay'
+
+BRACELET_SWALLOW:
+  material: LEATHER
+  name: '&a&lVòng Tay Chim &f&lÉn'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'VÒNG TAY'
+    subtitle: 'VÒNG TAY CHIM ÉN'
+    seal: 'Vòng Tay Chim Én'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oLời chúc bình an của người lữ'
+    - '&8&okhách.'
+    - '&8&oChiếc khóa nhỏ vừa một vòng cổ'
+    - '&8&otay.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    pve_damage: 3
+    jewelry_type: 'vong-tay'
+
+BRACELET_LAPIS:
+  material: BRICK
+  name: '&b&lVòng Tay Đá &f&lLam'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'VÒNG TAY'
+    subtitle: 'VÒNG TAY ĐÁ LAM'
+    seal: 'Vòng Tay Đá Lam'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oSắc lam của vách hang sau mưa.'
+    - '&8&oChiếc khóa nhỏ vừa một vòng cổ'
+    - '&8&otay.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    thorns: 4
+    jewelry_type: 'vong-tay'
+
+BRACELET_JADE:
+  material: NAUTILUS_SHELL
+  name: '&b&lVòng Tay Ngọc &f&lLục'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'VÒNG TAY'
+    subtitle: 'VÒNG TAY NGỌC LỤC'
+    seal: 'Vòng Tay Ngọc Lục'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oViên ngọc mát lạnh quanh năm.'
+    - '&8&oChiếc khóa nhỏ vừa một vòng cổ'
+    - '&8&otay.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    magic_defense: 4
+    jewelry_type: 'vong-tay'
+
+BRACELET_LOTUS:
+  material: BLAZE_POWDER
+  name: '&d&lVòng Tay Hồng &f&lLiên'
+  lore-format: storage_rpg
+  card:
+    accent: '&d'
+    title: 'VÒNG TAY'
+    subtitle: 'VÒNG TAY HỒNG LIÊN'
+    seal: 'Vòng Tay Hồng Liên'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oMột cánh sen đỏ nằm trong hổ'
+    - '&8&ophách.'
+    - '&8&oChiếc khóa nhỏ vừa một vòng cổ'
+    - '&8&otay.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    deep_wound: 5
+    jewelry_type: 'vong-tay'
+
+BRACELET_OCEAN:
+  material: PRISMARINE_SHARD
+  name: '&d&lVòng Tay Biển &f&lNgọc'
+  lore-format: storage_rpg
+  card:
+    accent: '&d'
+    title: 'VÒNG TAY'
+    subtitle: 'VÒNG TAY BIỂN NGỌC'
+    seal: 'Vòng Tay Biển Ngọc'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oKỷ vật của người vượt biển.'
+    - '&8&oChiếc khóa nhỏ vừa một vòng cổ'
+    - '&8&otay.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    dodge_rate: 4
+    jewelry_type: 'vong-tay'
+
+BRACELET_NIGHT:
+  material: OBSIDIAN
+  name: '&c&lVòng Tay Đêm &f&lSâu'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'VÒNG TAY'
+    subtitle: 'VÒNG TAY ĐÊM SÂU'
+    seal: 'Vòng Tay Đêm Sâu'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oChạm vào sẽ nghe tiếng vọng rất'
+    - '&8&oxa.'
+    - '&8&oChiếc khóa nhỏ vừa một vòng cổ'
+    - '&8&otay.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    damage_reduction: 1
+    critical_damage_reduction: 6
+    jewelry_type: 'vong-tay'
+
+BRACELET_POLARIS:
+  material: NETHERITE_SCRAP
+  name: '&6&lVòng Tay Sao &f&lBắc'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'VÒNG TAY'
+    subtitle: 'VÒNG TAY SAO BẮC'
+    seal: 'Vòng Tay Sao Bắc'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oĐường chỉ bạc luôn hướng về'
+    - '&8&ophương bắc.'
+    - '&8&oChiếc khóa nhỏ vừa một vòng cổ'
+    - '&8&otay.'
+    - '&8Trang sức • /rpginv'
+
+  auto-lore: true
+  stats:
+    block_rate: 5
+    status_resistance: 8
+    jewelry_type: 'vong-tay'

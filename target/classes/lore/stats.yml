@@ -1,0 +1,82 @@
+# MyItem • Định dạng dòng chỉ số
+# /mi stats damage ?? và /mi roll dùng cùng mẫu. Chỉ giá trị đổi từ ?? thành 10–99.
+# Ví dụ: damage: '&fDamage: &e{value}' → Damage: ?? → Damage: 43.
+# /mi stats damage 50-55: đổi dấu -> ở config.yml → stat-ranges.format.
+# Ví dụ: /mi stats damage 20 và /mi stats damage 10% tạo chỉ số thường và chỉ số phần trăm.
+# Khóa có tiền tố pct_ áp dụng cho dạng %. Giữ nguyên biến {value:0} khi chỉ đổi màu.
+
+# PHẨM CHẤT • Hai cách hiển thị trên cùng một dòng, chọn riêng cho từng chỉ số:
+# damage: '&fSát thương: &a+{value} &6+{tiers}' → Sát thương: +100 +14
+# damage: '&fSát thương: &a+{value}'           → Sát thương: +114
+# Ví dụ trên dùng epic: 10% của 100 và 4 điểm cố định. {tiers} là SỐ ĐIỂM tăng, không phải tên.
+# {value:0} giống {value}, còn {value:24} căn cột. Đặt dấu + và màu theo ý bạn.
+# Nếu không có thưởng, plugin tự ẩn cả cụm +{tiers} hoặc (+{tiers}); ?? vẫn giữ kín.
+# Với chỉ số %, ví dụ '+{value}% (+{tiers}%)'. Dòng pct_ là hệ số riêng, không nhân thêm.
+# Sát thương dạng khoảng dùng stat-ranges.damage-line ở config.yml, cũng nhận {tiers}.
+
+# =====================================================================
+# SYSTEM CONFIG - STATS LORE FORMAT
+# =====================================================================
+# với 0 là khoảng cách từ value tới tên stats
+# --- Chỉ số cơ bản ---
+damage: "&e⚔ &fSát Thương &#C1E1C1+{value:0} &6+{tiers}"
+pct_damage: "&e⚔ &fSát Thương &#7FFFD4+{value:0}%"
+health: "&e❤ &fMáu Tối Đa &#C1E1C1+{value:0} &6+{tiers}"
+pct_health: "&e❤ &fMáu Tối Đa &#7FFFD4+{value:0}%"
+armor: "&e🛡 &fGiáp Vật Lý &#C1E1C1+{value:0} &6+{tiers}"
+pct_armor: "&e🛡 &fGiáp Vật Lý &#7FFFD4+{value:0}%"
+
+# --- Chỉ số tấn công ---
+pve_damage: "&e🗡 &fSát Thương PvE &#C1E1C1+{value:0}%"
+pvp_damage: "&e⚔ &fSát Thương PvP &#C1E1C1+{value:0}%"
+critical_chance: "&e💥 &fTỷ Lệ Chí Mạng &#C1E1C1+{value:0}% &6+{tiers}%"
+critical_damage: "&e🔥 &fSát Thương Chí Mạng &#C1E1C1+{value:0}% &6+{tiers}%"
+true_damage: "&e⚡ &fSát Thương Chuẩn &#C1E1C1+{value:0}"
+pct_true_damage: "&e⚡ &fSát Thương Chuẩn &#7FFFD4+{value:0}%"
+attack_speed: "&e⚡ &fTốc Độ Tấn Công &#C1E1C1+{value:0}%"
+all_damage: "&e🌟 &fSát Thương Toàn Phần &#C1E1C1+{value:0}% &6+{tiers}%"
+bow_damage: "&e🏹 &fSát Thương Cung Tên &#C1E1C1+{value:0}"
+pct_bow_damage: "&e🏹 &fSát Thương Cung Tên &#7FFFD4+{value:0}%"
+magic_damage: "&e🔮 &fSức Mạnh Phép Thuật &#C1E1C1+{value:0}"
+pct_magic_damage: "&e🔮 &fSức Mạnh Phép Thuật &#7FFFD4+{value:0}%"
+death_damage: "&e☠ &fSát Thương Tử Thần &#C1E1C1+{value:0}%"
+accuracy: "&e🎯 &fĐộ Chính Xác &#C1E1C1+{value:0}%"
+
+# --- Chỉ số phòng thủ ---
+pve_defense: "&e🛡 &fPhòng Thủ PvE &#C1E1C1+{value:0}%"
+pvp_defense: "&e🛡 &fPhòng Thủ PvP &#C1E1C1+{value:0}%"
+magic_defense: "&e🔮 &fKháng Phép &#C1E1C1+{value:0}"
+pct_magic_defense: "&e🔮 &fKháng Phép &#7FFFD4+{value:0}%"
+dodge_rate: "&e💨 &fTỷ Lệ Né Tránh &#C1E1C1+{value:0}%"
+block_rate: "&e🛡 &fTỷ Lệ Chặn Đòn &#C1E1C1+{value:0}%"
+thorns: "&e🌵 &fPhản Sát Thương &#C1E1C1+{value:0}%"
+knockback_resistance: "&e🧱 &fKháng Bật Lùi &#C1E1C1+{value:0}%"
+critical_damage_reduction: "&e🛡 &fGiảm Sát Thương Chí Mạng &#C1E1C1+{value:0}%"
+damage_reduction: "&e🛡 &fGiảm Sát Thương Nhận Vào &#C1E1C1+{value:0}%"
+all_defense: "&e🛡 &fGiảm Damage Toàn Phần &#C1E1C1+{value:0}%"
+effect_resistance: "&e✨ &fKháng Hiệu Ứng Xấu &#C1E1C1+{value:0}%"
+
+# --- Xuyên thấu & Đặc biệt ---
+penetration: "&e🎯 &fXuyên Giáp &#C1E1C1+{value:0}%"
+armor_pen: "&e🗡 &fSát Lực &#C1E1C1+{value:0}"
+pct_armor_pen: "&e🗡 &fSát Lực &#7FFFD4+{value:0}%"
+lifesteal: "&e❤ &fHút Máu &#C1E1C1+{value:0}% &6+{tiers}%"
+deep_wound: "&e🩸 &fVết Thương Sâu &#C1E1C1+{value:0}%"
+
+# --- Năng lượng & Hồi phục ---
+max_mana: "&e💧 &fNăng Lượng Tối Đa &#C1E1C1+{value:0}"
+pct_max_mana: "&e💧 &fNăng Lượng Tối Đa &#7FFFD4+{value:0}%"
+mana_regen: "&e💧 &fHồi Năng Lượng &#C1E1C1+{value:0}/s"
+pct_mana_regen: "&e💧 &fHồi Năng Lượng &#7FFFD4+{value:0}%/s"
+health_regen: "&e💖 &fHồi Phục Máu &#C1E1C1+{value:0}/s"
+pct_health_regen: "&e💖 &fHồi Phục Máu &#7FFFD4+{value:0}%/s"
+cooldown_reduction: "&e⏳ &fGiảm Hồi Chiêu &#C1E1C1+{value:0}%"
+
+# --- Hệ thống & Khác ---
+level_require: "&e⭐ &fYêu Cầu Cấp Độ &7{value:0}"
+class_require: "&e📜 &fYêu Cầu Nghề Nghiệp &7{value:0}"
+exp_bonus: "&e✨ &fExp Bonus &#C1E1C1+{value:0}%"
+movement_speed: "&e🏃 &fTốc Độ Di Chuyển &#C1E1C1+{value:0}%"
+durability: "&e⚒ &fĐộ Bền &#C1E1C1+{value:0}"
+pct_durability: "&e⚒ &fĐộ Bền &#7FFFD4+{value:0}%"
+UNBREAKING: "&e💎 &fKhông Thể Phá Hủy &#C1E1C1+{value:0}"

@@ -1,0 +1,24 @@
+# MyItem • Ví dụ nội tại: Đòn chí tử và hồi máu
+# Sao chép riêng tệp này vào passives/. Mỗi tệp chỉ có một ID nội tại.
+# Chạy /mi validate rồi /mi reload. Cầm đồ và dùng /mi passive bind heavy_strike_combo.
+# children là các hành động con, chỉ chạy khi hành động cha thành công.
+
+id: heavy_strike_combo
+display-name: "§6[Đòn Chí Tử]"
+trigger: ON_HIT
+chance: 20
+cooldown: 5
+actions:
+  - type: DAMAGE
+    target: VICTIM
+    amount: 30
+    damage-type: NORMAL       # qua armor/dodge/block/defense% của victim, cộng bonus của actor
+    children:
+      - type: HEAL
+        target: SELF
+        percent: 8
+      - type: BUFF_STAT
+        target: SELF
+        stat: movement_speed
+        amount: 15
+        duration-seconds: 4

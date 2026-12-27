@@ -1,0 +1,40 @@
+# MyItem • Giám định • /mi roll
+# rows: 1–6 hàng. Ô đánh số từ 0. Bốn vị trí không được trùng nhau.
+# held là ô chứa đồ thật. Kéo cả chồng vào ô này hoặc Shift + nhấp từ túi.
+# auto-hand: true tự đặt chồng hợp lệ ở tay chính vào ô khi mở. false để luôn mở ô trống.
+# {details} là dòng riêng gồm số lượng, khoảng chỉ số và cách nhận khi túi đầy.
+# {count}: số món định mở. {amount}: số món trong ô. /mi roll 3 để chỉ mở 3 món.
+auto-hand: true
+insert: '&eKéo đồ vào ô trống phía trên hoặc Shift + nhấp.'
+quantity: '&6Giám định: &f{count}/{amount} món'
+overflow: '&7Túi đầy? Nhận phần còn lại: &e/mi roll claim'
+title: '&3Giám định trang bị'
+rows: 3
+held: 4
+
+filler:
+  enabled: true
+  material: GRAY_STAINED_GLASS_PANE
+  name: ' '
+
+info:
+  slot: 13
+  material: BOOK
+  name: '&eThông tin'
+  lore:
+    - '{details}'
+    - '&7Chỉ giám định được một lần.'
+
+confirm:
+  slot: 15
+  material: LIME_DYE
+  name: '&aGiám định {count} món'
+  lore:
+    - '&7Mỗi món nhận một kết quả riêng.'
+
+cancel:
+  slot: 11
+  material: RED_DYE
+  name: '&cHủy'
+  lore:
+    - '&7Đóng và trả lại vật phẩm chưa mở.'

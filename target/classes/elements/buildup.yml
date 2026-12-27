@@ -1,0 +1,79 @@
+# MyItem • Tích lũy nguyên tố
+# Ví dụ: đánh quái thường 4 lần bằng Băng, mỗi lần +25, đủ 100 sẽ gây FROZEN.
+# Ví dụ này chưa tính thưởng, kháng, hiệu ứng môi trường hoặc suy giảm giữa các đòn.
+# Sửa defaults để áp dụng chung. Muốn thay riêng một hệ, đặt khóa đó dưới ID của hệ.
+# Thử /mi template elemental frost và xem mục tiêu bằng /mi elementdebug target.
+
+# Giá trị chung cho các hệ có full. Thời gian dùng tick (20 tick ≈ 1 giây).
+defaults:
+  # Số điểm cần đạt. Khi đầy, kích hoạt full rồi đặt lại điểm.
+  threshold: 100
+
+  # Điểm cơ bản cho một đòn trúng. Giảm xuống 20 để cần 5 đòn thay vì 4.
+  per-hit: 25
+
+  # Điểm cộng thêm cho mỗi cấp nguyên tố. Đặt 0 nếu mọi cấp tích như nhau.
+  per-level: 0
+
+  # Chờ 60 tick (3 giây) từ đòn gần nhất rồi mới bắt đầu giảm.
+  decay-delay: 60
+
+  # Điểm mất mỗi giây sau thời gian chờ. Đặt 0 để không giảm theo thời gian.
+  decay-per-second: 10
+
+# status: trạng thái khi đánh trúng. full: trạng thái khi đủ điểm. Tra ID ở statuses.yml.
+elements:
+  # Hỏa: mỗi đòn có thể gây cháy. Đủ điểm sẽ gây cháy mạnh hơn.
+  FIRE:
+    status: BURNING
+    full: INFERNO
+
+  # Thủy: chỉ để lại trạng thái ẩm, không tích thanh riêng.
+  WATER:
+    status: WET
+
+  # Băng: làm chậm trước, đóng băng khi đầy. Đổi thời gian ở FROZEN trong statuses.yml.
+  ICE:
+    status: CHILLED
+    full: FROZEN
+    # Ví dụ: chỉ hệ Băng cần 5 đòn. Bỏ dấu # và khoảng trắng sau nó ở dòng kế tiếp.
+    # per-hit: 20
+
+  # Lôi: chance chỉ chi phối SHOCKED; điểm tích lũy vẫn được tính riêng.
+  LIGHTNING:
+    status: SHOCKED
+    chance: 25
+    full: SILENCED
+
+  # Thổ: giảm giáp, sau đó phá giáp mạnh hơn khi đầy.
+  EARTH:
+    status: FRACTURED
+    full: SHATTERED
+
+  # Phong: tăng sát thương mục tiêu nhận vào.
+  WIND:
+    status: EXPOSED
+
+  # Độc: giảm khả năng hồi máu.
+  POISON:
+    status: POISONED
+
+  # Ám: giảm cấp hiệu ứng có lợi do MyItem cấp.
+  DARK:
+    status: CURSED
+
+  # Quang: tăng sát thương khi đánh quái undead.
+  HOLY:
+    status: PURIFIED
+
+  # Huyết: gây chảy máu khi mục tiêu di chuyển.
+  BLOOD:
+    status: BLEEDING
+
+  # Nếu chỉ khai báo full, đòn thường chưa đủ điểm sẽ không gây trạng thái.
+  NATURE:
+    full: ROOTED
+
+  # Hư vô: đủ điểm sẽ khóa kỹ năng trong thời gian của SILENCED.
+  VOID:
+    full: SILENCED

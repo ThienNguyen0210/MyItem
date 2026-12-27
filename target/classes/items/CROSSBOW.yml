@@ -1,0 +1,228 @@
+# MyItem • Nỏ • bắn tỉa và xuyên mục tiêu • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse CROSSBOW | /mi get CROSSBOW WATCHTOWER
+# slot_<chỉ số>: mainhand giới hạn ở tay chính. Sửa stats rồi /mi storage reload.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give CROSSBOW WATCHTOWER Steve 1 để cấp.
+
+WATCHTOWER:
+  material: CROSSBOW
+  name: '&7&lNỏ Tháp &f&lCanh'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'CHIẾN NỎ'
+    subtitle: 'NỎ THÁP CANH'
+    seal: 'Nỏ Tháp Canh'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oChốt đồng đã nhẵn vì nhiều phiên'
+    - '&8&otrực.'
+    - '&8&oNgười gác đếm ngày qua vết khía.'
+
+  auto-lore: true
+  stats:
+    bow_damage: 4
+    slot_bow_damage: mainhand
+    accuracy: 2
+    slot_accuracy: mainhand
+
+COPPER_LOCK:
+  material: CROSSBOW
+  name: '&a&lKhóa &f&lĐồng'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'CHIẾN NỎ'
+    subtitle: 'KHÓA ĐỒNG'
+    seal: 'Khóa Đồng'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oBộ cò đơn giản của thợ rèn phố'
+    - '&8&ocảng.'
+    - '&8&oChỉ cần một nhịp tay thật vững.'
+
+  enchants:
+    quick_charge: 1
+
+  auto-lore: true
+  stats:
+    bow_damage: 6
+    slot_bow_damage: mainhand
+    armor_pen: 1
+    slot_armor_pen: mainhand
+
+HARBOR_HOOK:
+  material: CROSSBOW
+  name: '&3&lMóc Bến &f&lCảng'
+  lore-format: storage_rpg
+  card:
+    accent: '&3'
+    title: 'CHIẾN NỎ'
+    subtitle: 'MÓC BẾN CẢNG'
+    seal: 'Móc Bến Cảng'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oThủy thủ dùng nỏ này giữ cầu tàu.'
+    - '&8&oMỗi vết xước là một mùa biển'
+    - '&8&ođộng.'
+
+  element:
+    water: 3
+
+  enchants:
+    piercing: 1
+
+  auto-lore: true
+  stats:
+    bow_damage: 8
+    slot_bow_damage: mainhand
+    pve_damage: 6
+    slot_pve_damage: mainhand
+
+BRIAR_VOLLEY:
+  material: CROSSBOW
+  name: '&2&lLoạt &f&lGai'
+  lore-format: storage_rpg
+  card:
+    accent: '&2'
+    title: 'CHIẾN NỎ'
+    subtitle: 'LOẠT GAI'
+    seal: 'Loạt Gai'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oCành gai bện quanh hai cánh nỏ.'
+    - '&8&oĐừng chạm tay vào đầu tên xanh.'
+
+  element:
+    poison: 3
+
+  enchants:
+    multishot: 1
+
+  auto-lore: true
+  stats:
+    bow_damage: 7
+    slot_bow_damage: mainhand
+    deep_wound: 4
+    slot_deep_wound: mainhand
+
+ICE_BOLT:
+  material: CROSSBOW
+  name: '&b&lChốt &f&lBăng'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'CHIẾN NỎ'
+    subtitle: 'CHỐT BĂNG'
+    seal: 'Chốt Băng'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oKim băng mắc trong rãnh dẫn tên.'
+    - '&8&oCò nỏ lạnh buốt cả lúc giữa trưa.'
+
+  element:
+    ice: 4
+
+  enchants:
+    quick_charge: 2
+
+  auto-lore: true
+  stats:
+    bow_damage: 12
+    slot_bow_damage: mainhand
+    buildup_power: 12
+    slot_buildup_power: mainhand
+    accuracy: 4
+    slot_accuracy: mainhand
+
+CLOCKWORK:
+  material: CROSSBOW
+  name: '&d&lNỏ Đồng &f&lHồ'
+  lore-format: storage_rpg
+  card:
+    accent: '&d'
+    title: 'CHIẾN NỎ'
+    subtitle: 'NỎ ĐỒNG HỒ'
+    seal: 'Nỏ Đồng Hồ'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oMỗi lần lên dây là một tiếng tích'
+    - '&8&otắc.'
+    - '&8&oKim giây dừng lại khi tên rời nỏ.'
+
+  enchants:
+    piercing: 3
+
+  auto-lore: true
+  stats:
+    bow_damage: 11
+    slot_bow_damage: mainhand
+    critical_chance: 6
+    slot_critical_chance: mainhand
+    critical_damage: 12
+    slot_critical_damage: mainhand
+
+SKY_BATTERY:
+  material: CROSSBOW
+  name: '&e&lPháo &f&lMây'
+  lore-format: storage_rpg
+  card:
+    accent: '&e'
+    title: 'CHIẾN NỎ'
+    subtitle: 'PHÁO MÂY'
+    seal: 'Pháo Mây'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oBánh răng tích điện mỗi khi có'
+    - '&8&obão.'
+    - '&8&oMỗi phát bắn để lại mùi mưa.'
+
+  element:
+    lightning: 5
+
+  enchants:
+    multishot: 1
+    quick_charge: 2
+
+  auto-lore: true
+  stats:
+    bow_damage: 15
+    slot_bow_damage: mainhand
+    elemental_damage: 10
+    slot_elemental_damage: mainhand
+    reaction_damage: 10
+    slot_reaction_damage: mainhand
+
+IRON_HORIZON:
+  material: CROSSBOW
+  name: '&7&lChân Trời &f&lSắt'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'CHIẾN NỎ'
+    subtitle: 'CHÂN TRỜI SẮT'
+    seal: 'Chân Trời Sắt'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oBắn xuyên hàng khiên ở cửa ải'
+    - '&8&ocuối.'
+    - '&8&oSau hàng khiên là một vách đá.'
+
+  element:
+    stone: 6
+
+  enchants:
+    piercing: 4
+    quick_charge: 3
+
+  auto-lore: true
+  stats:
+    bow_damage: 21
+    slot_bow_damage: mainhand
+    armor_pen: 5
+    slot_armor_pen: mainhand
+    accuracy: 10
+    slot_accuracy: mainhand
+    penetration: 6
+    slot_penetration: mainhand

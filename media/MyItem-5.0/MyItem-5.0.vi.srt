@@ -1,0 +1,155 @@
+1
+00:00:00,350 --> 00:00:07,150
+MyItem 5.0
+Từ mảnh di vật đến vũ khí huyền thoại.
+
+2
+00:00:07,850 --> 00:00:14,650
+160 vật phẩm mẫu
+19 nhóm, mỗi nhóm một biểu tượng.
+
+3
+00:00:15,350 --> 00:00:22,150
+Huyết Nguyệt
+Tám kiểu thẻ RPG. Lore chỉ hiện những nhóm có dữ liệu.
+
+4
+00:00:22,850 --> 00:00:29,650
+Tạo dấu ấn riêng
+Sửa tên, lore, vật liệu và model. Lưu món đồ theo loại và ID.
+
+5
+00:00:30,350 --> 00:00:37,150
+Một mẫu, nhiều kết quả
+Template bốc chỉ số khi tạo. Storage lưu bản sao theo TYPE và ID.
+
+6
+00:00:37,850 --> 00:00:44,650
+Mỗi đòn một con số
+24 chỉ số hỗ trợ khoảng. Mỗi đòn bốc lại trong giới hạn đã đặt.
+
+7
+00:00:45,350 --> 00:00:52,150
+Giải mã dấu hỏi
+Số dấu hỏi cho biết số chữ số. Kết quả chỉ được bốc khi xác nhận.
+
+8
+00:00:52,850 --> 00:00:59,650
+64 món một lượt
+Kéo cả chồng vào ô hoặc Shift + nhấp. Mỗi món có kết quả riêng.
+
+9
+00:01:00,350 --> 00:01:07,150
+Túi đầy? Nhận sau.
+Ví dụ: 36 món vào túi, 28 món chờ nhận. Chỉ số đã bốc được giữ lại.
+
+10
+00:01:07,850 --> 00:01:14,650
+Sức mạnh của Tier
+EPIC tăng 10% và cộng 4 điểm. Kiếm có 100 sát thương sẽ đạt 114.
+
+11
+00:01:15,350 --> 00:01:22,150
+Thưởng ngay trên chỉ số
+Dùng {tiers} để tách phần tăng. Bỏ biến này để hiển thị tổng.
+
+12
+00:01:22,850 --> 00:01:29,650
+Giữ hay bốc lại?
+Refresh giữ affix. Reroll chọn lại thưởng. Tẩy luyện đổi chỉ số ngẫu nhiên gốc.
+
+13
+00:01:30,350 --> 00:01:37,150
+Đặt hai món cạnh nhau
+So với giáp đang mặc, tay phụ hoặc thanh nhanh. Lọc riêng chỉ số thay đổi.
+
+14
+00:01:37,850 --> 00:01:44,650
+Cường hóa có bảo hiểm
+Xem trước cả hai đầu khoảng. Trượt tăng cơ hội lượt sau. Chuyển cấp qua GUI.
+
+15
+00:01:45,350 --> 00:01:52,150
+Cường hóa miễn phí
+Đặt vault: 0 để bỏ phí mọi cấp. Vẫn cần đá và vẫn xét tỉ lệ thành công.
+
+16
+00:01:52,850 --> 00:01:59,650
+Khảm ngọc, ghép bộ
+Khoan lỗ, khảm hoặc tháo ngọc. Đeo trang sức đúng ô và mở thưởng theo bộ.
+
+17
+00:02:00,350 --> 00:02:07,150
+Từ mảnh vỡ đến lưỡi kiếm
+Phân rã di vật đã giám định. Đổi bốn mảnh lấy Kiếm Tro Rồng trong tám công thức mẫu.
+
+18
+00:02:07,850 --> 00:02:14,650
+Sổ chế tạo của bạn
+Tùy chỉnh cả hai màn hình: vị trí, nền, model, nguyên liệu còn thiếu và nút xác nhận.
+
+19
+00:02:15,350 --> 00:02:22,150
+Bước lên phẩm chất mới
+Nộp nguyên liệu và đạt cấp yêu cầu. Giữ chỉ số gốc, ngọc và cấp cường hóa.
+
+20
+00:02:22,850 --> 00:02:29,650
+Chọn phần thưởng
+Bật từng bảng rơi. Đặt trọng số, Looting, mốc bảo hiểm và điều kiện thưởng boss.
+
+21
+00:02:30,350 --> 00:02:37,150
+20 chiêu thức mới
+Hiệu ứng hạt chuyển màu. Mười chiêu đơn mục tiêu, bốn đánh lan và sáu hỗ trợ.
+
+22
+00:02:37,850 --> 00:02:44,650
+Phiến Anh Đào
+Sáu cánh hoa bung nở. Sát thương lan tới sáu quái trong phạm vi hai khối.
+
+23
+00:02:45,350 --> 00:02:52,150
+Tấn công và phòng thủ
+Mặc định chỉ tính sát thương và kháng. Phòng thủ Lửa cấp 5 giảm 10% phần Lửa.
+
+24
+00:02:52,850 --> 00:02:59,650
+Khi Thủy gặp Băng
+Bật chế độ nâng cao để dùng phản ứng, trạng thái và tích lũy. Có 11 phản ứng mẫu.
+
+25
+00:03:00,350 --> 00:03:07,150
+Tự xây luật chiến đấu
+15 trạng thái, khiên, truyền hệ và cộng hưởng. Tùy chỉnh kháng của boss và thời tiết.
+
+26
+00:03:07,850 --> 00:03:14,650
+Thế giới do bạn chọn
+Đặt phá khối, TNT, sét, triệu hồi và script mặc định tắt. Số sát thương nổi vẫn bật.
+
+27
+00:03:15,350 --> 00:03:22,150
+Đúng lệnh, đúng quyền
+Help ưu tiên lệnh thường dùng. Tab lọc theo quyền. Lịch sử đi cùng từng vật phẩm.
+
+28
+00:03:22,850 --> 00:03:29,650
+Giữ kho đồ qua nâng cấp
+Tách cấu hình YAML, có chú thích tiếng Việt. Nhập kho SQLite cũ và kiểm tra trước khi nạp lại.
+
+29
+00:03:30,350 --> 00:03:37,150
+Đổi kiếm sau khi bắn
+Mũi tên giữ chỉ số lúc rời cung. Gộp cập nhật trang bị và sửa lỗi nhận diện quái trên Paper.
+
+30
+00:03:37,850 --> 00:03:44,650
+Một JAR, hai dòng Paper
+Cấu trúc Java theo tính năng. API nguyên tố, công thức và PlaceholderAPI cho máy chủ tùy chỉnh.
+
+31
+00:03:45,350 --> 00:03:52,150
+MyItem 5.0
+Cầm kiếm lên. Viết tiếp hành trình của bạn.
+

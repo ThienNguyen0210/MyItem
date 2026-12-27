@@ -1,0 +1,25 @@
+# MyItem • Thử phẩm chất bằng /mi template rarity blade, sau đó /mi tiers info.
+# tier-pool chỉ chọn trong danh sách này. Trọng số lấy từ lore/tiers.yml.
+# Mỗi kiếm nhận một phẩm chất. /mi reforge chỉ đổi damage gốc, giữ dòng thưởng.
+blade:
+  material: DIAMOND_SWORD
+  name: '&6Kiếm lữ hành'
+  tier-pool:
+    - rare
+    - epic
+    - mythic
+    - legend
+  random-stats:
+    damage:
+      min: 12
+      max: 18
+
+# Thử /mi template rarity relic. Dùng tier khi muốn chắc chắn ra một phẩm chất.
+# Cầm kiếm rồi /mi roll để giám định thêm hai dòng ẩn độc lập với phẩm chất.
+relic:
+  material: IRON_SWORD
+  name: '&dDi vật thất lạc'
+  tier: epic
+  stats:
+    damage: '??'
+    critical_chance: '?'

@@ -1,0 +1,211 @@
+# MyItem • Ủng • tám dòng giáp • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse BOOTS | /mi get BOOTS SCOUT_BOOTS
+# Mặc đúng vị trí feet. Bốn món EMBER thuộc bộ ember trong config/items/sets.yml.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give BOOTS SCOUT_BOOTS Steve 1 để cấp.
+
+SCOUT_BOOTS:
+  material: LEATHER_BOOTS
+  name: '&a&lỦng Trinh &f&lSát'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'CHIẾN HÀI'
+    subtitle: 'ỦNG TRINH SÁT'
+    seal: 'Ủng Trinh Sát'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oMũi tên bay sát vành mũ.'
+    - '&8&oDấu chân còn in trên đường dài.'
+
+  element:
+    def_wind: 1
+
+  auto-lore: true
+  stats:
+    armor: 1
+    slot_armor: feet
+    movement_speed: 4
+    slot_movement_speed: feet
+
+MILITIA_BOOTS:
+  material: CHAINMAIL_BOOTS
+  name: '&7&lỦng Dân &f&lBinh'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'CHIẾN HÀI'
+    subtitle: 'ỦNG DÂN BINH'
+    seal: 'Ủng Dân Binh'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oDấu triện còn nguyên trên lớp'
+    - '&8&osắt.'
+    - '&8&oDấu chân còn in trên đường dài.'
+
+  element:
+    def_stone: 2
+
+  auto-lore: true
+  stats:
+    armor: 1
+    slot_armor: feet
+    block_rate: 2
+    slot_block_rate: feet
+
+TIDE_BOOTS:
+  material: IRON_BOOTS
+  name: '&3&lỦng Thủy &f&lTriều'
+  lore-format: storage_rpg
+  card:
+    accent: '&3'
+    title: 'CHIẾN HÀI'
+    subtitle: 'ỦNG THỦY TRIỀU'
+    seal: 'Ủng Thủy Triều'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oSóng rút, vảy bạc vẫn ngời.'
+    - '&8&oDấu chân còn in trên đường dài.'
+
+  element:
+    def_water: 3
+
+  enchants:
+    depth_strider: 2
+
+  auto-lore: true
+  stats:
+    armor: 2
+    slot_armor: feet
+    movement_speed: 4
+    slot_movement_speed: feet
+
+PINE_BOOTS:
+  material: IRON_BOOTS
+  name: '&6&lỦng Tùng &f&lXanh'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'CHIẾN HÀI'
+    subtitle: 'ỦNG TÙNG XANH'
+    seal: 'Ủng Tùng Xanh'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oMùi nhựa thông theo người xuống'
+    - '&8&onúi.'
+    - '&8&oDấu chân còn in trên đường dài.'
+
+  element:
+    def_earth: 3
+
+  auto-lore: true
+  stats:
+    armor: 2
+    slot_armor: feet
+    movement_speed: 5
+    slot_movement_speed: feet
+
+GLACIER_BOOTS:
+  material: DIAMOND_BOOTS
+  name: '&b&lỦng Băng &f&lHà'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'CHIẾN HÀI'
+    subtitle: 'ỦNG BĂNG HÀ'
+    seal: 'Ủng Băng Hà'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oBăng lam phủ kín những mối hàn.'
+    - '&8&oDấu chân còn in trên đường dài.'
+
+  element:
+    def_ice: 4
+
+  auto-lore: true
+  stats:
+    armor: 3
+    slot_armor: feet
+    status_resistance: 6
+    slot_status_resistance: feet
+
+EMBER_BOOTS:
+  material: DIAMOND_BOOTS
+  name: '&c&lỦng Hỏa &f&lLong'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'CHIẾN HÀI'
+    subtitle: 'ỦNG HỎA LONG'
+    seal: 'Ủng Hỏa Long'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oHơi thở của rồng còn trong thép.'
+    - '&8&oDấu chân còn in trên đường dài.'
+    - '&6Bộ Hỏa Long'
+    - '&72 món: Tốc độ I &8• &73 món: Sức mạnh I'
+
+  element:
+    def_fire: 4
+
+  auto-lore: true
+  stats:
+    armor: 4
+    slot_armor: feet
+    movement_speed: 6
+    slot_movement_speed: feet
+    item_set: 'ember'
+
+DUSK_BOOTS:
+  material: NETHERITE_BOOTS
+  name: '&5&lỦng Chạng &f&lVạng'
+  lore-format: storage_rpg
+  card:
+    accent: '&5'
+    title: 'CHIẾN HÀI'
+    subtitle: 'ỦNG CHẠNG VẠNG'
+    seal: 'Ủng Chạng Vạng'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oSắc tím khuất dần sau đỉnh tháp.'
+    - '&8&oDấu chân còn in trên đường dài.'
+
+  element:
+    def_dark: 5
+
+  auto-lore: true
+  stats:
+    armor: 4
+    slot_armor: feet
+    movement_speed: 8
+    slot_movement_speed: feet
+
+CELESTIAL_BOOTS:
+  material: NETHERITE_BOOTS
+  name: '&6&lỦng Thiên &f&lTinh'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'CHIẾN HÀI'
+    subtitle: 'ỦNG THIÊN TINH'
+    seal: 'Ủng Thiên Tinh'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oSợi bạc nối những vì sao xa.'
+    - '&8&oDấu chân còn in trên đường dài.'
+
+  element:
+    def_holy: 6
+
+  enchants:
+    feather_falling: 4
+
+  auto-lore: true
+  stats:
+    armor: 5
+    slot_armor: feet
+    movement_speed: 9
+    slot_movement_speed: feet
+    status_resistance: 8
+    slot_status_resistance: feet

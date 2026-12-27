@@ -1,0 +1,213 @@
+# MyItem • Áo Giáp • tám dòng giáp • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse CHESTPLATE | /mi get CHESTPLATE SCOUT_CHESTPLATE
+# Mặc đúng vị trí chest. Bốn món EMBER thuộc bộ ember trong config/items/sets.yml.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give CHESTPLATE SCOUT_CHESTPLATE Steve 1 để cấp.
+
+SCOUT_CHESTPLATE:
+  material: LEATHER_CHESTPLATE
+  name: '&a&lÁo Giáp Trinh &f&lSát'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'GIÁP TRỤ'
+    subtitle: 'ÁO GIÁP TRINH SÁT'
+    seal: 'Áo Giáp Trinh Sát'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oMũi tên bay sát vành mũ.'
+    - '&8&oSau lớp giáp là nhịp tim người'
+    - '&8&ogiữ thành.'
+
+  element:
+    def_wind: 1
+
+  auto-lore: true
+  stats:
+    armor: 2
+    slot_armor: chest
+    health: 2
+    slot_health: chest
+
+MILITIA_CHESTPLATE:
+  material: CHAINMAIL_CHESTPLATE
+  name: '&7&lÁo Giáp Dân &f&lBinh'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'GIÁP TRỤ'
+    subtitle: 'ÁO GIÁP DÂN BINH'
+    seal: 'Áo Giáp Dân Binh'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oDấu triện còn nguyên trên lớp'
+    - '&8&osắt.'
+    - '&8&oSau lớp giáp là nhịp tim người'
+    - '&8&ogiữ thành.'
+
+  element:
+    def_stone: 2
+
+  auto-lore: true
+  stats:
+    armor: 3
+    slot_armor: chest
+    damage_reduction: 1
+    slot_damage_reduction: chest
+
+TIDE_CHESTPLATE:
+  material: IRON_CHESTPLATE
+  name: '&3&lÁo Giáp Thủy &f&lTriều'
+  lore-format: storage_rpg
+  card:
+    accent: '&3'
+    title: 'GIÁP TRỤ'
+    subtitle: 'ÁO GIÁP THỦY TRIỀU'
+    seal: 'Áo Giáp Thủy Triều'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oSóng rút, vảy bạc vẫn ngời.'
+    - '&8&oSau lớp giáp là nhịp tim người'
+    - '&8&ogiữ thành.'
+
+  element:
+    def_water: 3
+
+  auto-lore: true
+  stats:
+    armor: 5
+    slot_armor: chest
+    health: 4
+    slot_health: chest
+
+PINE_CHESTPLATE:
+  material: IRON_CHESTPLATE
+  name: '&6&lÁo Giáp Tùng &f&lXanh'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'GIÁP TRỤ'
+    subtitle: 'ÁO GIÁP TÙNG XANH'
+    seal: 'Áo Giáp Tùng Xanh'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oMùi nhựa thông theo người xuống'
+    - '&8&onúi.'
+    - '&8&oSau lớp giáp là nhịp tim người'
+    - '&8&ogiữ thành.'
+
+  element:
+    def_earth: 3
+
+  auto-lore: true
+  stats:
+    armor: 6
+    slot_armor: chest
+    thorns: 5
+    slot_thorns: chest
+
+GLACIER_CHESTPLATE:
+  material: DIAMOND_CHESTPLATE
+  name: '&b&lÁo Giáp Băng &f&lHà'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'GIÁP TRỤ'
+    subtitle: 'ÁO GIÁP BĂNG HÀ'
+    seal: 'Áo Giáp Băng Hà'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oBăng lam phủ kín những mối hàn.'
+    - '&8&oSau lớp giáp là nhịp tim người'
+    - '&8&ogiữ thành.'
+
+  element:
+    def_ice: 4
+
+  auto-lore: true
+  stats:
+    armor: 8
+    slot_armor: chest
+    elemental_defense: 8
+    slot_elemental_defense: chest
+
+EMBER_CHESTPLATE:
+  material: DIAMOND_CHESTPLATE
+  name: '&c&lÁo Giáp Hỏa &f&lLong'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'GIÁP TRỤ'
+    subtitle: 'ÁO GIÁP HỎA LONG'
+    seal: 'Áo Giáp Hỏa Long'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oHơi thở của rồng còn trong thép.'
+    - '&8&oSau lớp giáp là nhịp tim người'
+    - '&8&ogiữ thành.'
+    - '&6Bộ Hỏa Long'
+    - '&72 món: Tốc độ I &8• &73 món: Sức mạnh I'
+
+  element:
+    def_fire: 4
+
+  auto-lore: true
+  stats:
+    armor: 9
+    slot_armor: chest
+    health: 6
+    slot_health: chest
+    item_set: 'ember'
+
+DUSK_CHESTPLATE:
+  material: NETHERITE_CHESTPLATE
+  name: '&5&lÁo Giáp Chạng &f&lVạng'
+  lore-format: storage_rpg
+  card:
+    accent: '&5'
+    title: 'GIÁP TRỤ'
+    subtitle: 'ÁO GIÁP CHẠNG VẠNG'
+    seal: 'Áo Giáp Chạng Vạng'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oSắc tím khuất dần sau đỉnh tháp.'
+    - '&8&oSau lớp giáp là nhịp tim người'
+    - '&8&ogiữ thành.'
+
+  element:
+    def_dark: 5
+
+  auto-lore: true
+  stats:
+    armor: 11
+    slot_armor: chest
+    health: 7
+    slot_health: chest
+
+CELESTIAL_CHESTPLATE:
+  material: NETHERITE_CHESTPLATE
+  name: '&6&lÁo Giáp Thiên &f&lTinh'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'GIÁP TRỤ'
+    subtitle: 'ÁO GIÁP THIÊN TINH'
+    seal: 'Áo Giáp Thiên Tinh'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oSợi bạc nối những vì sao xa.'
+    - '&8&oSau lớp giáp là nhịp tim người'
+    - '&8&ogiữ thành.'
+
+  element:
+    def_holy: 6
+
+  auto-lore: true
+  stats:
+    armor: 12
+    slot_armor: chest
+    health: 10
+    slot_health: chest
+    damage_reduction: 2
+    slot_damage_reduction: chest

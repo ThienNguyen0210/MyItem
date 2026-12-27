@@ -1,0 +1,80 @@
+# MyItem • Môi trường ảnh hưởng đến chiến đấu
+# Mặc định tắt: mưa, thời gian, nước, biome, chiều không gian và dung nham không đổi chỉ số.
+# Ví dụ: đặt enabled: true ở đầu tệp để dùng các quy tắc dưới đây. location chọn attacker hoặc target.
+# Trong một quy tắc phải thỏa mọi điều kiện. Nhiều quy tắc cùng khớp thì nhân các hệ số.
+# 1.0 giữ nguyên, 1.2 tăng 20%, 0.5 giảm một nửa. Dùng /mi elementdebug on để thử.
+
+enabled: false
+
+# Giữ kết quả môi trường trong số tick này khi thực thể ở cùng ô. Đặt 0 để không lưu.
+cache-ticks: 10
+
+# Đặt enabled: false dưới tên quy tắc muốn bỏ. Không cần xóa cả mục.
+rules:
+  # Chỉ áp dụng khi mục tiêu đứng ngoài trời lúc mưa.
+  rain:
+    location: target
+    conditions:
+      weather: RAIN
+      exposed-to-sky: true
+    modifiers:
+      LIGHTNING:
+        damage-multiplier: 1.2
+        buildup-multiplier: 1.5
+      FIRE:
+        damage-multiplier: 0.7
+
+  water:
+    location: target
+    conditions:
+      in-water: true
+    modifiers:
+      FIRE:
+        damage-multiplier: 0.5
+
+  nether:
+    location: attacker
+    conditions:
+      dimension: NETHER
+    modifiers:
+      FIRE:
+        damage-multiplier: 1.25
+
+  night:
+    location: attacker
+    conditions:
+      dimension: NORMAL
+      time: NIGHT
+    modifiers:
+      DARK:
+        damage-multiplier: 1.15
+
+  daylight:
+    location: attacker
+    conditions:
+      dimension: NORMAL
+      time: DAY
+      exposed-to-sky: true
+    modifiers:
+      HOLY:
+        damage-multiplier: 1.15
+
+  snow:
+    location: target
+    conditions:
+      biomes:
+        - SNOWY_PLAINS
+        - SNOWY_TAIGA
+        - FROZEN_PEAKS
+    modifiers:
+      ICE:
+        buildup-multiplier: 1.35
+
+  # near-lava là bán kính dò theo khối, từ 0 đến 3. Ưu tiên giá trị nhỏ.
+  lava:
+    location: attacker
+    conditions:
+      near-lava: 2
+    modifiers:
+      FIRE:
+        damage-multiplier: 1.1

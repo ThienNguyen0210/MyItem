@@ -1,0 +1,35 @@
+# MyItem • Mẫu trang bị nguyên tố • /mi template elemental frost
+# Mỗi khóa ngoài cùng là một ID. Nhân bản cả khối và đổi ID để tạo món khác.
+# Muốn cấp cho người khác, thêm tên ở cuối: /mi template elemental frost Steve.
+
+frost:
+  material: DIAMOND_SWORD
+  name: '&bKiếm Hàn Băng'
+
+  # Tinh thông tăng sức mạnh phản ứng. elemental_damage tăng sát thương nguyên tố.
+  stats:
+    elemental_mastery: 100
+    elemental_damage: 10
+  elements:
+    attack:
+      ICE: 25
+
+# Thử đánh Thủy rồi đổi sang Băng trên cùng mục tiêu để tạo Đông kết.
+tide:
+  material: TRIDENT
+  name: '&3Thủy Triều'
+  stats:
+    status_duration: 10
+  elements:
+    attack:
+      WATER: 15
+
+ward:
+  material: DIAMOND_CHESTPLATE
+  name: '&9Giáp Hàn Băng'
+  stats:
+    elemental_defense: 10
+    status_resistance: 20
+  elements:
+    defense:
+      ICE: 10

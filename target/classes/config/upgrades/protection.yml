@@ -1,0 +1,13 @@
+# MyItem • Bùa bảo vệ
+# Dùng /mi giveamulet Steve 1. Đặt bùa vào ô protection của /mi upgrade.
+# Bùa được dùng khi thực hiện lượt nâng, kể cả khi thành công. Khi trượt, cấp được giữ.
+
+protection-scroll:
+  material: PAPER
+  display-name: "&b&lBùa Hộ Mệnh"
+  custom-model-data: 1001
+  lore:
+    - "&7Dùng để bảo vệ trang bị."
+    - "&fTác dụng: &bGiữ nguyên cấp khi thất bại."
+    - "&c* Tiêu hao khi sử dụng."
+# cấu hình lá bùa thôi

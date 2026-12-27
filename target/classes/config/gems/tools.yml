@@ -1,0 +1,17 @@
+# MyItem • Dụng cụ tháo ngọc và xóa lỗ
+# /mi gemstone give remover remover_basic Steve 1 cấp dụng cụ tháo ngọc.
+# /mi gemstone give socket_remover socket_remover_basic Steve 1 cấp dụng cụ xóa lỗ trống.
+# type: ANY chấp nhận mọi loại lỗ. Muốn giới hạn, dùng ID như common hoặc rare.
+
+remover_basic:
+  display-name: '&eGỡ ngọc'
+  material: SHEARS
+  type: ANY
+  lore:
+    - '&7Tháo ngẫu nhiên một viên ngọc.'
+socket_remover_basic:
+  display-name: '&6Gỡ lỗ trống'
+  material: FLINT
+  type: ANY
+  lore:
+    - '&7Xóa một lỗ trống.'

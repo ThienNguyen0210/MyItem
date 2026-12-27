@@ -1,0 +1,152 @@
+# MyItem • Di vật cần giám định • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse MYSTERY | /mi get MYSTERY RUSTED_EDGE
+# Cầm đúng một món rồi /mi roll. Trong stats: '?' = 0–9, '??' = 10–99, '???' = 100–999.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give MYSTERY RUSTED_EDGE Steve 1 để cấp.
+
+RUSTED_EDGE:
+  material: STONE_SWORD
+  name: '&7&lGươm Hoen &f&lGỉ'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'DI VẬT'
+    subtitle: 'GƯƠM HOEN GỈ'
+    seal: 'Gươm Hoen Gỉ'
+    grade: '&dDi Vật'
+  lore:
+    - '&8&oRêu phủ kín dấu ấn trên chuôi.'
+    - '&e✧ &7Cầm trên tay &8• &e/mi roll'
+  auto-lore: true
+  stats:
+    damage: '??'
+
+SEALED_BOW:
+  material: BOW
+  name: '&a&lCung Niêm &f&lPhong'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'DI VẬT'
+    subtitle: 'CUNG NIÊM PHONG'
+    seal: 'Cung Niêm Phong'
+    grade: '&dDi Vật'
+  lore:
+    - '&8&oDây cung vẫn căng sau trăm mùa'
+    - '&8&omưa.'
+    - '&e✧ &7Cầm trên tay &8• &e/mi roll'
+  auto-lore: true
+  stats:
+    bow_damage: '??'
+
+LOST_MASK:
+  material: IRON_HELMET
+  name: '&b&lMặt Nạ Thất &f&lLạc'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'DI VẬT'
+    subtitle: 'MẶT NẠ THẤT LẠC'
+    seal: 'Mặt Nạ Thất Lạc'
+    grade: '&dDi Vật'
+  lore:
+    - '&8&oMặt nạ chưa nhận ra chủ mới.'
+    - '&e✧ &7Cầm trên tay &8• &e/mi roll'
+  auto-lore: true
+  stats:
+    armor: '?'
+
+HOLLOW_AXE:
+  material: IRON_AXE
+  name: '&b&lRìu &f&lRỗng'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'DI VẬT'
+    subtitle: 'RÌU RỖNG'
+    seal: 'Rìu Rỗng'
+    grade: '&dDi Vật'
+  lore:
+    - '&8&oTrong cán rìu có tiếng hạt cát'
+    - '&8&olăn.'
+    - '&e✧ &7Cầm trên tay &8• &e/mi roll'
+  auto-lore: true
+  stats:
+    damage: '??'
+    armor_pen: '?'
+
+CLOUD_BOOTS:
+  material: DIAMOND_BOOTS
+  name: '&d&lỦng Dệt &f&lMây'
+  lore-format: storage_rpg
+  card:
+    accent: '&d'
+    title: 'DI VẬT'
+    subtitle: 'ỦNG DỆT MÂY'
+    seal: 'Ủng Dệt Mây'
+    grade: '&dDi Vật'
+  lore:
+    - '&8&oĐôi ủng không để lại bóng dưới'
+    - '&8&ochân.'
+    - '&e✧ &7Cầm trên tay &8• &e/mi roll'
+  auto-lore: true
+  stats:
+    movement_speed: '?'
+    dodge_rate: '?'
+
+CRYPT_BLADE:
+  material: DIAMOND_SWORD
+  name: '&d&lKiếm Hầm &f&lMộ'
+  lore-format: storage_rpg
+  card:
+    accent: '&d'
+    title: 'DI VẬT'
+    subtitle: 'KIẾM HẦM MỘ'
+    seal: 'Kiếm Hầm Mộ'
+    grade: '&dDi Vật'
+  lore:
+    - '&8&oVăn tự mờ dần khi ra khỏi mộ.'
+    - '&e✧ &7Cầm trên tay &8• &e/mi roll'
+  auto-lore: true
+  stats:
+    damage: '??'
+    lifesteal: '?'
+
+RUNED_PLATE:
+  material: NETHERITE_CHESTPLATE
+  name: '&c&lGiáp Khắc Cổ &f&lTự'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'DI VẬT'
+    subtitle: 'GIÁP KHẮC CỔ TỰ'
+    seal: 'Giáp Khắc Cổ Tự'
+    grade: '&dDi Vật'
+  lore:
+    - '&8&oHàng chữ cuối còn thiếu một nét.'
+    - '&e✧ &7Cầm trên tay &8• &e/mi roll'
+  auto-lore: true
+  stats:
+    armor: '?'
+    health: '??'
+    magic_defense: '?'
+
+ANCIENT_EDGE:
+  material: NETHERITE_SWORD
+  name: '&6&lCổ Kiếm Vô &f&lDanh'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'CỔ KIẾM'
+    subtitle: 'VÔ DANH'
+    seal: 'Phong Ấn Vô Danh'
+    grade: '&dDi Vật'
+  lore:
+    - '&8&oKhông ai đọc được tên người rèn.'
+    - '&e✧ &7Cầm trên tay &8• &e/mi roll'
+  auto-lore: true
+  stats:
+    damage: '??'
+    critical_chance: '?'
+    critical_damage: '??'

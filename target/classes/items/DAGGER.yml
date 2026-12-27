@@ -1,0 +1,216 @@
+# MyItem • Dao găm • đánh nhanh và chí mạng • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse DAGGER | /mi get DAGGER FLINT_TOOTH
+# slot_<chỉ số>: mainhand giới hạn ở tay chính. Sửa stats rồi /mi storage reload.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give DAGGER FLINT_TOOTH Steve 1 để cấp.
+
+FLINT_TOOTH:
+  material: WOODEN_SWORD
+  name: '&7&lRăng Đá &f&lLửa'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'ĐOẢN ĐAO'
+    subtitle: 'RĂNG ĐÁ LỬA'
+    seal: 'Răng Đá Lửa'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oVết mẻ vừa khít ngón tay cái.'
+    - '&8&oDấu tay thợ đá in trên chuôi.'
+
+  auto-lore: true
+  stats:
+    damage: 2
+    slot_damage: mainhand
+    attack_speed: 8
+    slot_attack_speed: mainhand
+
+RIVER_SHIV:
+  material: STONE_SWORD
+  name: '&a&lDao Bến &f&lVắng'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'ĐOẢN ĐAO'
+    subtitle: 'DAO BẾN VẮNG'
+    seal: 'Dao Bến Vắng'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oDễ giấu trong dây buộc mái chèo.'
+    - '&8&oCon thuyền đã rời bến trước canh'
+    - '&8&oba.'
+
+  auto-lore: true
+  stats:
+    damage: 4
+    slot_damage: mainhand
+    movement_speed: 3
+    slot_movement_speed: mainhand
+    critical_chance: 2
+    slot_critical_chance: mainhand
+
+WASP_STING:
+  material: IRON_SWORD
+  name: '&2&lNgòi &f&lOng'
+  lore-format: storage_rpg
+  card:
+    accent: '&2'
+    title: 'ĐOẢN ĐAO'
+    subtitle: 'NGÒI ONG'
+    seal: 'Ngòi Ong'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oMũi kim nhỏ còn đọng mật đắng.'
+    - '&8&oMột giọt rơi, cả tổ ong im bặt.'
+
+  element:
+    poison: 3
+
+  auto-lore: true
+  stats:
+    damage: 6
+    slot_damage: mainhand
+    attack_speed: 12
+    slot_attack_speed: mainhand
+    deep_wound: 5
+    slot_deep_wound: mainhand
+
+CROW_BEAK:
+  material: IRON_SWORD
+  name: '&5&lMỏ &f&lQuạ'
+  lore-format: storage_rpg
+  card:
+    accent: '&5'
+    title: 'ĐOẢN ĐAO'
+    subtitle: 'MỎ QUẠ'
+    seal: 'Mỏ Quạ'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oThợ săn tháo nó từ chiếc mặt nạ'
+    - '&8&olễ hội.'
+    - '&8&oCon quạ cuối cùng vẫn theo chủ'
+    - '&8&ocũ.'
+
+  element:
+    dark: 3
+
+  auto-lore: true
+  stats:
+    damage: 7
+    slot_damage: mainhand
+    critical_chance: 4
+    slot_critical_chance: mainhand
+    critical_damage: 10
+    slot_critical_damage: mainhand
+
+GLASS_FANG:
+  material: DIAMOND_SWORD
+  name: '&b&lNanh Lưu &f&lLy'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'ĐOẢN ĐAO'
+    subtitle: 'NANH LƯU LY'
+    seal: 'Nanh Lưu Ly'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oTrong suốt đến mức khó nhìn thấy'
+    - '&8&ocạnh sắc.'
+    - '&8&oĐừng thử độ sắc dưới ánh trăng.'
+
+  element:
+    ice: 4
+
+  auto-lore: true
+  stats:
+    damage: 9
+    slot_damage: mainhand
+    critical_chance: 8
+    slot_critical_chance: mainhand
+    critical_damage: 14
+    slot_critical_damage: mainhand
+
+DUST_WHIRL:
+  material: DIAMOND_SWORD
+  name: '&a&lVũ Điệu &f&lCát'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'ĐOẢN ĐAO'
+    subtitle: 'VŨ ĐIỆU CÁT'
+    seal: 'Vũ Điệu Cát'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oMột vòng xoay đủ che dấu bước'
+    - '&8&ochân.'
+    - '&8&oChỉ bóng người còn trên cát.'
+
+  element:
+    wind: 4
+
+  auto-lore: true
+  stats:
+    damage: 8
+    slot_damage: mainhand
+    attack_speed: 20
+    slot_attack_speed: mainhand
+    dodge_rate: 4
+    slot_dodge_rate: mainhand
+
+VIPER_KISS:
+  material: DIAMOND_SWORD
+  name: '&2&lNụ Hôn Rắn &f&lLục'
+  lore-format: storage_rpg
+  card:
+    accent: '&2'
+    title: 'ĐOẢN ĐAO'
+    subtitle: 'NỤ HÔN RẮN LỤC'
+    seal: 'Nụ Hôn Rắn Lục'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oDấu rắn cuộn trên cán đổi màu khi'
+    - '&8&ogặp nắng.'
+    - '&8&oHơi thở của đầm lầy nằm trong'
+    - '&8&othép.'
+
+  element:
+    poison: 5
+
+  auto-lore: true
+  stats:
+    damage: 12
+    slot_damage: mainhand
+    deep_wound: 12
+    slot_deep_wound: mainhand
+    penetration: 8
+    slot_penetration: mainhand
+
+TWILIGHT_PAIR:
+  material: NETHERITE_SWORD
+  name: '&4&lDao Hoàng &f&lHôn'
+  lore-format: storage_rpg
+  card:
+    accent: '&4'
+    title: 'ĐOẢN ĐAO'
+    subtitle: 'DAO HOÀNG HÔN'
+    seal: 'Dao Hoàng Hôn'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oChiếc còn lại đã chìm cùng thành'
+    - '&8&ocổ.'
+    - '&8&oMột lưỡi ở lại chờ người về.'
+
+  element:
+    blood: 6
+
+  auto-lore: true
+  stats:
+    damage: 15
+    slot_damage: mainhand
+    critical_chance: 10
+    slot_critical_chance: mainhand
+    critical_damage: 24
+    slot_critical_damage: mainhand
+    attack_speed: 14
+    slot_attack_speed: mainhand

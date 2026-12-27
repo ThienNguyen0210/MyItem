@@ -1,0 +1,228 @@
+# MyItem • Cung • sát thương đạn bắn • 8 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse BOW | /mi get BOW HAZEL_BOW
+# slot_<chỉ số>: mainhand giới hạn ở tay chính. Sửa stats rồi /mi storage reload.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give BOW HAZEL_BOW Steve 1 để cấp.
+
+HAZEL_BOW:
+  material: BOW
+  name: '&7&lCung Gỗ &f&lPhỉ'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'TRƯỜNG CUNG'
+    subtitle: 'CUNG GỖ PHỈ'
+    seal: 'Cung Gỗ Phỉ'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oMón quà của người gác rừng.'
+    - '&8&oNgọn cây gật đầu mỗi lúc giương'
+    - '&8&odây.'
+
+  auto-lore: true
+  stats:
+    bow_damage: 3
+    slot_bow_damage: mainhand
+    accuracy: 2
+    slot_accuracy: mainhand
+
+TRAIL_HUNTER:
+  material: BOW
+  name: '&a&lCung Lần &f&lDấu'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'TRƯỜNG CUNG'
+    subtitle: 'CUNG LẦN DẤU'
+    seal: 'Cung Lần Dấu'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oDây cung tết bằng sợi gai rừng.'
+    - '&8&oPhía cuối lối mòn là dấu chân'
+    - '&8&onai.'
+
+  auto-lore: true
+  stats:
+    bow_damage: 5
+    slot_bow_damage: mainhand
+    pve_damage: 5
+    slot_pve_damage: mainhand
+
+GULL_WING:
+  material: BOW
+  name: '&a&lCánh Hải &f&lÂu'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'TRƯỜNG CUNG'
+    subtitle: 'CÁNH HẢI ÂU'
+    seal: 'Cánh Hải Âu'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oHai cánh cung cong theo chiều gió'
+    - '&8&obiển.'
+    - '&8&oMũi tên từng vượt qua bảy con'
+    - '&8&osóng.'
+
+  element:
+    wind: 3
+
+  auto-lore: true
+  stats:
+    bow_damage: 7
+    slot_bow_damage: mainhand
+    accuracy: 6
+    slot_accuracy: mainhand
+    movement_speed: 3
+    slot_movement_speed: mainhand
+
+SNOW_TRACK:
+  material: BOW
+  name: '&b&lDấu Chân &f&lTuyết'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'TRƯỜNG CUNG'
+    subtitle: 'DẤU CHÂN TUYẾT'
+    seal: 'Dấu Chân Tuyết'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oMỗi mũi tên đều mang hơi lạnh'
+    - '&8&ophương bắc.'
+    - '&8&oTuyết phủ kín cả lối người đi.'
+
+  element:
+    ice: 3
+
+  auto-lore: true
+  stats:
+    bow_damage: 8
+    slot_bow_damage: mainhand
+    buildup_power: 10
+    slot_buildup_power: mainhand
+
+FIRE_FLY:
+  material: BOW
+  name: '&c&lĐom &f&lĐóm'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'TRƯỜNG CUNG'
+    subtitle: 'ĐOM ĐÓM'
+    seal: 'Đom Đóm'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oĐiểm ngắm sáng lên giữa màn đêm.'
+    - '&8&oMột đốm lửa dẫn đường qua rừng'
+    - '&8&otối.'
+
+  element:
+    fire: 4
+
+  enchants:
+    flame: 1
+
+  auto-lore: true
+  stats:
+    bow_damage: 10
+    slot_bow_damage: mainhand
+    critical_chance: 5
+    slot_critical_chance: mainhand
+    critical_damage: 10
+    slot_critical_damage: mainhand
+
+WIND_STRING:
+  material: BOW
+  name: '&a&lThiên &f&lPhong'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'TRƯỜNG CUNG'
+    subtitle: 'THIÊN PHONG'
+    seal: 'Thiên Phong'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oTiếng dây rung lẫn trong cơn gió'
+    - '&8&onúi.'
+    - '&8&oKhông ai nghe thấy mũi tên rời'
+    - '&8&odây.'
+
+  element:
+    wind: 4
+
+  enchants:
+    punch: 1
+
+  auto-lore: true
+  stats:
+    bow_damage: 11
+    slot_bow_damage: mainhand
+    accuracy: 10
+    slot_accuracy: mainhand
+    penetration: 4
+    slot_penetration: mainhand
+
+MOON_HUNTER:
+  material: BOW
+  name: '&5&lThợ Săn &f&lTrăng'
+  lore-format: storage_rpg
+  card:
+    accent: '&5'
+    title: 'TRƯỜNG CUNG'
+    subtitle: 'THỢ SĂN TRĂNG'
+    seal: 'Thợ Săn Trăng'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oKhông cần đèn khi săn dưới trăng'
+    - '&8&onon.'
+    - '&8&oChỉ còn tiếng cú gọi trên cành.'
+
+  element:
+    dark: 5
+
+  enchants:
+    power: 2
+
+  auto-lore: true
+  stats:
+    bow_damage: 15
+    slot_bow_damage: mainhand
+    critical_chance: 8
+    slot_critical_chance: mainhand
+    critical_damage: 16
+    slot_critical_damage: mainhand
+
+STAR_PIERCER:
+  material: BOW
+  name: '&e&lXuyên &f&lTinh'
+  lore-format: storage_rpg
+  card:
+    accent: '&e'
+    title: 'TINH CUNG'
+    subtitle: 'XUYÊN TINH'
+    seal: 'Tinh Lộ'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oNgười thợ đặt tên nó theo một vì'
+    - '&8&osao đã tắt.'
+    - '&8&oVệt sáng cũ vẫn chia đôi bầu'
+    - '&8&otrời.'
+
+  element:
+    lightning: 6
+
+  enchants:
+    power: 3
+    unbreaking: 3
+
+  auto-lore: true
+  stats:
+    bow_damage: 20
+    slot_bow_damage: mainhand
+    accuracy: 12
+    slot_accuracy: mainhand
+    penetration: 10
+    slot_penetration: mainhand
+    critical_damage: 18
+    slot_critical_damage: mainhand

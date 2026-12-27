@@ -1,0 +1,143 @@
+# MyItem • Quy tắc cường hóa • /mi upgrade
+# Muốn đổi độ khó, tìm levels. Muốn đổi giá, tìm upgrade-costs. Đổi chỉ số ở upgrade-stats.
+# pity là bảo hiểm khi trượt. preview điều khiển phần xem trước. Bố cục ở upgrade-menu.yml.
+
+# ── TÊN HIỂN THỊ KHI VẬT PHẨM ĐƯỢC NÂNG CẤP ──────────────
+#
+# Các placeholder hợp lệ:
+#   %name%   → Tên gốc của vật phẩm (trước khi nâng cấp)
+#   %color%  → Màu tương ứng với cấp trong color-levels.
+#   %level%  → Cấp mới. Nếu không có %color%, cấp tự nhận màu.
+#
+# Ví dụ: "%name% %color%[+%level%]"
+# Kết quả: "Kiếm Rồng §a[+5]"
+#
+display-format: "%name% %color%[+ %level%]"
+
+# ── CẤP TỐI ĐA ─────────────────────────────────────────────
+#
+# Vật phẩm không thể nâng quá mức này.
+# Nếu đã đạt max-level, plugin sẽ báo lỗi và từ chối nâng tiếp.
+#
+max-level: 15
+
+# ── TỈ LỆ THÀNH CÔNG THEO CẤP ──────────────────────────────
+#
+# Mỗi key là cấp SẮP ĐẠT (cấp hiện tại + 1).
+# Ví dụ: key "1" = tỉ lệ để lên từ +0 → +1
+#         key "5" = tỉ lệ để lên từ +4 → +5
+#
+# Nếu một cấp không được khai báo, dùng default-chance.
+# Đơn vị: % (0.0 → 100.0)
+#
+# Lưu ý: Tỉ lệ cơ bản cộng thưởng từ đá và bảo hiểm khi trượt (pity).
+# Tỉ lệ bị giới hạn tối đa 100%.
+#
+levels:
+  default-chance: 30.0   # Tỉ lệ mặc định cho các cấp không khai báo
+
+  1: 90.0    # +0 → +1 : 90%
+  2: 80.0    # +1 → +2 : 80%
+  3: 70.0    # +2 → +3 : 70%
+  4: 60.0    # +3 → +4 : 60%
+  5: 50.0    # +4 → +5 : 50%
+  6: 45.0    # +5 → +6 : 45%
+  7: 40.0    # +6 → +7 : 40%
+  8: 35.0    # +7 → +8 : 35%
+  9: 30.0    # +8 → +9 : 30%
+  10: 25.0   # +9  → +10: 25%
+  11: 20.0   # +10 → +11: 20%
+  12: 15.0   # +11 → +12: 15%
+  13: 10.0   # +12 → +13: 10%
+  14: 7.0    # +13 → +14: 7%
+  15: 5.0    # +14 → +15: 5%
+
+# ── CHỈ SỐ TĂNG KHI NÂNG CẤP THÀNH CÔNG ────────────────────
+#
+# Mỗi key là tên của một chỉ số được lưu trong PersistentDataContainer
+# của vật phẩm dưới dạng DOUBLE (namespace: plugin).
+#
+# Giá trị là % tăng mỗi lần nâng cấp thành công.
+#   stat_mới = stat_hiện_tại × (1 + giá_trị)
+#
+# Khi nâng cấp THẤT BẠI (không có Bùa Hộ Mệnh), cấp tụt 1:
+#   stat_mới = stat_hiện_tại / (1 + giá_trị)   ← ngược lại
+#
+# Ví dụ: damage: 0.10 → mỗi lần lên cấp, damage tăng 10%
+#         armor: 0.05 → mỗi lần lên cấp, defense tăng 5%
+#
+# ⚠ Chỉ áp dụng cho vật phẩm có chứa chỉ số đó trong PDC.
+#    Vật phẩm không có chỉ số "attack" sẽ bỏ qua dòng "attack".
+#
+upgrade-stats:
+  damage: 0.10       # Tấn công tăng 10% mỗi cấp
+  armor: 0.05      # Phòng thủ tăng 5% mỗi cấp
+  health: 0.08       # Máu tăng 8% mỗi cấp
+  # Thêm chỉ số tuỳ ý theo tên key trong PDC của vật phẩm bạn
+
+# ── MÀU TÊN THEO CẤP ────────────────────────────────────────
+#
+# Dùng mã màu Minecraft (&a, &b, §c...) hoặc hex nếu server hỗ trợ.
+# Hệ thống dùng floorEntry: key nhỏ nhất ≥ cấp hiện tại được áp dụng.
+#
+# Ví dụ: cấp 7 → dùng màu của key "5" (vì 5 ≤ 7 < 10)
+#         cấp 12 → dùng màu của key "10"
+#
+# Thứ tự key phải tăng dần để hệ thống hoạt động đúng.
+#
+color-levels:
+  1: "&a"    # Cấp 1–4   : Xanh lá nhạt
+  5: "&e"    # Cấp 5–9   : Vàng
+  10: "&6"   # Cấp 10–14 : Cam vàng
+  15: "&c"   # Cấp 15    : Đỏ (max)
+
+# ── CHI PHÍ NÂNG CẤP (tiền Economy) ────────────────────────
+#
+# vault: 0 → Miễn tiền ở TẤT CẢ cấp, không cần Vault hoặc plugin kinh tế.
+#            Vẫn cần đá cường hóa. Có thể giữ nguyên bảng giá phía dưới.
+# vault: 1 → Dùng bảng giá. Chỉ khi phí cuối cùng > 0 mới cần Vault và Economy.
+# Đặt vault ở đầu dòng, cùng cấp với upgrade-costs. Đổi xong dùng /mi reload.
+# Chuyển cấp dùng phí riêng trong transfer.yml → settings.cost.
+vault: 1
+
+# levels là cấp SẮP ĐẠT. Giá riêng của cấp được ưu tiên hơn default-cost.
+# Ví dụ: đặt 1: 0 để chỉ miễn tiền khi lên +1. Muốn miễn mọi cấp, đặt vault: 0.
+upgrade-costs:
+  default-cost: 500.0     # Chi phí mặc định nếu cấp không được khai báo
+
+  levels:
+    1: 100.0     # Lên +1 : 100$
+    2: 200.0     # Lên +2 : 200$
+    3: 400.0     # Lên +3 : 400$
+    4: 800.0     # Lên +4 : 800$
+    5: 1500.0    # Lên +5 : 1,500$
+    6: 2500.0    # Lên +6 : 2,500$
+    7: 4000.0    # Lên +7 : 4,000$
+    8: 6000.0    # Lên +8 : 6,000$
+    9: 9000.0    # Lên +9 : 9,000$
+    10: 13000.0  # Lên +10: 13,000$
+    11: 18000.0  # Lên +11: 18,000$
+    12: 25000.0  # Lên +12: 25,000$
+    13: 35000.0  # Lên +13: 35,000$
+    14: 50000.0  # Lên +14: 50,000$
+    15: 75000.0  # Lên +15: 75,000$
+
+# Mỗi lần thất bại (kể cả có bùa) tăng tỉ lệ trên chính trang bị.
+# Thành công xóa bộ đếm. guarantee-after: 0 để tắt mốc chắc chắn.
+# Bảo hiểm theo từng món. Trượt khi có bùa vẫn tính; thành công đặt lại bộ đếm.
+pity:
+  enabled: true
+
+  # Số điểm phần trăm cộng thêm sau mỗi lần trượt.
+  per-failure: 3.0
+
+  # Giới hạn của phần cộng thêm, không phải trần xác suất cuối.
+  max-bonus: 30.0
+
+  # Trượt 10 lần thì lần thứ 11 chắc chắn thành công. Đặt 0 để bỏ mốc này.
+  guarantee-after: 10
+
+# Giữ các biến để xem kết quả thành công và thất bại trong nút nâng.
+preview:
+  line: '&7{stat}: &f{old} &a→ {new} (Δ {delta}) &7| Trượt: &c{fail}'
+  pity: '&6Bảo hiểm: {failures} lần trượt (+{bonus}%)'

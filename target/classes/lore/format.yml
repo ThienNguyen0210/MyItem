@@ -1,0 +1,25 @@
+# MyItem • Bố cục mô tả vật phẩm
+# Mỗi dòng bắt đầu bằng dấu gạch ngang. Đổi thứ tự dòng để di chuyển các nhóm thông tin.
+# Cầm trang bị và dùng /mi loreformat common. Sao chép common dưới tên mới để tạo mẫu khác.
+# Muốn thêm phần nguyên tố, chèn một dòng chứa biến {element} vào danh sách.
+
+common:
+  # Mô tả tùy chỉnh và dòng chưa giám định.
+  - '{lore}'
+  - '&f &f &f &f &f &f &f &f {tier}'
+  - ''
+  - '&f &f &f &f <gradient:#1B5E20:#76FF03><st>━━━━━━━━━━━━━━━━━━</st></gradient><gradient:#76FF03:#1B5E20><st>━━━━━━━━━━━━━━━━━</st></gradient>{bar}'
+  - '&a&lAbility'
+  - '{ability}'
+  - ''
+  - '&d&lEffect'
+  - '{effect}'
+  - ''
+  - '&7&lStats'
+  - '{stats}'
+  - ''
+  - '{stats:level_require}'
+  - ''
+  - '&f&lKhảm ngọc'
+  - '{sockets}'
+  - '&f &f &f &f <gradient:#1B5E20:#76FF03><st>━━━━━━━━━━━━━━━━━━</st></gradient><gradient:#76FF03:#1B5E20><st>━━━━━━━━━━━━━━━━━</st></gradient>{bar}'

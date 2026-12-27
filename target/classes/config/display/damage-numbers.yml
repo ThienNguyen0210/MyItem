@@ -1,0 +1,94 @@
+# MyItem • Số sát thương nổi
+# Đặt text-display.enabled thành false để tắt. Thanh tích lũy chỉnh ở elements/settings.yml.
+# format đổi nội dung, scale đổi kích thước. Giữ {value} ở nơi cần hiện con số.
+# Bật multi-element.merge để gộp nhiều hệ vào một dòng. 20 tick xấp xỉ 1 giây.
+
+# Hiển thị sát thương, nguyên tố và hiệu ứng chữ nổi.
+text-display:
+  # Chuyển sang false để tắt phần số nổi cho toàn bộ người chơi.
+  enabled: true
+
+  # Vị trí hiển thị tổng quát
+  offset:
+    y-base: 0.8                     # Nâng cao hơn một chút để không bị đè vào thanh máu mob
+    side-x: 0.8                     # Độ lệch ngang rõ ràng hơn cho Né/Chặn
+    true-dmg-extra-y: 0.5           # True damage bay cao hơn sát thương thường để phân biệt
+    move-up-distance: 1.2           # Khoảng cách bay lên tổng cộng trong suốt quá trình fade
+
+    # Multi-element sphere (khi hiển thị riêng lẻ - merge: false)
+    element-sphere-radius: 1.2      # Thu nhỏ bán kính để các icon nguyên tố bao quanh victim gọn hơn
+    element-min-y: 1.5              # Bắt đầu từ tầm ngực mob
+    element-max-y: 2.5              # Kết thúc ở trên đầu mob
+    element-forward-bias: 0.8       # Ưu tiên hiển thị về phía người chơi (Attacker) để dễ nhìn
+
+  # Kích thước chữ (scale)
+  scale:
+    normal:     1.1
+    critical:   1.7
+    true-damage: 1.4
+    dodge:      1.2
+    block:      1.1
+    element: 0.8                     # Chữ CHẶN vừa đủ đọc
+    merged-elements: 0.9            # Khi gộp lại thì size vừa phải để không choán màn hình
+
+  # Thời gian animation (20 ticks = 1 giây)
+  animation:
+    appearance-ticks: 3             # Xuất hiện cực nhanh (0.15s) tạo hiệu ứng giật nảy (pop-up)
+    stay-ticks: 10                 # Giữ lại khoảng 1.25s để người chơi kịp đọc số
+    fade-ticks: 12                  # Biến mất dần trong 0.6s tạo độ mượt
+
+  # Định dạng hiển thị cơ bản
+  format:
+    normal: "&#FF6600{value}"
+    critical: "&e&l{value}"
+    true-damage: "§f{value}"
+    dodge: "§aNÉ"
+    block: "§7CHẶN"
+  # Icon mặc định cho nguyên tố
+  elements:
+    # Các nguyên tố bạn đã có
+    FIRE: "§c🔥 §e{value}"
+    STONE: "§8🪨 §7{value}"
+    LOI: "§e⚡ §f{value}"
+    BANG: "§b❄ §f{value}"
+    ICE: "§3🧊 §b{value}"
+    QUANG: "§e☀ §6{value}"
+    AM: "§5🌑 §d{value}"
+    PHONG: "§a🍃 §2{value}"
+    DAT: "§6⛰ §e{value}"
+
+    # Bổ sung các nguyên tố còn thiếu từ list config/combat/elements.yml
+    LIGHTNING: "§f🌩 §e{value}"
+    WATER: "§9💧 §b{value}"
+    WIND: "§f🌬 §a{value}"
+    EARTH: "§6🌍 §e{value}"
+    POISON: "§2☠ §a{value}"
+    DARK: "§8🔮 §5{value}"
+    HOLY: "§f✨ §e{value}"
+    SHADOW: "§0👤 §8{value}"
+    LAVA: "§6🌋 §4{value}"
+    FROST: "§f🌬 §3{value}"
+    THUNDER: "§3🌩 §b{value}"
+    NATURE: "§2🌿 §a{value}"
+    VOID: "§4🕳 §0{value}"
+    PLASMA: "§d⚗ §f{value}"
+    ARCANE: "§d🔮 §5{value}"
+    BLOOD: "§4🩸 §c{value}"
+    SPIRIT: "§b👻 §f{value}"
+
+  # Cấu hình dành riêng cho multi-element
+  multi-element:
+    enabled: true
+    merge: false                     # Khuyên dùng true để tránh spam quá nhiều text gây lag
+    merge-format: "§7[ {elements} §7] §f-{total}"
+    merge-separator: " "            # Khoảng trắng nhẹ giữa các icon
+    merge-y: 2.3                    # Hiển thị trên cao nhất để không bị chồng lấp
+    merge-center-xz: true           # Giữ cố định ở giữa trục mob cho cân đối
+
+    # Vật lý (ném + rơi) - Tạo hiệu ứng rơi nhẹ nhàng
+    physics:
+      side-spread: 0.0        # không lắc ngang
+      up-velocity-base: 0.08  # bay lên chậm
+      up-velocity-random: 0.02
+      gravity: 0.0            # TẮT rơi
+      air-drag: 1.0           # không giảm tốc

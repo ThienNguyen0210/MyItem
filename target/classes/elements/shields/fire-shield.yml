@@ -1,0 +1,36 @@
+# MyItem • Khiên tự động cho quái hoặc boss
+# Thử /mi shield fire_shield target khi ngắm mục tiêu. Xem HP bằng /mi elementdebug target.
+# HP khiên hao theo hệ số riêng. Phần xuyên qua mới tính kháng hoặc điểm yếu của mục tiêu.
+
+# Mặc định chỉ cấp khiên thủ công. Muốn tự cấp cho boss, bỏ dấu # và một khoảng trắng
+# ở từng dòng từ match đến ANCIENT_FIRE_DRAGON. Giữ nguyên thụt lề.
+id: fire_shield
+name: '&6Hỏa Long Giáp'
+enabled: true
+priority: 10
+# match:
+#   tags:
+#     - myitem_fire_shield
+#   mythicmobs:
+#     - FIRE_DRAGON
+#     - ANCIENT_FIRE_DRAGON
+capacity: 10000
+# 0 = không tự hết hạn hoặc hồi lại sau vỡ. Đơn vị tick.
+duration: 0
+respawn: 0
+# 0 chặn hoàn toàn và không làm hao khiên. 2.5 gây x2.5 lên khiên.
+multipliers:
+  PHYSICAL: 0.2
+  FIRE: 0
+  WATER: 2.5
+  ICE: 1.5
+  DEFAULT: 1
+
+# Khi vỡ, mục tiêu nhận thêm 25% sát thương trong 100 tick (5 giây).
+on-break:
+  duration: 100
+  incoming: 0.25
+  message: '&6✦ {name} đã vỡ!'
+
+# Tên, HP hiện tại và HP tối đa. Kênh thông báo theo bar.mode trong settings.yml.
+progress: '&6{name} &f{value}/{max}'

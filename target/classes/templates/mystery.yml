@@ -1,0 +1,22 @@
+# MyItem • Mẫu giám định. Gõ /mi template mystery blade rồi /mi roll.
+# Dùng stats và đặt dấu hỏi trong nháy: '?' = 0–9, '??' = 10–99, '???' = 100–999.
+blade:
+  material: DIAMOND_SWORD
+  name: '&6Kiếm bí ẩn'
+  lore:
+    - '&8Di vật của thợ rèn'
+  stats:
+    damage: '??'
+    critical_chance: '?'
+    health: '??'
+
+# Mẫu này tự giám định ngay khi tạo. Không cần gõ /mi roll.
+# Thử: /mi template mystery ring
+ring:
+  material: GOLD_NUGGET
+  name: '&dNhẫn bí ẩn'
+  jewelry-type: nhan
+  roll-on-create: true
+  stats:
+    health: '??'
+    critical_chance: '?'

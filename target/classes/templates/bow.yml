@@ -1,0 +1,38 @@
+# MyItem • Mẫu cung • /mi template bow ember
+# Mỗi khóa ngoài cùng là một ID. Nhân bản cả khối và đổi ID để tạo món khác.
+# Muốn cấp cho người khác, thêm tên ở cuối: /mi template bow ember Steve.
+
+ember:
+  material: BOW
+  name: '&6Hỏa Long • bow'
+  lore:
+    - '&7Bộ Hỏa Long'
+    - '&82 món: Tốc độ | 3 món: Sức mạnh'
+
+  # ID bộ trong config/items/sets.yml. Xóa dòng set nếu không thuộc bộ nào.
+  set: ember
+
+  # Chỉ số cố định, giữ nguyên khi tẩy luyện.
+  stats:
+    critical_chance: 3
+
+  # Mỗi món nhận giá trị trong khoảng min–max. decimals: 1 cho phép một chữ số thập phân.
+  random-stats:
+    bow_damage:
+      min: 12
+      max: 30
+      decimals: 1
+
+  # Tùy chọn: bỏ dấu # và khoảng trắng sau nó trên cả nhóm muốn dùng.
+  # Thay ID ví dụ bằng ID đã có trên máy chủ.
+  # model-id: 123
+  # enchants:
+  #   unbreaking: 2
+  # skills:
+  #   - 'skillName:RIGHT_CLICK:5:1:Weapon'
+  # abilities:
+  #   LIGHTNING:
+  #     level: 1
+  #     chance: 25
+  # passives:
+  #   - execute_5pct

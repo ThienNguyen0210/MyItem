@@ -1,0 +1,365 @@
+# MyItem • Kiếm • sáu bậc phẩm chất • 12 mẫu
+# card: màu, danh hiệu và ấn cuối trang. Bố cục chung ở lore/storage.yml.
+# grade là nhãn trang trí nếu chưa gắn Tier. Chỉ số bên dưới lấy từ dữ liệu thật.
+# /mi browse SWORD | /mi get SWORD RECRUIT
+# slot_<chỉ số>: mainhand giới hạn ở tay chính. Sửa stats rồi /mi storage reload.
+# Sao chép cả khối, đổi ID đầu dòng. Dùng /mi give SWORD RECRUIT Steve 1 để cấp.
+# item_tier_id là phẩm chất. tier_affixes_v1 lưu các dòng thưởng cố định theo ID=giá trị.
+# Muốn đổi phẩm chất trong game: /mi tiers add <tiers>, sau đó /mi save SWORD <ID> confirm.
+
+RECRUIT:
+  material: WOODEN_SWORD
+  name: '&7&lKiếm Tân &f&lBinh'
+  lore-format: storage_rpg
+  card:
+    accent: '&7'
+    title: 'KIẾM'
+    subtitle: 'KIẾM TÂN BINH'
+    seal: 'Kiếm Tân Binh'
+    grade: '&7Phổ Thông'
+  lore:
+    - '&8&oSống kiếm khắc tên người thợ đầu'
+    - '&8&otiên.'
+    - '&8&oThanh kiếm nhớ ngày người lính'
+    - '&8&olên đường.'
+
+  auto-lore: true
+  stats:
+    damage: 2
+    slot_damage: mainhand
+    attack_speed: 3
+    slot_attack_speed: mainhand
+    item_tier_id: 'common'
+
+REED_EDGE:
+  material: STONE_SWORD
+  name: '&a&lLưỡi &f&lLau'
+  lore-format: storage_rpg
+  card:
+    accent: '&a'
+    title: 'KIẾM'
+    subtitle: 'LƯỠI LAU'
+    seal: 'Lưỡi Lau'
+    grade: '&aTinh Xảo'
+  lore:
+    - '&8&oNhẹ như cọng lau bên bờ đê.'
+    - '&8&oMũi kiếm rẽ gió mà không lay bờ'
+    - '&8&ocỏ.'
+
+  element:
+    wind: 2
+
+  auto-lore: true
+  stats:
+    damage: 4
+    slot_damage: mainhand
+    attack_speed: 5
+    slot_attack_speed: mainhand
+    movement_speed: 2
+    slot_movement_speed: mainhand
+    item_tier_id: 'uncommon'
+
+FROST_FANG:
+  material: IRON_SWORD
+  name: '&b&lNanh &f&lBăng'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'KIẾM'
+    subtitle: 'NANH BĂNG'
+    seal: 'Nanh Băng'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oVết chém đọng sương đến tận bình'
+    - '&8&ominh.'
+    - '&8&oDọc chuôi kiếm, băng nở thành'
+    - '&8&ohoa.'
+
+  element:
+    ice: 3
+
+  auto-lore: true
+  stats:
+    damage: 7
+    slot_damage: mainhand
+    buildup_power: 8
+    slot_buildup_power: mainhand
+    critical_damage: 6
+    slot_critical_damage: mainhand
+    item_tier_id: 'rare'
+    tier_affixes_v1: 'critical_chance=2'
+
+CORAL_SABER:
+  material: IRON_SWORD
+  name: '&3&lĐao San &f&lHô'
+  lore-format: storage_rpg
+  card:
+    accent: '&3'
+    title: 'KIẾM'
+    subtitle: 'ĐAO SAN HÔ'
+    seal: 'Đao San Hô'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oLưỡi cong để chiến đấu trên boong'
+    - '&8&otàu.'
+    - '&8&oMặn như lời thề của người thủy'
+    - '&8&othủ.'
+
+  element:
+    water: 3
+
+  auto-lore: true
+  stats:
+    damage: 8
+    slot_damage: mainhand
+    pve_damage: 7
+    slot_pve_damage: mainhand
+    accuracy: 3
+    slot_accuracy: mainhand
+    item_tier_id: 'rare'
+    tier_affixes_v1: 'critical_chance=2'
+
+SUN_WARDEN:
+  material: IRON_SWORD
+  name: '&6&lKiếm Gác Bình &f&lMinh'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'KIẾM'
+    subtitle: 'KIẾM GÁC BÌNH MINH'
+    seal: 'Kiếm Gác Bình Minh'
+    grade: '&bHiếm'
+  lore:
+    - '&8&oNgười gác cổng cuối cùng để lại'
+    - '&8&othanh kiếm này.'
+    - '&8&oMỗi bình minh lại có một người'
+    - '&8&ochờ.'
+
+  element:
+    holy: 3
+
+  auto-lore: true
+  stats:
+    damage: 6
+    slot_damage: mainhand
+    block_rate: 4
+    slot_block_rate: mainhand
+    health: 3
+    slot_health: mainhand
+    item_tier_id: 'rare'
+    tier_affixes_v1: 'critical_chance=2'
+
+FIRE_DRAGON:
+  material: DIAMOND_SWORD
+  name: '&c&lHỏa Long &f&lKiếm'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'LONG KIẾM'
+    subtitle: 'HỎA ẤN'
+    seal: 'Tàn Hỏa Long Thành'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oRèn trong lò vảy rồng ở chân núi'
+    - '&8&ođỏ.'
+    - '&8&oTàn lửa vẫn bay theo đường chém.'
+    - '&6Bộ Hỏa Long'
+    - '&72 món: Tốc độ I &8• &73 món: Sức mạnh I'
+
+  element:
+    fire: 4
+
+  enchants:
+    unbreaking: 3
+
+  auto-lore: true
+  stats:
+    damage: 12
+    slot_damage: mainhand
+    elemental_damage: 8
+    slot_elemental_damage: mainhand
+    buildup_power: 10
+    slot_buildup_power: mainhand
+    item_set: 'ember'
+    item_tier_id: 'epic'
+    tier_affixes_v1: 'critical_damage=5;lifesteal=0.5'
+
+STORM_SPLITTER:
+  material: DIAMOND_SWORD
+  name: '&e&lĐoạn &f&lLôi'
+  lore-format: storage_rpg
+  card:
+    accent: '&e'
+    title: 'KIẾM'
+    subtitle: 'ĐOẠN LÔI'
+    seal: 'Đoạn Lôi'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oChém ngang một nhịp sấm giữa trời'
+    - '&8&oquang.'
+    - '&8&oTia chớp thứ hai nằm trong vỏ'
+    - '&8&okiếm.'
+
+  element:
+    lightning: 4
+
+  auto-lore: true
+  stats:
+    damage: 11
+    slot_damage: mainhand
+    attack_speed: 9
+    slot_attack_speed: mainhand
+    reaction_damage: 12
+    slot_reaction_damage: mainhand
+    item_tier_id: 'epic'
+    tier_affixes_v1: 'critical_damage=5;lifesteal=0.5'
+
+NIGHT_OATH:
+  material: DIAMOND_SWORD
+  name: '&5&lLời Thề &f&lĐêm'
+  lore-format: storage_rpg
+  card:
+    accent: '&5'
+    title: 'KIẾM'
+    subtitle: 'LỜI THỀ ĐÊM'
+    seal: 'Lời Thề Đêm'
+    grade: '&dSử Thi'
+  lore:
+    - '&8&oKhắc lời hẹn của hai kẻ từng là'
+    - '&8&obằng hữu.'
+    - '&8&oMột lời thề, hai nửa chiến tuyến.'
+
+  element:
+    dark: 4
+
+  auto-lore: true
+  stats:
+    damage: 13
+    slot_damage: mainhand
+    pvp_damage: 6
+    slot_pvp_damage: mainhand
+    armor_pen: 3
+    slot_armor_pen: mainhand
+    item_tier_id: 'epic'
+    tier_affixes_v1: 'critical_damage=5;lifesteal=0.5'
+
+BLOOD_MOON:
+  material: DIAMOND_SWORD
+  name: '&c&lHuyết &f&lNguyệt'
+  lore-format: storage_rpg
+  card:
+    accent: '&c'
+    title: 'HUYẾT KIẾM'
+    subtitle: 'NGUYỆT ẢNH'
+    seal: 'Huyết Thệ'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oVệt trăng đỏ khép trên lưỡi thép.'
+    - '&8&oLời thề năm ấy vẫn chưa phai.'
+
+  element:
+    blood: 5
+
+  auto-lore: true
+  stats:
+    damage: 15
+    slot_damage: mainhand
+    lifesteal: 2
+    slot_lifesteal: mainhand
+    deep_wound: 8
+    slot_deep_wound: mainhand
+    item_tier_id: 'mythic'
+    tier_affixes_v1: 'critical_damage=6;elemental_mastery=8'
+
+WHITE_COMET:
+  material: DIAMOND_SWORD
+  name: '&b&lSao Chổi &f&lTrắng'
+  lore-format: storage_rpg
+  card:
+    accent: '&b'
+    title: 'KIẾM'
+    subtitle: 'SAO CHỔI TRẮNG'
+    seal: 'Sao Chổi Trắng'
+    grade: '&cThần Thoại'
+  lore:
+    - '&8&oĐường kiếm kéo theo vệt sáng trên'
+    - '&8&onền tuyết.'
+    - '&8&oĐêm dài khép lại sau một nhát'
+    - '&8&okiếm.'
+
+  element:
+    ice: 5
+
+  auto-lore: true
+  stats:
+    damage: 16
+    slot_damage: mainhand
+    attack_speed: 12
+    slot_attack_speed: mainhand
+    accuracy: 8
+    slot_accuracy: mainhand
+    item_tier_id: 'mythic'
+    tier_affixes_v1: 'critical_damage=6;elemental_mastery=8'
+
+DAWN_RELIC:
+  material: NETHERITE_SWORD
+  name: '&6&lDi Kiếm Thái &f&lDương'
+  lore-format: storage_rpg
+  card:
+    accent: '&6'
+    title: 'KIẾM'
+    subtitle: 'DI KIẾM THÁI DƯƠNG'
+    seal: 'Di Kiếm Thái Dương'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oThanh kiếm chỉ được rút khi thành'
+    - '&8&othất thủ.'
+    - '&8&oTrên tường thành vẫn còn ánh ngày'
+    - '&8&oxưa.'
+
+  element:
+    holy: 6
+
+  enchants:
+    unbreaking: 3
+
+  auto-lore: true
+  stats:
+    damage: 20
+    slot_damage: mainhand
+    pve_damage: 12
+    slot_pve_damage: mainhand
+    true_damage: 2
+    slot_true_damage: mainhand
+    item_tier_id: 'legend'
+    tier_affixes_v1: 'critical_damage=8;lifesteal=1;all_damage=2'
+
+VOID_CROWN:
+  material: NETHERITE_SWORD
+  name: '&5&lVương Kiếm Hư &f&lKhông'
+  lore-format: storage_rpg
+  card:
+    accent: '&5'
+    title: 'VƯƠNG KIẾM'
+    subtitle: 'HƯ KHÔNG'
+    seal: 'Vương Miện Vực Sâu'
+    grade: '&6Huyền Thoại'
+  lore:
+    - '&8&oVành khuyết giữa lưỡi thép không'
+    - '&8&ophản chiếu ánh sáng.'
+    - '&8&oChỉ một vì sao dám soi bóng vào'
+    - '&8&ođây.'
+
+  element:
+    void: 6
+
+  auto-lore: true
+  stats:
+    damage: 19
+    slot_damage: mainhand
+    penetration: 10
+    slot_penetration: mainhand
+    reaction_damage: 15
+    slot_reaction_damage: mainhand
+    item_tier_id: 'legend'
+    tier_affixes_v1: 'critical_damage=8;lifesteal=1;all_damage=2'
